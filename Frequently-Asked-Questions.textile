@@ -1,19 +1,27 @@
-TBD.
+h3. How do I setup Fat Free CRM in production mode?
 
-h1. How to setup fat-free-crm in production mode?
+p. Run the following from the command prompt:
+<pre>$ RAILS_ENV=production && rake crm:setup</pre>
 
-<code>
-RAILS_ENV=production rake crm:setup
-</code>
+h3. How do I run Fat Free CRM in production mode?
 
-h1. How to run fat-free-crm in production mode?
+p. When using "Mongrel":http://http://mongrel.rubyforge.org web server launch it using the following command:
+<pre>$ ruby script/server -e production</pre>
 
-<code>
-ruby script/server -e production
-</code>
+p. When running with Apache web server and "Phusion Passenger":http://www.modrails.com (also know as __mod_rails__) set @RailsEnv production@ in @httpd.conf@ file. See "Passenger User's Guide":http://www.modrails.com/documentation/Users%20guide.html#rails_env for more details.
 
-h1. How to migrate the db?
+h3. How do I change tab title, such as "Accounts" to "Affiliates"?
 
-<code>
-RAILS_ENV=production rake db:migrate
-</code>
+p. Edit @config/settings.yml@ configuration file, then run:
+<pre>$ rake crm:settings:load</pre>
+
+h3. How do I successfully upgrade without losing all the data that I've created?
+
+p. First off, make backup copy of your database:
+<pre>$ mysqldump -u username -p -d fat_free_crm_production > fat_free_crm_production.sql</pre>
+
+p. Run migrations to bring database up to date:
+<pre>$ rake db:migrate</pre>
+
+p. Review @config/settings.yml@ configuration file, then load the latest settings:
+<pre>$ rake crm:settings:load </pre>
