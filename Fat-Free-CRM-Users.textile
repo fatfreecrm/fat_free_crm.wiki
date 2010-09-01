@@ -51,5 +51,6 @@ h3. United States
  * "Service Level Corporation":http://www.servicelevel.net
  * "SugarStats":http://www.sugarstats.com
  * "Vertster":http://www.vertster.com
+ * "WeLike, LLC":http://www.welikeinc.com
 * "WET design":http://www.wetdesign.com
 * "Fire, Inc. - Rich Internet Application Development":http://www.firecollective.com
