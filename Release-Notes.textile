@@ -1,3 +1,47 @@
+h3. 0.9.9b: Jan 7, 2010
+<br>
+* Added <code>:per_user_locale</code> setting. By default individual users can't pick their own locale. To enable language selection in User/Profile set this option to true.
+<br>
+* Implemented REST APIs for fetching asset notes.
+<br>
+* Fixed plugin compatibility issue introduced in previous release.
+<br>
+* Made some minor CSS tweaks to improve page layout.
+
+h3. 0.9.9a: Dec 31, 2009
+<br>
+* Added <code>rake crm:settings:show</code> task to display current system settings.
+<br>
+* Fixed password reset submission form.
+<br>
+* Fixed Ruby 1.9 compatibility issue.
+
+h3. 0.9.9: Dec 28, 2009
+
+<p>This is the first Fat Free CRM release that "supports localization":http://wiki.github.com/michaeldv/fat_free_crm/localization. Developers can use locale files to translate Fat Free CRM screens and messages to their native language. </p>
+
+<p><b>Important:</b> this release updates <code>config/settings.yml</code> file that has to be reloaded. Please run the following commands after you update the source code:</p>
+
+<code>$ rake crm:settings:load RAILS_ENV=production</code>
+<code>$ rake crm:settings:load RAILS_ENV=development</code>
+
+<p>Other notable changes and fixes in 0.9.9 release include:</p>
+
+* Added search support when running with Postgres database backend.
+<br>
+* Improved Ruby 1.9 compatibility. All specs pass with both Ruby 1.8.7 and 1.9.1.
+<br>
+* Added optional <code>PLUGIN=plugin</code> parameter to <code>rake crm:settings:load</code> task.
+<br>
+* Streamlined CSS styles to fix text wrapping.
+<br>
+* Many small tweaks and fixes on Campaign and Opportunity tabs.
+<br>
+* Fixed time calculations for dashboard activities.
+<br>
+* Fixed sidebar search in Admin/Users.
+
+
 h3. 0.9.8a: Oct 24, 2009
 
 <p>This is follow-on hotfix release that addresses issues detected in 0.9.8.</p>
