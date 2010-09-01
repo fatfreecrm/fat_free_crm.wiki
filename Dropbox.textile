@@ -1,6 +1,6 @@
 h3. Email Dropbox feature
 
-This feature enables attach emails (similar to commments) to elements by mail.
+This feature enables attach emails (similar to comments) to elements by mail.
 
 h4. Use cases
 
