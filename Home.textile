@@ -30,6 +30,7 @@ h3. Developer's Zone
   ** [[Submitting patches]]
   ** [[Plugin ideas]]
   ** [[Coding style guide]]
+  ** [[Localization]]
 
 h3. Community
 * *[[Discussion forums]]*
