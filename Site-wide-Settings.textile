@@ -24,6 +24,14 @@ h2. Available Settings and their Meaning
 
 h3. Base URL
 
+Fat Free CRM uses this setting to determine where it is being served out of.  Leave base_url blank if Fat Free CRM has been deployed in root URL, otherwise specify subdirectory. For example, when deployed to:
+
+|_. Domain ._|_. :base_url: ._|_. Comments ._|
+| http://www.domain.com | "" | leave blank |
+| http://crm.domain.com | "" | subdomain - leave blank |
+| http://www.domain.com/crm | "/crm" | No trailing slash |
+| http://www.domain.com/a/crm | "/a/crm" | No trailing slash |
+
 h3. Locale
 
 h3. Per User Locale
