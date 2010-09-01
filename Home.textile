@@ -4,4 +4,5 @@ Welcome to the Fat Free CRM wiki! Fat Free CRM is open source Ruby on Rails-base
 * *[[Installation]]*
 * *[[Getting Started]]*
 * *[[Getting Help]]*
+* *[[Frequently Asked Questions]]*
 * *[[Developer's Cookbook]]*
