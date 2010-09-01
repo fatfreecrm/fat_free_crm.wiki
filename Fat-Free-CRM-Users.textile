@@ -22,6 +22,7 @@ h3. India
 
 h3. Ireland
 * "Piehole Voiceover Directory":http://www.piehole.ie
+* "RB Consulting":http://www.rbconsulting.ie
 
 h3. México
 * "Virtus Consultores":http://www.virtus.com.mx
