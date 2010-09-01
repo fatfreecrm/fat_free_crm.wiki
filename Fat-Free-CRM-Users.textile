@@ -41,6 +41,7 @@ h3. United States
  * "Bryce McDonnell":http://www.brycemcdonnell.com
  * "Classleaf":http://www.classleaf.com 
  * "D.a. Productions":http://dathompson.com
+ * "Elad Meidar":http://www.eizesus.com
  * "Enlight Solutions":http://www.enlightsolutions.com
  * "Interactive Mediums":http://www.interactivemediums.com
  * "Neoteric Design":http://www.neotericdesign.com
@@ -48,5 +49,4 @@ h3. United States
  * "SugarStats":http://www.sugarstats.com
  * "Vertster":http://www.vertster.com
 * "WET design":http://www.wetdesign.com
-* "Elad Meidar":http://www.eizesus.com
 
