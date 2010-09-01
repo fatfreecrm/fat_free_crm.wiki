@@ -1,1 +1,0 @@
-Welcome to the fat_free_crm wiki!
