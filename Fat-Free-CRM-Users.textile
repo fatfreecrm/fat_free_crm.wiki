@@ -43,6 +43,9 @@ h3. Spain
 h3. Switzerland
  * "akosma software":http://akosma.com
 
+h3. Thailand
+ * "Femtocom Co., Ltd.":http://www.femtocom.co.th
+
 h3. The Netherlands
  * "Chipit Industrial Automation":http://chipit.com
 
