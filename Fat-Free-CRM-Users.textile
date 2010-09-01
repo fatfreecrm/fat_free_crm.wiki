@@ -33,6 +33,7 @@ h3. México
 
 h3. New Zealand
  * "iCashbook":http://www.icashbook.com
+ * "Dive Centre HQ":http://www.divecentre.com
 
 h3. Russia
 * "Gooroo Social Network":http://www.gooroo.ru
