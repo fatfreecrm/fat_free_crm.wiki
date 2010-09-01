@@ -1,3 +1,15 @@
+h3. 0.9.8a: Oct 24, 2009
+
+<p>This is follow-on hotfix release that addresses issues detected in 0.9.8.</p>
+
+* Fixed rake command failure when installing Fat Free CRM plugins; *"crm_tags":http://github.com/michaeldv/crm_tags* plugin is now fully compatible.
+<br>
+* Fixed SASS deprecation warnings making it possible to install "Fat Free CRM on Heroku":http://saturnflyer.com/blog/jim/2009/09/08/fat-free-crm-on-heroku/ again (see "this thread":http://groups.google.com/group/fat-free-crm-users/browse_thread/thread/3ee9c6144e8a61a7 for details).
+<br>
+* Refactored Facebox library  to take into account @base_url@ setting (when Fat Free CRM runs from subdirectory).
+<br>
+* Added support for renamed main and admin tabs in @config/settings.yml@.
+
 h3. 0.9.8: Oct 14, 2009
 
 <p>This release was primarily focused on expanding plugin support in core Fat Free CRM code base, as well as on specific requests received from Fat Free CRM users. Notable changes include:</p>
