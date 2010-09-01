@@ -1,5 +1,8 @@
 The following is (incomplete) list of people and companies around the world who use Fat Free CRM. Feel free to "edit this page":http://github.com/michaeldv/fat_free_crm/wikis/fat-free-crm-users/edit and add your name to the list if you are using Fat Free CRM.
 
+h3. Portugal
+ * "Ascensus-CDSI":http://www.ascensus.pt
+
 h3. Australia
  * "OffByZero":http://www.offbyzero.com
  * "Salltmedia":http://www.saltmedia.com.au
