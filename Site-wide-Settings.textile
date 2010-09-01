@@ -1,0 +1,53 @@
+h2. Introduction
+
+Site-wide settings are stored in the settings.yml file which is stored under the in the config/ directory.  This file serves as the central location for all Fat Free CRM Settings
+
+h2. Settings Commands
+
+Site-wide settings can be loaded and viewed using a couple of commands from the command line
+
+To see your current set of settings: 
+
+<pre>
+<code>
+rake crm:settings:show
+</code>
+</pre>
+
+After you change the settings file, to put new setting into effect:
+
+<pre>
+<code>
+rake crm:settings:load
+</code>
+</pre>
+
+h2. Available Settings and their Meaning
+
+h3. Base URL
+
+h3. Locale
+
+h3. Per User Locale
+
+h3. User Signup
+
+h3. Default Access
+
+h3. Background Information
+
+h3. Address Format
+
+h3. Dropdown Calendar Format
+
+h3. Email Dropbox
+
+h3. Main and Admin Tabs
+
+h3. Campaign Status
+
+h3. Lead Status and Source
+
+h3. Opportunity Stage
+
+h3. Task Category
