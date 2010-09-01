@@ -28,6 +28,9 @@ h3. Ireland
 h3. México
 * "Virtus Consultores":http://www.virtus.com.mx
 
+h3. New Zealand
+ * "iCashbook":http://www.icashbook.com
+
 h3. Russia
 * "Gooroo Social Network":http://www.gooroo.ru
 
