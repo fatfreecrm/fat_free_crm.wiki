@@ -1,12 +1,12 @@
 Welcome to the Fat Free CRM wiki! Fat Free CRM is open source Ruby on Rails-based customer relationship management (CRM) platform designed for small teams.
 
 h3. User's Guide
-* *[[Getting started]]*
+* *[[Getting Started]]*
   ** [[Installation]] 
-  ** [[Loading demo data]]
+  ** [[Loading Demo Data]]
   ** [[Site-wide Settings]]
-  ** [[Release notes]]
-  ** [[Online demo]]
+  ** [[Release Notes]]
+  ** [[Online Demo]]
 
 * *[[Overview]]*
 * *[[Navigating the User Interface]]*
@@ -19,27 +19,26 @@ h3. User's Guide
   ** [[Campaigns]]
   ** [[Navigation Bar]]
 
-* *[[Dropbox]]*
+* *"Email Dropbox":http://wiki.github.com/michaeldv/fat_free_crm/dropbox*
 
-* *[[Available plugins]]*
+* *[[Rake Command Reference]]*
 
-* *[[Providing feedback]]*
+* *[[Available Plugins]]*
 
-* *[[Frequently asked questions]]*
+* *[[Providing Feedback]]*
+
+* *[[Frequently Asked Questions]]*
 
 h3. Developer's Zone
-* *[[Developer's cookbook]]*
+* *[[Developer's Cookbook]]*
 
-* *[[Callback hooks]]*
+* *[[Callback Hooks]]*
 
-* *[[Rake command reference]]*
-
-* *[[Contributing to the project]]*
-  ** [[Submitting patches]]
-  ** [[Coding style guide]]
-  ** [[Localization]]
+* *[[Submitting Patches]]*
+* *[[Coding Style Guide]]*
+* *"Localization Guidelines":http://wiki.github.com/michaeldv/fat_free_crm/localization*
 
 h3. Community
-* *[[Discussion forums]]*
-* *[[Fat Free CRM users]]*
-* *[[Fat Free CRM contributors]]*
+* *[[Discussion Forums]]*
+* *[[Fat Free CRM Users]]*
+* *[[Fat Free CRM Contributors]]*
