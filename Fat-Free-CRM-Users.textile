@@ -71,6 +71,7 @@ h3. United States
  * "Interactive Mediums":http://www.interactivemediums.com
  * "Neoteric Design":http://www.neotericdesign.com
  * "Saturn Flyer":http://www.saturnflyer.com
+ * "Scott LaPlant":http://www.scottlaplant.com
  * "Service Level Corporation":http://www.servicelevel.net
  * "SugarStats":http://www.sugarstats.com
  * "Vertster":http://www.vertster.com
