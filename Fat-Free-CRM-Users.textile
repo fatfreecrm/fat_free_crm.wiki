@@ -7,6 +7,9 @@ h3. Belgium - France
 * "IBUA DATA":http://www.ibuadata.com
 * "Limnee":http://www.limnee.com
 
+h3. Finland
+ * "Tietoteema oy":http://www.tietoteema.fi
+
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
 
@@ -21,9 +24,6 @@ h3. Switzerland
 
 h3. United Kingdom
  * "Purchasing Card Consultancy Limited":http://www.pccl.co.uk
-
-h3. Finland
- * "Tietoteema oy":http://www.tietoteema.fi
 
 h3. United States
  * "Classleaf":http://www.classleaf.com 
