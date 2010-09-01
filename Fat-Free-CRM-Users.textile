@@ -82,6 +82,7 @@ h3. United States
  * "Interactive Mediums":http://www.interactivemediums.com
  * "Lumous Media":http://lumousmedia.com
  * "Neoteric Design":http://www.neotericdesign.com
+ * "Penn Yan Aero":http://pennyanaero.com
  * "Saturn Flyer":http://www.saturnflyer.com
  * "Scott LaPlant":http://www.scottlaplant.com
  * "Service Level Corporation":http://www.servicelevel.net
