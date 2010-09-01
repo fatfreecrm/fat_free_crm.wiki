@@ -52,6 +52,10 @@ h3. Per User Locale
 
 Per User Locale allows users to have an individually set locale, this is useful if you're working in a multilingual team.  By default individual users can't pick their own locale and are presented with the one set in the locale option. To enable language selection in User/Profile set :per_user_locale to true.
 
+|_. :per_user_locale |_. Explanation |
+| false | Users may not have a locale differing from the one set in the locale section |
+| true | Users may have a locale that is different from the default, useful in multilingual teams |
+
 h3. User Signup
 
 The user signup option determines whether users will be able to come to the site and signup to use your CRM. 
