@@ -9,6 +9,9 @@ h3. Belgium - France
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
 
+h3. México
+* "Virtus Consultores":http://www.virtus.com.mx
+
 h3. Switzerland
  * "akosma software":http://akosma.com/
 
@@ -21,3 +24,4 @@ h3. United States
  * "Interactive Mediums":http://www.interactivemediums.com
  * "Neoteric Design":http://www.neotericdesign.com
  * "Vertster":http://www.vertster.com
+
