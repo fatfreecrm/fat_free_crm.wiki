@@ -127,10 +127,23 @@ This section controls the sections that available for campaign lead statuses and
 
 |_. Section |_. Format |_. Notes |
 | lead_status: | - :new | This list is the available options when choosing lead statuses |
-| lead_status_color: | :new    : palegreen | This section assigns a "CSS color code":http://www.w3schools.com/CSS/css_colorsfull.asp to the options from the lead status list | 
+| lead_status_color: | :new    : palegreen | This section assigns a "CSS color code":http://www.w3schools.com/CSS/css_colorsfull.asp to the options from the lead status list |
 | lead_source: | - :campaign | This section controls the list of available lead sources |
-
 
 h3. Opportunity Stage
 
+This section controls the options that available for opportunity stages.  It is made up for a couple of different section.  For each section, to add to the list return to the next line and space over 2, then follow the correct format.  The available options are:
+
+|_. Section |_. Format |_. Notes |
+| opportunity_stage: | - :prospecting | This list is the available options when choosing opportunity stages |
+| opportunity_stage_color: | :prospecting  : lavender | This section assigns a "CSS color code":http://www.w3schools.com/CSS/css_colorsfull.asp to the options from the opportunity stage list |
+
 h3. Task Category
+
+This section controls the options that available for tasks.  It is made up for a couple of different section.  For each section, to add to the list return to the next line and space over 2, then follow the correct format.  The available options are:
+
+|_. Section |_. Format |_. Notes |
+| task_category: | - :call | This list is the available options when choosing what of task a user is creating |
+| task_category_color: | :call         : lavender | This section assigns a "CSS color code":http://www.w3schools.com/CSS/css_colorsfull.asp to the options from the task category list |
+| task_bucket: | - :overdue | List of available buckets for tasks to be sorted into |
+| task_completed: | - :completed_today | List of available task completed options |
