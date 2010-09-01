@@ -35,7 +35,7 @@ h4. Notifications
 
 h3. Configuration
 
-In config/settings.yml should be filled the email_dropbox configuration settings, including the imap account credentials, the folder to scan/move settings and your hostname for the notifications.
+In config/settings.yml should be filled the email_dropbox configuration settings, including the imap account credentials, the folder to scan/move settings and your hostname for the notifications. Subfolders in imap may be accessed as inbox.folder (ex inbox.processed) in config/settings.yml .
 
 Once you've set, reload the settings:
 <p><code>$ rake crm:settings:load</code></p>
