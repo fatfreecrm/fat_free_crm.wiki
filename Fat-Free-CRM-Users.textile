@@ -10,6 +10,9 @@ h3. Belgium - France
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
 
+h3. Ireland
+* "Piehole Voiceover Directory":http://www.piehole.ie
+
 h3. México
 * "Virtus Consultores":http://www.virtus.com.mx
 
