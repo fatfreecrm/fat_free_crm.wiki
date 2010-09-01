@@ -24,6 +24,7 @@ h3. Germany
 
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
+* "Mostfit":http://mostfit.in
 
 h3. Ireland
 * "Piehole Voiceover Directory":http://www.piehole.ie
