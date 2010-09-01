@@ -1,44 +1,46 @@
-h3. 0.9.10 "Alekhine": Mar 9, 2010
-
-<p>This release adds a number of new features that could be enabled by turning on appropriate setting in <code>config/settings.yml</code> file. <b>Important</b>: to upgrade from previous versions 1) update the source code, 2) review the settings in <code>config/settings.yml</code> file, and 3) run the following two commands:</p>
+<b>Important</b>: to upgrade from previous versions of Fat Free CRM:
+* backup existing source code and Fat Free CRM database
+* update the source code by running <code>git pull</code> command or by unpacking the "code archive":http://github.com/michaeldv/fat_free_crm/downloads
+* review and adjust settings in <code>config/settings.yml</code> file
+* run the following two commands:</p>
 
    <code>$ rake db:migrate</code><br>
    <code>$ rake crm:settings:load</code>
 
-<p>Specific changes in 0.9.10 release include:</p>
+h3. 0.10.1 "Euwe": Aug 31, 2010
+
+<p>Release 0.10.1 introduces two major new features:</p>
+
+* "Email Dropbox":http://wiki.github.com/michaeldv/fat_free_crm/dropbox -- attach emails as notes by forwarding or copying emails to dropbox address.
+* Existing assets such as Accounts, Contacs, Leads, etc. could be selected and attached to other assets.
+
+Besides new features the latest release contains many smaller enhancements and bug fixes. As usual, please see the "CHANGELOG":http://github.com/michaeldv/fat_free_crm/blob/master/CHANGELOG file or run <code>git log</code> command fr the complete list of changes.
+
+<b>Note</b>: Fat Free CRM release 0.10.1 requires <b>Ruby On Rails version 2.3.8</b>.
+
+h3. 0.9.10 "Alekhine": Mar 9, 2010
+
+<p>Changes in 0.9.10 release include:</p>
 
 * Added support for compound (i.e. multi-field) addresses, see <code>:compound_address</code> setting.
-<br>
 * Added optional <code>:background_info</code> setting to enable extra free form field for accounts, campaigns, contacts, leads, opportunities, or tasks.
-<br>
 * Made default permissions configurable through <code>:default_access</code> setting.
-<br>
 * Tasks can now be created with specific time deadline. This feature could be enabled by setting <code>:task_calendar_with_time</code> to true.
-<br>
 * Added email attribute to Accounts.
-<br>
 * Implemented editing and deleting notes.
-<br>
 * Further improvements to better support localization, including calendar and JavaScript files.
-<br>
 * Added the following locale translations: Spanish, Polish, French.
-<br>
 * Miscellaneous improvements and bug fixes.
 
 h3. 0.9.9b: Jan 7, 2010
 * Added <code>:per_user_locale</code> setting. By default individual users can't pick their own locale. To enable language selection in User/Profile set this option to true.
-<br>
 * Implemented REST APIs for fetching asset notes.
-<br>
 * Fixed plugin compatibility issue introduced in previous release.
-<br>
 * Made some minor CSS tweaks to improve page layout.
 
 h3. 0.9.9a: Dec 31, 2009
 * Added <code>rake crm:settings:show</code> task to display current system settings.
-<br>
 * Fixed password reset submission form.
-<br>
 * Fixed Ruby 1.9 compatibility issue.
 
 h3. 0.9.9 "Capablanca": Dec 28, 2009
@@ -53,57 +55,37 @@ h3. 0.9.9 "Capablanca": Dec 28, 2009
 <p>Other notable changes and fixes in 0.9.9 release include:</p>
 
 * Added search support when running with Postgres database backend.
-<br>
 * Improved Ruby 1.9 compatibility. All specs pass with both Ruby 1.8.7 and 1.9.1.
-<br>
 * Added optional <code>PLUGIN=plugin</code> parameter to <code>rake crm:settings:load</code> task.
-<br>
 * Streamlined CSS styles to fix text wrapping.
-<br>
 * Many small tweaks and fixes on Campaign and Opportunity tabs.
-<br>
 * Fixed time calculations for dashboard activities.
-<br>
 * Fixed sidebar search in Admin/Users.
-
 
 h3. 0.9.8a: Oct 24, 2009
 
 <p>This is follow-on hotfix release that addresses issues detected in 0.9.8.</p>
 
 * Fixed rake command failure when installing Fat Free CRM plugins; *"crm_tags":http://github.com/michaeldv/crm_tags* plugin is now fully compatible.
-<br>
 * Fixed SASS deprecation warnings making it possible to install "Fat Free CRM on Heroku":http://saturnflyer.com/blog/jim/2009/09/08/fat-free-crm-on-heroku/ again (see "this thread":http://groups.google.com/group/fat-free-crm-users/browse_thread/thread/3ee9c6144e8a61a7 for details).
-<br>
 * Refactored Facebox library  to take into account @base_url@ setting (when Fat Free CRM runs from subdirectory).
-<br>
 * Added support for renamed main and admin tabs in @config/settings.yml@.
 
 h3. 0.9.8 "Lasker": Oct 14, 2009
 
 <p>This release was primarily focused on expanding plugin support in core Fat Free CRM code base, as well as on specific requests received from Fat Free CRM users. Notable changes include:</p>
+
 * Implemented "crm_tags":http://github.com/michaeldv/crm_tags plugin that adds tagging support to Fat Free CRM models.
-<br>
 * Added full support for deploying Fat Free CRM from web server subdirectory (see instructions in config/settings.yml file).
-<br>
 * Fixed a bug that caused certain tasks to disappear.
-<br>
 * Fixed a bug that made it impossible to complete a task with specific due date.
-<br>
 * Fixed user activity timestamp to reflect UTC time offset.
-<br>
 * Refactored forms to prevent multiple consecutive form submissions (ex. when inadvertently clicking [Submit] button twice).
-<br>
 * Added support for creating opportunities with the same name (ex. for different accounts).
-<br>
 * Deprecated model UUIDs when running with MySQL database backend (MySQL user no longer requires SYSTEM or TRIGGER privileges).
-<br>
 * Refactored permissions by moving the code from plugin to the core library.
-<br>
 * Added @rake crm:hooks@ task that shows the list of available Fat Free CRM callback hooks.
-<br>
 * Made Rails cache core classes in when developing Fat Free CRM plugin (classes are no longer reloaded on each request).
-<br>
 * Default required Rails version has been changed to v2.3.4 (and Fat Free CRM works fine with Rails 2.3.3 and 2.3.2).
 
 h3. 0.9.7 "Steinitz": Sep 6, 2009
@@ -111,23 +93,14 @@ h3. 0.9.7 "Steinitz": Sep 6, 2009
 <p>This is primarily follow-on and bug fixing release to the previous v0.9.6. Notable new feature is added support for custom tabs which primarily affects Fat Free CRM developers. Other changes include:</p>
 
 * Fixed user signup vulnerability.
-<br>
 * Fixed @rake crm:setup:admin@ task to make sure it actually assigns admin attribute.
-<br>
 * Fixed assigning and revoking admin rights in user administration.
-<br>
 * Fix to make it possible to run Rake tasks when settings are missing.
-<br>
 * Search now accepts period and quote characters.
-<br>
 * Open up "Quick find" on click rather than on mouseover.
-<br>
 * Suppress terminal echo when asking for admin password in @rake crm:setup:admin@ task.
-<br>
 * Upgraded "Rails Engines":http://github.com/lazyatom/engines/tree/master plugin (edge 2009-06-16).
-<br>
 * Plugin registration now accepts tab parameter (see "crm_sample_tabs":http://github.com/michaeldv/crm_sample_tabs/tree/master plugin for usage example).
-<br>
 * Some code refactring and minor visual tweaks.
 
 <p><hr size="1" color="silver"></p>
@@ -137,19 +110,12 @@ h3. 0.9.6: Aug 24, 2009
 <p>The main focus of this release was to introduce Admin interface and disable unmanaged user signups. Specific changes are as follows:</p>
 
 * Implemented Admin interface to manage users. This includes creating, editing, and deleting users, as well as approving, suspending, and reactivating user accounts.
-<br>
 * Added new @:user_signup setting@ setting in @config/settings.yml@ to control user signups. Possible values are:
-<br>
   ** @:not_allowed@ -- (__default value__) users can only be added by system administrator.
   ** @:allowed@ -- users can sign up and use the system once they have registered.
   ** @:needs_approval@ -- users can sign up but must be approved before they can use the system.
-<br>
 * Created @rake crm:setup:admin@ task to create admin user. @rake crm:setup@ now invokes this task by default.
-<br>
 * Added timezone support. Fat Free CRM captures local time as reported by the web browser and adjusts all time values accordingly.
-<br>
 * Implemented plugin dependencies to be able to change plugin loading order.
-<br>
 * Updated settings to allow Fat Free CRM to run from a subdirectory.
-<br>
 * Added warning about database reset in @rake crm:setup@ task.
