@@ -40,6 +40,9 @@ h3. Spain
 h3. Switzerland
  * "akosma software":http://akosma.com
 
+h3. The Netherlands
+ * "Chipit Industrial Automation":http://chipit.com
+
 h3. United Kingdom
  * "Purchasing Card Consultancy Limited":http://www.pccl.co.uk
 
