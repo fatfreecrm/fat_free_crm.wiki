@@ -8,6 +8,9 @@ h3. Belgium - France
 * "IBUA DATA":http://www.ibuadata.com
 * "Limnee":http://www.limnee.com
 
+h3. Canada
+* "EmiAir Technologies Corporation":http://www.emiair.ca
+
 h3. Finland
  * "Tietoteema oy":http://www.tietoteema.fi
 
