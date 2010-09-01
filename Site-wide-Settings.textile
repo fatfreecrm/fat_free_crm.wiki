@@ -50,7 +50,16 @@ The locale determines what language Fat Free CRM is displayed in.  The default l
 
 h3. Per User Locale
 
+Per User Locale allows users to have an individually set locale, this is useful if you're working in a multilingual team.  By default individual users can't pick their own locale and are presented with the one set in the locale option. To enable language selection in User/Profile set :per_user_locale to true.
+
 h3. User Signup
+
+The user signup option determines whether users will be able to come to the site and signup to use your CRM. 
+
+|_. :per_user_locale: |_. Explanation |
+| :allowed | users can sign up and use the system once they have registered. |
+| :not_allowed | users can only be added by system administrator. This is the default. |
+| :needs_approval | users can sign up but must be approved before they can use the system. |
 
 h3. Default Access
 
