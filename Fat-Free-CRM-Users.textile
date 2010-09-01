@@ -73,6 +73,7 @@ h3. United States
  * "Enlight Solutions":http://www.enlightsolutions.com
  * "Fire, Inc. - Rich Internet Application Development":http://www.firecollective.com
  * "Interactive Mediums":http://www.interactivemediums.com
+ * "Lumous Media":http://lumousmedia.com
  * "Neoteric Design":http://www.neotericdesign.com
  * "Saturn Flyer":http://www.saturnflyer.com
  * "Scott LaPlant":http://www.scottlaplant.com
