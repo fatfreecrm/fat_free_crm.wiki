@@ -1,1 +1,22 @@
-Not implemented yet.
+h2. Available Plugins
+
+The following is the list of Fat Free CRM plugins hosted at Github. Please contact individual plugin authors for support information.
+
+* "crm_cats":http://github.com/tractis/crm_cats
+* "crm_customfields":http://github.com/bkd/crm_customfields
+* "crm_export":http://github.com/tractis/crm_export
+* "crm_filters_management":http://github.com/tractis/crm_filters_management
+* "crm_google_account_settings":http://github.com/tractis/crm_google_account_settings
+* "crm_google_calendar":http://github.com/tractis/crm_google_calendar
+* "crm_highrise_importer":http://github.com/michaeldv/crm_highrise_importer
+* "crm_invoices":http://github.com/bkd/crm_invoices
+* "crm_issues":http://github.com/pccl/crm_issues
+* "crm_merge_contacts":http://github.com/crossroads/crm_merge_contacts
+* "crm_products":http://github.com/tractis/crm_products
+* "crm_salesforce_importer":http://github.com/tommeier/crm_salesforce_importer
+* "crm_sample_plugin":http://github.com/michaeldv/crm_sample_plugin
+* "crm_sample_tabs":http://github.com/michaeldv/crm_sample_tabs
+* "crm_super_tags":http://github.com/crossroads/crm_super_tags
+* "crm_supervised_mailings":http://github.com/tractis/crm_supervised_mailings
+* "crm_tags":http://github.com/michaeldv/crm_tags
+* "crm_web_to_lead":http://github.com/michaeldv/crm_web_to_lead
