@@ -48,3 +48,5 @@ If the test passed, you are ready! automate the email crawler (dropbox) task:
    ** <code>$ rake crm:dropbox:run</code>
  * You can setup a cron job
    ** <code>*/5 * * * * /path/to/script/dropbox.sh > /dev/null 2&>1</code>
+    *** /path/to/script/dropbox.sh
+    *** <code>cd /path/to/ffc; rake RAILS_ENV=production crm:dropbox:run</code>
