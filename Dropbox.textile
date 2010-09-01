@@ -2,14 +2,15 @@ h3. Email Dropbox feature
 
 This feature enables attach emails (similar to commments) to elements by mail.
 
- * Use cases
-   ** Write an email to an account, contact or lead, Bcc to the dropbox imap account, and this email will be attached to detected accounts/contacts/leads in the system.
-   ** Forward an existing contact/lead/account email to dropbox, this will be attached to the detected account/contact/lead in the system (the firsts email address in the body of the email).
-   ** Entity: Forward or Write an email to the dropbox and in the first line of the body write:
-       *** Opportunity Name of the opportunity
-       *** or 
-       *** Campaign Name of the campaign
-       *** The email will be attached to the Campaign/Opportunity with that name
+h4. Use cases
+
+ * Write an email to an account, contact or lead, Bcc to the dropbox imap account, and this email will be attached to detected accounts/contacts/leads in the system.
+ * Forward an existing contact/lead/account email to dropbox, this will be attached to the detected account/contact/lead in the system (the firsts email address in the body of the email).
+ * Entity: Forward or Write an email to the dropbox and in the first line of the body write:
+   ** Opportunity Name of the opportunity
+   *** or 
+   ** Campaign Name of the campaign
+   ** The email will be attached to the Campaign/Opportunity with that name
 
 What happens if the recipients of a BCC mail or first email of a forwarded email are not yet in ffc?
 
@@ -27,3 +28,23 @@ h4. Considerations
  * Only plain text emails will be processed, html or multipart will be discarded
  * Only valid users emails will be considered to parse emails (email addresses of valid ffc users)
  * Only will be permitted to attach emails to items that the user has permissions
+
+h4. Notifications
+
+ * When a valid email is processed by the dropbox, an ack email will be returned to the user with information about the actions taken.
+
+h3. Configuration
+
+In config/settings.yml should be filled the email_dropbox configuration settings, including the imap account credentials, the folder to scan/move settings and your hostname for the notifications.
+
+Once you've set, reload the settings:
+<p><code>$ rake crm:settings:load</code></p>
+
+An test the connection/folder configuration:
+<p><code>$ rake crm:dropbox:setup</code></p>
+
+If the test passed, you are ready! automate the email crawler (dropbox) task:
+ * Manual execution
+   ** <code>$ rake crm:dropbox:run</code>
+ * You can setup a cron job
+   ** <code>*/5 * * * * /path/to/script/dropbox.sh > /dev/null 2&>1</code>
