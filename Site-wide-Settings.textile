@@ -67,6 +67,8 @@ The user signup option determines whether users will be able to come to the site
 
 h3. Default Access
 
+Default Access determines how data is stored.  This applies to accounts, contacts, oppurtunities, and all other CRM data.
+
 h3. Background Information
 
 h3. Address Format
