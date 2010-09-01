@@ -1,4 +1,4 @@
-The following is a list of people who are using Fat Free CRM. Feel free to edit this page and add your name to the list if you are using Fat Free CRM.
+The following is a list of people who are using Fat Free CRM. Feel free to "edit this page":http://github.com/michaeldv/fat_free_crm/wikis/fat-free-crm-users/edit and add your name to the list if you are using Fat Free CRM.
 
 h3. Australia
  * "Salltmedia":http://www.saltmedia.com.au
