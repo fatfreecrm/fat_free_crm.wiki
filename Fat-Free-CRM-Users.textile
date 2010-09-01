@@ -17,6 +17,8 @@ h3. Finland
 
 h3. Germany
 * "ONchestra.com":http://www.onchestra.com
+* "Second Home": http://www.second-hom.org
+* "Forty Games": http://www.fortygames.de
 
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
