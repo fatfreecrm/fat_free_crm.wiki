@@ -9,8 +9,8 @@ h3. Belgium - France
 * "Limnee":http://www.limnee.com
 
 h3. Canada
-* "EmiAir Technologies Corporation":http://www.emiair.ca
 * "Code Rubik":http://www.coderubik.com
+* "EmiAir Technologies Corporation":http://www.emiair.ca
 
 h3. Finland
  * "Tietoteema oy":http://www.tietoteema.fi
