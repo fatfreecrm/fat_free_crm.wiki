@@ -91,9 +91,23 @@ Specifies the names of data that should have background information displayed. B
 
 h3. Address Format
 
+Stores how addresses are stored and displayed in the CRM.  By default addresses are displayed as one large window where a user can enter the address info.  The other option is to have discrete fields for Address 1, Address 2, City, State, Zip, Country and so on.
+
+|_. :compound_address: |_. Explanation |
+| true | use separate street1, street2, city, state, zipcode, and country field. |
+| false | use single text area field to enter the entire address. This is the default. |
+
 h3. Dropdown Calendar Format
 
+Calendar Date Format stores how dates are stored in the database.  By default a user may only choose the date.  Changing this option also lets a user select the time.
+
+|. :task_calendar_with_time: |_. Explanation |
+| true | allow selecting date and time. |
+| false | allow selecting date only. This is the default. |
+
 h3. Email Dropbox
+
+This section contains the necessary information for the Email dropbox feature.  This feature lets users email the CRM and have the information from the email stored in the CRM.  To learn more about the dropbox feature, check out the [[Dropbox]] Page.
 
 h3. Main and Admin Tabs
 
