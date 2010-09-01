@@ -13,6 +13,7 @@ h3. Canada
 * "JUZD Bamboo Streetwear":http://www.juzd.com
 * "Code Rubik":http://www.coderubik.com
 * "EmiAir Technologies Corporation":http://www.emiair.ca
+* "Pacific &amp; Western Bank of Canada":http://www.pwbank.com
 
 h3. Finland
  * "Tietoteema oy":http://www.tietoteema.fi
@@ -21,6 +22,9 @@ h3. Germany
 * "ONchestra.com":http://www.onchestra.com
 * "Second Home":http://www.second-hom.org
 * "Forty Games":http://www.fortygames.de
+
+h3. Hong Kong
+* "Crossroads Foundation":http://www.crossroads.org.hk
 
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
@@ -79,7 +83,9 @@ h3. United States
  * "Ena Inc":http://www.forumindia.com
  * "Enlight Solutions":http://www.enlightsolutions.com
  * "Fire, Inc. - Rich Internet Application Development":http://www.firecollective.com
+ * "Heroku":http://www.heroku.com
  * "Interactive Mediums":http://www.interactivemediums.com
+ * "Jack Russell Software Company, LLC":http://www.jackhq.com
  * "Lumous Media":http://lumousmedia.com
  * "Neoteric Design":http://www.neotericdesign.com
  * "Penn Yan Aero":http://pennyanaero.com
@@ -87,6 +93,8 @@ h3. United States
  * "Scott LaPlant":http://www.scottlaplant.com
  * "Service Level Corporation":http://www.servicelevel.net
  * "SugarStats":http://www.sugarstats.com
+ * "Verona Networks":http://vntx.net
  * "Vertster":http://www.vertster.com
+ * "Web Design Bakery":http://webdesignbakery.com
  * "WeLike, LLC":http://www.welikeinc.com
  * "WET design":http://www.wetdesign.com
