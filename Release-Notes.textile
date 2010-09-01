@@ -9,7 +9,7 @@ h3. 0.9.10 "Alekhine": Mar 9, 2010
 
 * Added support for compound (i.e. multi-field) addresses, see <code>:compound_address</code> setting.
 <br>
-* Added optional <code>:background_info</code> setting to add extra field to accounts, campaigns, contacts, leads, opportunities, or tasks.
+* Added optional <code>:background_info</code> setting to enable extra free form field to accounts, campaigns, contacts, leads, opportunities, or tasks.
 <br>
 * Made default permissions configurable through <code>:default_access</code> setting.
 <br>
