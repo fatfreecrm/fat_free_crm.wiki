@@ -1,4 +1,4 @@
-The following is a list of people who are using Fat Free CRM. Feel free to "edit this page":http://github.com/michaeldv/fat_free_crm/wikis/fat-free-crm-users/edit and add your name to the list if you are using Fat Free CRM.
+The following is (incomplete) list of people and companies around the world who use Fat Free CRM. Feel free to "edit this page":http://github.com/michaeldv/fat_free_crm/wikis/fat-free-crm-users/edit and add your name to the list if you are using Fat Free CRM.
 
 h3. Australia
  * "OffByZero":http://www.offbyzero.com
@@ -21,7 +21,7 @@ h3. México
 * "Virtus Consultores":http://www.virtus.com.mx
 
 h3. Russia
-* "gooroo social network":http://www.gooroo.ru
+* "Gooroo Social Network":http://www.gooroo.ru
 
 h3. Switzerland
  * "akosma software":http://akosma.com/
