@@ -4,6 +4,7 @@ h3. User's Guide
 * *[[Getting started]]*
   ** [[Installation]] 
   ** [[Loading demo data]]
+  ** [[Site-wide Settings]]
   ** [[Upgrading from older version]]
   ** [[Release notes]]
   ** [[Online demo]]
