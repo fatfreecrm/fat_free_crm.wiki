@@ -1,6 +1,6 @@
 This content is from README file.
 
-h2.Loading Demo Data
+h2. Loading Demo Data
 
 You can test drive Fat Free CRM by loading sample records that are generated
 on the fly and mimic the actual use. IMPORTANT: loading demo data will delete all the
@@ -20,7 +20,7 @@ You can reset the database and reload demo data at any time by using:
    $ rake crm:demo:reload
 </pre>
 
-h2.Running The App
+h2. Running The App
 
 Now you should be able to launch the Rails server and point your web browser
 to +http://localhost:3000+
@@ -29,7 +29,7 @@ to +http://localhost:3000+
    $ ./script/server
 </pre>
 
-h2.For Developers
+h2. For Developers
 
 Fat Free CRM can be customized by implementing callback hooks and extended by
 creating Rails Engines plugins. Check out these sample repositories demonstrating
