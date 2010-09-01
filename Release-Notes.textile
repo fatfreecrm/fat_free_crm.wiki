@@ -1,5 +1,31 @@
-h3. 0.9.9b: Jan 7, 2010
+h3. 0.9.10 "Alekhine": Mar 9, 2010
+
+<p>This release adds a number of new features that could be enabled by turning on appropriate setting in <code>config/settings.yml</code> file. <b>Important</b>: To upgrade from previous versions run the following two commands after you update the source code:</p>
+
+   <code>$ rake db:migrate</code><br>
+   <code>$ rake crm:settings:load</code>
+
+<p>Specific changes in 0.9.10 release include:</p>
+
+* Added support for compound (multi-field) addresses, see <code>:compound_address</code> setting.
 <br>
+* Added optional <code>:background_info</code> setting to add extra field to account, campaigns, contacts, leads, opportunities, or tasks.
+<br>
+* Made default permissions configurable through <code>:default_access</code> setting.
+<br>
+* Tasks can now be created with specific time deadline. This feature could be enabled by setting <code>:task_calendar_with_time</code> to true.
+<br>
+* Added email attribute to Accounts.
+<br>
+* Implemented editing and deleting notes.
+<br>
+* Further improvements to better support localization, including calendar and JavaScript files.
+<br>
+* Added the following locale translations: Spanish, Polish, French.
+<br>
+* Miscellaneous improvements and bug fixes.
+
+h3. 0.9.9b: Jan 7, 2010
 * Added <code>:per_user_locale</code> setting. By default individual users can't pick their own locale. To enable language selection in User/Profile set this option to true.
 <br>
 * Implemented REST APIs for fetching asset notes.
@@ -9,7 +35,6 @@ h3. 0.9.9b: Jan 7, 2010
 * Made some minor CSS tweaks to improve page layout.
 
 h3. 0.9.9a: Dec 31, 2009
-<br>
 * Added <code>rake crm:settings:show</code> task to display current system settings.
 <br>
 * Fixed password reset submission form.
