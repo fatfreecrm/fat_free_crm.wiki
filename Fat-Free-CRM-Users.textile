@@ -37,3 +37,4 @@ h3. United States
  * "Vertster":http://www.vertster.com
  * "D.a. Productions":http://dathompson.com
  * "Service Level Corporation":http://www.servicelevel.net
+ * "Bryce McDonnell":http://www.brycemcdonnell.com
