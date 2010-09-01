@@ -1,0 +1,10 @@
+The following is a list of people who are using Fat Free CRM. Feel free to edit this page and add your name to the list if you are using Fat Free CRM.
+
+h3. Australia
+ * "Salltmedia":http://www.saltmedia.com.au (Dirk Kelly)
+
+h3. United Kingdom
+ * "Purchasing Card Consultancy Limited":http://www.pccl.co.uk (Andrew Neil)
+
+h3. United States
+  * "Vertster":http://www.vertster.com (Scott Miller)
