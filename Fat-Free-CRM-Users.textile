@@ -30,11 +30,12 @@ h3. United Kingdom
  * "Purchasing Card Consultancy Limited":http://www.pccl.co.uk
 
 h3. United States
+ * "Bryce McDonnell":http://www.brycemcdonnell.com
  * "Classleaf":http://www.classleaf.com 
+ * "D.a. Productions":http://dathompson.com
  * "Enlight Solutions":http://www.enlightsolutions.com
  * "Interactive Mediums":http://www.interactivemediums.com
  * "Neoteric Design":http://www.neotericdesign.com
- * "Vertster":http://www.vertster.com
- * "D.a. Productions":http://dathompson.com
  * "Service Level Corporation":http://www.servicelevel.net
- * "Bryce McDonnell":http://www.brycemcdonnell.com
+ * "SugarStats":http://www.sugarstats.com
+ * "Vertster":http://www.vertster.com
