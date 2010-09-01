@@ -14,6 +14,9 @@ h3. Canada
 h3. Finland
  * "Tietoteema oy":http://www.tietoteema.fi
 
+h3. Germany
+* "ONchestra.com":http://www.onchestra.com
+
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
 
