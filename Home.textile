@@ -5,7 +5,6 @@ h3. User's Guide
   ** [[Installation]] 
   ** [[Loading demo data]]
   ** [[Site-wide Settings]]
-  ** [[Upgrading from older version]]
   ** [[Release notes]]
   ** [[Online demo]]
 
@@ -20,33 +19,27 @@ h3. User's Guide
   ** [[Campaigns]]
   ** [[Navigation Bar]]
 
+* *[[Dropbox]]*
+
 * *[[Available plugins]]*
 
 * *[[Providing feedback]]*
-  ** [[How to report bugs]]
-  ** [[How to submit feature requests]]
 
 * *[[Frequently asked questions]]*
 
 h3. Developer's Zone
-* *[[Architecture overview]]*
-  ** [[Dropbox]]
-* *[[Extending Fat Free CRM]]*
-  ** [[Plugins]]
-  ** [[Callback hooks]]
+* *[[Developer's cookbook]]*
+
+* *[[Callback hooks]]*
 
 * *[[Rake command reference]]*
 
-* *[[Developer's cookbook]]*
-
 * *[[Contributing to the project]]*
   ** [[Submitting patches]]
-  ** [[Plugin ideas]]
   ** [[Coding style guide]]
   ** [[Localization]]
 
 h3. Community
 * *[[Discussion forums]]*
-* *[[Internet Relay Chat]]*
 * *[[Fat Free CRM users]]*
 * *[[Fat Free CRM contributors]]*
