@@ -1,3 +1,4 @@
+<hr>
 !http://jackhq.s3.amazonaws.com/jackfile/ffcrm-permissions.png(Permissions)!
 <hr>
 
