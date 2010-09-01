@@ -1,0 +1,5 @@
+h3. Email Dropbox feature (Draft specs)
+ * Use cases
+   ** Email to contact/lead/account with BBC to dropbox (From (User.email) - To ([Contact/Lead/Account].email) - BBC (dropbox.email))
+   ** Forward an existing contact/lead/account email to dropbox (From (User.email) - To (dropbox.email)
+   ** Forward _any_ email to the dropbox and attach it to appropriate entity (including opportunities) using "/entity Name" 
