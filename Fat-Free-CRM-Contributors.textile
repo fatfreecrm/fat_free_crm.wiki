@@ -6,6 +6,7 @@ The following people have contributed bug fixes and patches to the Fat Free CRM:
   * "Dr. Nic Williams":http://github.com/drnic
   * "Eric Davis":http://github.com/edavis10
   * "Hamish Rickerby":http://github.com/rickerbh
+  * "Jack Tang":http://github.com/jacktang
   * "Jose Luis Gordo Romero":http://github.com/jose-gordo
   * "Martin Trejo":http://github.com/chillicoder
   * Miles Togoe
