@@ -3,6 +3,9 @@ The following is a list of people who are using Fat Free CRM. Feel free to "edit
 h3. Australia
  * "Salltmedia":http://www.saltmedia.com.au
 
+h3. India
+* "Pragmatic":http://www.pragtech.co.in
+
 h3. Switzerland
  * "akosma software":http://akosma.com/
 
