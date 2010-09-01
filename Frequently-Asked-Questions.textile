@@ -1,8 +1,14 @@
 TBD.
 
+h1. How to setup fat-free-crm in production mode?
+
+<code>
+RAILS_ENV=production rake crm:setup
+</code>
+
+
 h1. How to run fat-free-crm in production mode?
-<pre>
+
 <code>
 ruby script/server -e production
 </code>
-</pre>
