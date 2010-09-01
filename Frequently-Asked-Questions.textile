@@ -7,7 +7,7 @@ RAILS_ENV=production rake crm:setup
 </code>
 or
 <code>
-rake crm:settings:load [RAILS_ENV=production]
+rake crm:setup [RAILS_ENV=production]
 </code>
 
 
