@@ -18,6 +18,7 @@ h3. User's Guide
 
 h3. Developer's Zone
 * *[[Architecture overview]]*
+  ** [[Dropbox]]
 * *[[Extending Fat Free CRM]]*
   ** [[Plugins]]
   ** [[Callback hooks]]
