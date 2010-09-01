@@ -1,0 +1,22 @@
+There is currently no way of updating the task categories through the web interface to Fat Free CRM.
+
+The task categories are defined in the @config/settings.yml@ file. The default settings are as follows:
+
+<pre><code>task_category
+  :call          : Call
+  :email         : Email
+  :folowup       : Follow-up
+  :lunch         : Lunch
+  :meeting       : Meeting
+  :money         : Money
+  :presentation  : Presentation
+  :trip          : Trip
+</code></pre>
+
+You can customize the task categories by editing this list of key/value pairs. The key is what is saved with the task record in the database, and this should be lowercase letters. The value is what is displayed to human users, so mixed case and hyphens are acceptable. The file format is @.yaml@, which requires that you define each key/value pair on a new line, with two leading spaces (not a tab character).
+
+After making any changes to the @settings.yml@ file, you can load them into Fat Free CRM by running the rake task:
+
+<pre><code>rake crm:settings:load [RAILS_ENV=production]</code></pre>
+
+Note that if you delete a task category, and there are already tasks in the database which use that category, then they may not display correctly in Fat Free CRM.
