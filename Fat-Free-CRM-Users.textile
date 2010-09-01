@@ -42,3 +42,4 @@ h3. United States
  * "Service Level Corporation":http://www.servicelevel.net
  * "SugarStats":http://www.sugarstats.com
  * "Vertster":http://www.vertster.com
+ * "Barnett Shale jobs":http://www.barnettshalejobs.com
