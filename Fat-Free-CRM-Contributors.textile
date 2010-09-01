@@ -1,0 +1,15 @@
+The following people have contributed bug fixes and patches to the Fat Free CRM:
+
+  * "Andrew Neil":http://github.com/pccl
+  * "Dirk Kelly":http://github.com/dirkkelly
+  * "Dmitry Dudin":http://github.com/outbreak
+  * "Dr. Nic Williams":http://github.com/drnic
+  * "Eric Davis":http://github.com/edavis10
+  * "Hamish Rickerby":http://github.com/rickerbh
+  * "Jose Luis Gordo Romero":http://github.com/jose-gordo
+  * "Martin Trejo":http://github.com/chillicoder
+  * Miles Togoe
+  * "Nobuhito Okada":http://github.com/okyada
+  * "Rit Li":http://github.com/rit
+  * "Scott Miller":http://github.com/scott
+  * "Todd Makinster":http://github.com/kinsteronline
