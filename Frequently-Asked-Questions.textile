@@ -1,1 +1,8 @@
 TBD.
+
+h1. How to run fat-free-crm in production mode?
+<pre>
+<code>
+ruby script/server -e production
+</code>
+</pre>
