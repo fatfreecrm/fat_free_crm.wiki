@@ -52,6 +52,7 @@ h3. United States
  * "App Ventures, LLC":http://appventuresllc.com
  * "Barnett Shale jobs":http://www.barnettshalejobs.com
  * "Bryce McDonnell":http://www.brycemcdonnell.com
+ * "CabinRentals.us":http://cabinrentals.us
  * "Classleaf":http://www.classleaf.com 
  * "D.a. Productions":http://dathompson.com
  * "Elad Meidar":http://www.eizesus.com
@@ -59,7 +60,7 @@ h3. United States
  * "Fire, Inc. - Rich Internet Application Development":http://www.firecollective.com
  * "Interactive Mediums":http://www.interactivemediums.com
  * "Neoteric Design":http://www.neotericdesign.com
-* "Saturn Flyer":http://www.saturnflyer.com
+ * "Saturn Flyer":http://www.saturnflyer.com
  * "Service Level Corporation":http://www.servicelevel.net
  * "SugarStats":http://www.sugarstats.com
  * "Vertster":http://www.vertster.com
