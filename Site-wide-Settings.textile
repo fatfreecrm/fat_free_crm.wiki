@@ -20,6 +20,7 @@ rake crm:settings:load
 </code>
 </pre>
 
+
 h2. Available Settings and their Meaning
 
 h3. Base URL
@@ -111,7 +112,7 @@ This section contains the necessary information for the Email dropbox feature.  
 
 h3. Main and Admin Tabs
 
-In the future this section may allow tabs to be turned on and off.  For now this section doesn't appear to do anything.
+In the future this section may allow tabs to be turned on and off.  For now this section allows one to change the name of the tabs.
 
 h3. Campaign Status
 
