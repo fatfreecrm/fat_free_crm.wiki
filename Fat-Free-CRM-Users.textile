@@ -20,6 +20,9 @@ h3. Ireland
 h3. México
 * "Virtus Consultores":http://www.virtus.com.mx
 
+h3. Russia
+* "gooroo social network":http://www.gooroo.ru
+
 h3. Switzerland
  * "akosma software":http://akosma.com/
 
