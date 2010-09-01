@@ -10,6 +10,14 @@ h3. User's Guide
   ** [[Online demo]]
 
 * *[[Overview]]*
+* *[[Navigating the User Interface]]*
+  ** [[The Permissions Tab]]
+  ** [[Contacts]]
+  ** [[Accounts]]
+  ** [[Tasks]]
+  ** [[Opportunities]]
+  ** [[Campaigns]]
+  ** [[Navigation Bar]]
 
 * *[[Available plugins]]*
 
