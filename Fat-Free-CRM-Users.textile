@@ -52,4 +52,4 @@ h3. United States
  * "SugarStats":http://www.sugarstats.com
  * "Vertster":http://www.vertster.com
 * "WET design":http://www.wetdesign.com
-
+* "Fire, Inc. - Rich Internet Application Development":http://www.firecollective.com
