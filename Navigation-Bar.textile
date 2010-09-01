@@ -1,0 +1,23 @@
+<hr>
+
+!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-navbar.png(Navigation Bar)!
+
+<hr>
+
+The navigation bar at the top of the web page holds a "Welcome, USER" greeting, "Quick Find" link, a "Profile" link, and a log out button. 
+
+<hr>
+
+!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-quickfind.png(Quick Find)!
+
+<hr>
+
+"Quick Find" allows the user to search the CRM for specific information. It gives the user the option of selecting which type of stored data they'd like to search ("Campaigns, Accounts, Leads, Contacts, Opportunities").
+
+<hr>
+
+!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-profile.png(Profiles)!
+
+<hr>
+
+The Profile link directs the user to their profile page, where their personal information can be viewed and edited. The user can also upload pictures and change their password from this page, by using the links in the top right of the window. 
