@@ -24,3 +24,4 @@ The following people have contributed bug fixes and patches to the Fat Free CRM:
   * "Todd Makinster":http://github.com/kinsteronline
   * "Tom Meier":http://github.com/tommeier
   * "Trevor Oke":http://github.com/thefury
+  * "Russell Niller":http://github.com/rdniller ("Jack Russell Software Co.":http://github.com/jackhq)
