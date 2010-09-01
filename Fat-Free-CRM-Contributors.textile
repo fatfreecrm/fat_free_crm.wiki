@@ -12,7 +12,7 @@ The following people have contributed bug fixes and patches to the Fat Free CRM:
   * "Hamish Rickerby":http://github.com/rickerbh
   * "Jack Tang":http://github.com/jacktang
   * "Jim Gay":http://github.com/saturnflyer
-  * "Jose Luis Gordo Romero":http://github.com/jose-gordo
+  * "Jose Luis Gordo Romero":http://github.com/jose-gordo ("Tractis":http://github.com/tractis)
   * "Lana Dvorkin":http://github.com/lanadv
   * "Louis Nyffenegger":http://github.com/snyff
   * "Martin Trejo":http://github.com/chillicoder
