@@ -51,6 +51,7 @@ h3. United Kingdom
 h3. United States
  * "App Ventures, LLC":http://appventuresllc.com
  * "Barnett Shale jobs":http://www.barnettshalejobs.com
+ * "Bendyworks":http://bendyworks.com
  * "Bryce McDonnell":http://www.brycemcdonnell.com
  * "CabinRentals.us":http://cabinrentals.us
  * "Classleaf":http://www.classleaf.com 
