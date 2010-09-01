@@ -16,6 +16,7 @@ h3. User's Guide
   ** [[Accounts]]
   ** [[Tasks]]
   ** [[Opportunities]]
+  ** [[Leads]]
   ** [[Campaigns]]
   ** [[Navigation Bar]]
 
