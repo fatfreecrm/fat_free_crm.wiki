@@ -69,7 +69,25 @@ h3. Default Access
 
 Default Access determines how data is stored.  This applies to accounts, contacts, oppurtunities, and all other CRM data.
 
+|_. :user_signup: |_. Explanation |
+| "Private" | private access, only for the creator of the record. This is the default. |
+| "Public" | public access, share with everyone. |
+| "Shared" | shared with selected accounts, should be selected by the user. |
+
 h3. Background Information
+
+Specifies the names of data that should have background information displayed. By default no background information is shown.  Available options are:
+* :account
+* :campaign
+* :contact
+* :lead
+* :opportunity
+* :task
+
+|_.  :background_info: |_. Explanation |
+| [] | No background information on any kinds of information |
+| [:account] | Background information on Accounts only |
+| [:account, :contact] | Background information on both accounts and contacts |
 
 h3. Address Format
 
