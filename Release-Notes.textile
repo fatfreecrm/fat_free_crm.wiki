@@ -1,1 +1,21 @@
-0.9.6 TBD.
+*0.9.7*: Sep 6, 2009
+
+<hr size="1" color="silver">
+*0.9.6*: Aug 24, 2009
+* Implemented Admin interface to manage users. This includes creating, editing, and deleting users, as well as approving, suspending, and reactivating user accounts.
+<br>
+* Added new @:user_signup setting@ setting in @config/settings.yml@ to control user signups. Possible values are:
+<br>
+  ** @:not_allowed@ -- (__default value__) users can only be added by system administrator.
+  ** @:allowed@ -- users can sign up and use the system once they have registered.
+  ** @:needs_approval@ -- users can sign up but must be approved before they can use the system.
+<br>
+* Created @rake crm:setup:admin@ task to create admin user. @rake crm:setup@ now invokes this task by default.
+<br>
+* Added timezone support. Fat Free CRM captures local time as reported by the web browser and adjusts all time values accordingly.
+<br>
+* Implemented plugin dependencies to be able to change plugin loading order.
+<br>
+* Updated settings to allow Fat Free CRM to run from a subdirectory.
+<br>
+* Added warning about database reset in @rake crm:setup@ task.
