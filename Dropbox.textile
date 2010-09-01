@@ -1,6 +1,6 @@
 h3. Email Dropbox feature
 
-This feature enables attach emails (similar to comments) to elements by mail.
+This feature enables attaching emails as asset notes by forwarding or copying emails to dropbox address.
 
 h4. Use cases
 
