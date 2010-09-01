@@ -52,4 +52,4 @@ If the test passed, you are ready! automate the email crawler (dropbox) task:
     *** <code>cd /path/to/ffc; rake RAILS_ENV=production crm:dropbox:run</code>
     *** <code> */5 * * * *  bash -c 'cd /path/to/ffc; /pathtorake/rake crm:dropbox:run RAILS_ENV=production'  >/dev/null 2&>1  </code>
 
-(Remember to check that permissions for cronuser match appfolder)
+(Remember to check that permissions for appfolder match cronuser)
