@@ -10,6 +10,7 @@ h3. Belgium - France
 
 h3. Canada
 * "EmiAir Technologies Corporation":http://www.emiair.ca
+* "Code Rubik":http://www.coderubik.com
 
 h3. Finland
  * "Tietoteema oy":http://www.tietoteema.fi
