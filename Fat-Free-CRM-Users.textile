@@ -5,6 +5,7 @@ h3. Australia
 
 h3. Belgium - France
 * "IBUA DATA":http://www.ibuadata.com
+* "Limnee":http://www.limnee.com
 
 h3. India
 * "Pragmatic":http://www.pragtech.co.in
