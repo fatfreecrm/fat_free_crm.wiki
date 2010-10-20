@@ -61,7 +61,7 @@ h3. User Signup
 
 The user signup option determines whether users will be able to come to the site and signup to use your CRM. 
 
-|_. :per_user_locale: |_. Explanation |
+|_. :user_signup: |_. Explanation |
 | :allowed | users can sign up and use the system once they have registered. |
 | :not_allowed | users can only be added by system administrator. This is the default. |
 | :needs_approval | users can sign up but must be approved before they can use the system. |
@@ -70,7 +70,7 @@ h3. Default Access
 
 Default Access determines how data is stored.  This applies to accounts, contacts, oppurtunities, and all other CRM data.
 
-|_. :user_signup: |_. Explanation |
+|_. :default_access: |_. Explanation |
 | "Private" | private access, only for the creator of the record. This is the default. |
 | "Public" | public access, share with everyone. |
 | "Shared" | shared with selected accounts, should be selected by the user. |
