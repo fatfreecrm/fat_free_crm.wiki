@@ -4,7 +4,7 @@ Fat Free CRM supports MySQL and SQLite databases. The source code comes with two
 
 <code>$ cp config/database.mysql.yml config/database.yml</code>
 
-If you want to use sqlite you may need to change your Gemfile as following
+If you want to use sqlite with the rails 3 branch you may need to change your Gemfile as following
 <code># gem 'mysql2',               '>= 0.2.6' </code>
 <code>gem 'sqlite3',              :require => 'sqlite3'</code>
 commenting the mysql line and adding the gem for sqlite
