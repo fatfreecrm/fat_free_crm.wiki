@@ -9,7 +9,7 @@ The following is the list of Fat Free CRM plugins hosted at Github. Please conta
 * "crm_highrise_importer":http://github.com/michaeldv/crm_highrise_importer
 * "crm_invoices":http://github.com/bkd/crm_invoices
 * "crm_issues":http://github.com/pccl/crm_issues
-* "crm_merge_contacts":http://github.com/crossroads/crm_merge_contacts
+* "crm_merge":https://github.com/crossroads/crm_merge
 * "crm_products":http://github.com/tractis/crm_products
 * "crm_salesforce_importer":http://github.com/tommeier/crm_salesforce_importer
 * "crm_sample_plugin":http://github.com/michaeldv/crm_sample_plugin
