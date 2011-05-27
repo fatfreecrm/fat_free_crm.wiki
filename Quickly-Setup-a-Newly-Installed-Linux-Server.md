@@ -12,7 +12,7 @@ It runs the following steps:
 * Configure PostgreSQL
 * Install RVM & Ruby 1.9.2
 * Install Passenger
-* Install Fat Free CRM, and was written to get Fat Free CRM running as 
+* Install Fat Free CRM
 * Configure Fat Free CRM database settings
 * Install Fat Free CRM production gems to vendor/gems
 * Create & migrate Fat Free CRM database & load settings
