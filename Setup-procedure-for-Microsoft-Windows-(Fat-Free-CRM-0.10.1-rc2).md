@@ -11,7 +11,7 @@ This procedure is provided without any express or implied warranty. Installing a
 ### Preconditions
 
 Fresh installation of Microsoft Windows XP SP3, Vista SP2 or 7 **32-bit** (physical or VM)  
-Working network connection with a **fixed IP address**  
+Single, working network connection with a **fixed IP address**  
 512Mb RAM (XP VM),  768Mb RAM (XP Physical), 1Gb RAM (Vista, 7 VM), 1.5Gb RAM (Vista, 7 Physical)  
 3Gb of free disk space, NTFS formatted  
 User Account Control disabled on Vista and 7  
