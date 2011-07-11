@@ -1,6 +1,6 @@
 ### Introduction
 
-This procedure enables installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers using stack installers for reliability. It has been successfully tested with Windows XP SP3, Vista SP2 and 7.
+This procedure enables reliable installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers using stack installers. It has been successfully tested with Windows XP SP3, Vista SP2 and 7.
 
 ### Preconditions
 
