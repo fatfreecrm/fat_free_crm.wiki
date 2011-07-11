@@ -1,0 +1,21 @@
+### Introduction
+
+This procedure enables installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers. I have tested it successfully with Windows XP SP3, Vista SP2 and 7.
+
+### Preconditions
+
+Fresh installation of Microsoft Windows XP SP3, Vista SP2 or 7 (physical or VM)
+Working network connection with a fixed IP address
+3Gb of free disk space
+User Account Control disabled on Vista and 7
+Ability to use the Windows GUI and command prompt
+
+### Caution!
+
+If you intend to deploy Fat Free CRM in a production environment there is more work involved to achieve an acceptable level of performance and security.
+
+### Software you will need to download
+
+**railsinstaller 1.2.0** from http://www.railsinstaller.org  
+**xampp-win32-1.7.4-VC6-installer.exe** from http://www.apachefriends.org/en/xampp-windows.html  
+**rubygems-1.8.5.zip** from http://rubygems.org/pages/download  
