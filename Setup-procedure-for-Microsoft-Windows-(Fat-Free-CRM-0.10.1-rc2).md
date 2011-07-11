@@ -6,7 +6,7 @@ This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL stor
 
 ### Disclaimer
 
-This procedure is provided without any express or implied warranty. Installing any software on a computer can have unintended consequences (eg. your computer wont boot afterwards) therefore you should back up any important files before trying this at your own risk! 
+This procedure is provided without any express or implied warranty. Installing any software on a computer can have unintended consequences therefore you should back up any important files before trying this (at your own risk!) 
 
 ### Preconditions
 
