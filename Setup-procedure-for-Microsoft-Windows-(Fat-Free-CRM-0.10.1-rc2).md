@@ -4,10 +4,10 @@ This procedure enables reliable installation of Fat Free CRM 0.10.1-rc2 with MyS
 
 ### Preconditions
 
-Fresh installation of Microsoft Windows XP SP3, Vista SP2 or 7 (physical or VM)
-Working network connection with a fixed IP address
-3Gb of NTFS formatted free disk space
-User Account Control disabled on Vista and 7
+Fresh installation of Microsoft Windows XP SP3, Vista SP2 or 7 (physical or VM)  
+Working network connection with a fixed IP address  
+3Gb of NTFS formatted free disk space  
+User Account Control disabled on Vista and 7  
 Ability to use the Windows GUI and command prompt
 
 ### Caution!
