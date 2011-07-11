@@ -2,7 +2,7 @@
 
 ### Introduction
 
-This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers using stack installers to avoid all the problems "new users" have setting up Ruby on Rails. It has been successfully used with Windows XP SP3, Vista SP2 and Windows 7. There are many things that could be done differently and/or better - I tried to find the most straightforward way for my colleagues to run Fat Free CRM on Windows and if you are trying to do the same then this is for you.
+This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers using stack installers to avoid the problems "new users" have setting up Ruby on Rails. It has been successfully used with Windows XP SP3, Vista SP2 and Windows 7. There are many things that could be done differently and/or better - I tried to find the most straightforward way for my colleagues to run Fat Free CRM on Windows and if you are trying to do the same then this is for you.
 
 ### Disclaimer
 
@@ -21,7 +21,7 @@ Ability to manually configure any firewall software in use
 
 ### Caution!
 
-If you intend to deploy Fat Free CRM in a production environment there is more work involved to achieve an acceptable level of performance and security. The versions of software I used may not be the most recent and may have security issues that you should review. Installing the operating system, server stack, application and data on the same physical disk will not provide sufficient performance in production use. 
+If you intend to deploy Fat Free CRM in a production environment there is more work involved to achieve an acceptable level of performance and security. The versions of software I used may not be the most recent and may have security issues that you should review. Installing the operating system, server stack, application and data on the same physical disk will not provide sufficient performance in production use. You should consider running the software and stack under a separate and limited user account to restrict file system access in the event of intrusion.
 
 ### Software you will need to download
 
