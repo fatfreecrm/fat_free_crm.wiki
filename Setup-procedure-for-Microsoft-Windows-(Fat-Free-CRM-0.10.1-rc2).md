@@ -2,7 +2,7 @@
 
 ### Introduction
 
-This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers using stack installers to avoid all the problems "new users" have setting up Ruby on Rails. It has been successfully used with Windows XP SP3, Vista SP2 and 7.
+This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers using stack installers to avoid all the problems "new users" have setting up Ruby on Rails. It has been successfully used with Windows XP SP3, Vista SP2 and Windows 7.
 
 ### Disclaimer
 
@@ -31,4 +31,4 @@ Fat Free CRM **0.10.1-rc2** from https://github.com/michaeldv/fat_free_crm/downl
 **rubygems-1.8.5.zip** from http://rubygems.org/pages/download  
 **mysql-5.5.8-win32.zip** from http://downloads.mysql.com/archives.php?p=mysql-5.5&v=5.5.8  
 
-If you do not have a notepad app that can recognize different character sets (Windows Notepad is not really up to the task then I suggest downloading Metapad 3.6 from http://liquidninja.com/metapad/download.html
+If you do not have a notepad app that can recognize different character sets (Windows Notepad is not really up to the task) then I suggest **Metapad 3.6** from http://liquidninja.com/metapad/download.html
