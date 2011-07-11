@@ -1,4 +1,4 @@
-11-7-2011 under construction!  
+7-11-2011 under construction!  
 
 ### Introduction
 
@@ -19,6 +19,8 @@ If you intend to deploy Fat Free CRM in a production environment there is more w
 
 ### Software you will need to download
 
+Fat Free CRM **0.10.1-rc2** from https://github.com/michaeldv/fat_free_crm/downloads  
 **railsinstaller 1.2.0** from http://www.railsinstaller.org  
 **xampp-win32-1.7.4-VC6-installer.exe** from http://www.apachefriends.org/en/xampp-windows.html  
 **rubygems-1.8.5.zip** from http://rubygems.org/pages/download  
+**mysql-5.5.8-win32.zip** from http://downloads.mysql.com/archives.php?p=mysql-5.5&v=5.5.8  
