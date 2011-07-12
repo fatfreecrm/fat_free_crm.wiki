@@ -108,7 +108,7 @@ to
 
 **then save the file**  
 
-6.A go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor and paste in the following code block just above **end**  
+6.A go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor, scroll down and paste in the following code block just above **end**  
 
        config.action_mailer.perform_deliveries = true
 
