@@ -139,6 +139,6 @@ then double check to make sure **end** is still the last line of the file and **
 
 ###8.0 Run Fat Free CRM
 
-8.1  **CMD** rails server -e production
+8.1  **CMD** rails server -e production  
 8.2  wait for server start (can take 30 seconds) a timed server log will appear when it's ready  
 8.3  the application is available on the local machine at http://127.0.0.1:3000  
