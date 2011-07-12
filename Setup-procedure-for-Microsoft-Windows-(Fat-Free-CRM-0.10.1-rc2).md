@@ -92,7 +92,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 
 6.1 at this point you will need to edit 3 different text files with a UNIX compatible editor. Windows notepad is NOT suitable. If you do not have a different editor please scroll up to **Software to download before you begin** and download metapad from the link, then unzip and run it. The files can be dragged and dropped straight in to metapad.  
 6.2 in Windows Explorer go to **C:\railsinstaller\ffcrm\config** and open **database.mysql.yml** in your editor  
-6.3 scroll down to the section with **production:**  
+6.3 scroll down to the **production:** section  
 6.4 type the MySQL password you wrote down in step 1.A beside password: leaving a space after the colon  
 6.5 add a line under **socket: /tmp/mysql.sock** that says **host: 127.0.0.1**  
   
