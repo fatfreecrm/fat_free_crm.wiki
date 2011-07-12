@@ -180,4 +180,11 @@ then click OK to the dialogs
 10.3  how to harden the application for improved security  
   
   
-_Developed by the Pinstripes Server Lab, July 2011_
+_Developed by the Pinstripes Server Lab, July 2011_  
+  
+  
+_Sauces_  
+
+Bundler 10.1.4 failure
+http://stackoverflow.com/questions/6213600/error-fatal-i-dont-handle-protocol-git-when-using-bundle-install  
+  
