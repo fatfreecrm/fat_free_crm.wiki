@@ -185,6 +185,6 @@ _Developed by the Pinstripes Server Lab, July 2011_
   
 _Sauces_  
 
-Bundler 10.1.4 failure
+Bundler 1.0.14 failure  
 http://stackoverflow.com/questions/6213600/error-fatal-i-dont-handle-protocol-git-when-using-bundle-install  
   
