@@ -1,4 +1,4 @@
-7-11-2011 under construction!  
+12-July-2011 v1.0  
 
 ### Introduction
 
