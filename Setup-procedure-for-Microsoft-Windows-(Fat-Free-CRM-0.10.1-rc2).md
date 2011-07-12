@@ -55,4 +55,6 @@ If you do not have a notepad app that can recognize different character sets (Wi
 ###2.0 Install railsinstaller###
 
 2.1  double-click  railsinstaller-1.2.0.exe  then click [Next] to step through
-2.2  accept license, default folder, click **Install**, wait then click **[Finish]**  
+2.2  accept license, default folder, click **Install**, wait, then click **[Finish]**
+2.3  enter a name and email (user@host.org is ok).  When the command completes close the window  
+
