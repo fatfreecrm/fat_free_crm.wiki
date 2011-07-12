@@ -63,7 +63,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 **CMD** means type the command that follows then press Enter  
 
 3.1  unzip rubygems-1.8.5.zip and copy the folder from the zip to C:\RailsInstaller The structure should then be **C:\Railsinstaller\rubygems-1.8.5** with subfolders bin, test, util and more  
-3.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
+3.2  go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 3.3  **CMD** cd C:\Railsinstaller\rubygems-1.8.5  
 3.4  **CMD** ruby setup.rb  
 3.5  **CMD** gem install --no-rdoc --no-ri rake -v 0.8.7  
@@ -75,7 +75,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 **CMD** means type the command that follows then press Enter  
   
 4.1  unzip **mysql-5.5.8-win32.zip** go into the mysql-5.5.8-win32 folder and copy the subfolder **include** to C:\xampp\mysql  The structure should then be **C:\xampp\mysql\include** containing a large nuber of .h files  
-4.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
+4.2  go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 4.3  **CMD** cd C:\railsinstaller\  
 4.4  **CMD** subst X: C:\xampp\mysql  
 4.5  **CMD** gem install --no-rdoc --no-ri mysql2 -v 0.2.7 -- with-mysql-dir=X: --with-mysql-lib=X:\bin --with-mysql-include=X:\include  
@@ -135,7 +135,7 @@ then double check to make sure **end** is still the last line of the file and **
   
 **CMD** means type the command that follows then press Enter  
   
-7.1  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
+7.1  go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 7.2  **CMD** cd C:\railsinstaller\ffcrm\config  
 7.3  **CMD** bundle install  
 7.4  this command takes about 5 minutes to complete and appears to hang several times  
