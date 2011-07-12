@@ -109,7 +109,7 @@ to
 
 **then save the file**  
 
-6.A go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor and paste the following code in just above **end**  
+6.A go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor and paste in the following code block just above **end**  
 
        config.action_mailer.delivery_method = :smtp
 
@@ -124,7 +124,7 @@ to
 
        config.action_mailer.default_url_options = { :host => 'dev.mydomain.com' }  
   
-
+then double check to make sure **end** is the last line of the file and save it.
 
 
 
