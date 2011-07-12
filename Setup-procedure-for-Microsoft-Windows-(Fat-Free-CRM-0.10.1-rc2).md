@@ -190,3 +190,7 @@ http://stackoverflow.com/questions/6213600/error-fatal-i-dont-handle-protocol-gi
   
 Incompatible code in permissions.rb  
 https://github.com/michaeldv/fat_free_crm/issues/50  
+  
+Long discussion on installing mysql2  
+http://rorguide.blogspot.com/2011/03/installing-mysql2-gem-on-ruby-192-and.html  
+  
