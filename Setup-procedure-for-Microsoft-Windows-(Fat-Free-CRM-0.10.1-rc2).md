@@ -127,15 +127,12 @@ to
   
 then double check to make sure **end** is the last line of the file and **save the file.**
 
+###7.0 Configure application and create the database
 
-
-
-
-
-5.3  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**
-5.4  **CMD** cd C:\railsinstaller\ffcrm\config
-5.5  **CMD** dir
-5.6  
+7.1  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**
+7.2  **CMD** cd C:\railsinstaller\ffcrm\config
+7.3  **CMD** bundle install
+7.4    
 
   
  
