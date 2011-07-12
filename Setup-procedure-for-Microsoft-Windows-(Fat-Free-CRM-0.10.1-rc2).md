@@ -35,6 +35,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 
 ### 1.0 Install XAMPP
 
-1.1  double-click  xampp-win32-1.7.4-VC6-installer.exe
-1.2  wait for installer to verify, choose language, default installation folder
-1.3  on **XAMPP Options** screen, tick **Install MySQL as service**, then click Install
+1.1  double-click  xampp-win32-1.7.4-VC6-installer.exe  
+1.2  wait for installer to verify, choose language, default installation folder  
+1.3  on **XAMPP Options** screen, tick **Install MySQL as service**, then click Install  
+
