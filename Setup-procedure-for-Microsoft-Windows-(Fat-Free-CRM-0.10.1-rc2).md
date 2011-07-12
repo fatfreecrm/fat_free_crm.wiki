@@ -1,4 +1,4 @@
-12-July-2011 v1.0  
+_12-July-2011 v1.0 by Pinstripes_  
 
 ### Introduction
 
