@@ -13,7 +13,7 @@ This procedure is provided without any express or implied warranty and using it 
 Fresh installation of Microsoft Windows XP SP3, Vista SP2 or 7 **32-bit** (physical or VM)  
 Single, working network connection with a **fixed IP address** that responds to ping  
 512Mb RAM (XP VM),  768Mb RAM (XP Physical), 1Gb RAM (Vista, 7 VM), 1.5Gb RAM (Vista, 7 Physical)  
-3Gb of NTFS formatted free disk space  
+2Gb of NTFS formatted free disk space  
 User Account Control disabled on Vista and 7  
 Anti-virus software disabled  
 Any 3rd party firewall disabled (Windows firewall is ok)  
