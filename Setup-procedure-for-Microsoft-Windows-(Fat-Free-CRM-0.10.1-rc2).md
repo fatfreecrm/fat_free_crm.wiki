@@ -125,7 +125,7 @@ to
 
        config.action_mailer.default_url_options = { :host => 'dev.mydomain.com' }  
   
-then double check to make sure **end** is the last line of the file and **save the file.**
+then double check to make sure **end** is still the last line of the file and **save the file.**
 
 ###7.0 Configure application and create the database
 
