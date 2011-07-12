@@ -81,8 +81,8 @@ If you do not have a notepad app that can recognize different character sets (Wi
 
 ###5.0 Install the Fat Free CRM application###
 
-5.1  unzip **michaeldv-fat_free_crm-0.10.1-rc2-0-g37bc96e.zip** and copy the folder **michaeldv-fat_free_crm-37bc96e** to C:\RailsInstaller then right click and rename it to FFCRM
-5.3  the structure should then be **C:\RailsInstaller\FFCRM** containing lots of subfolders and files
+5.1  unzip **michaeldv-fat_free_crm-0.10.1-rc2-0-g37bc96e.zip** and copy the folder **michaeldv-fat_free_crm-37bc96e** to C:\RailsInstaller then right click and rename it to FFCRM  
+5.2  the structure should then be **C:\RailsInstaller\FFCRM** containing lots of subfolders and files
 
   
  
