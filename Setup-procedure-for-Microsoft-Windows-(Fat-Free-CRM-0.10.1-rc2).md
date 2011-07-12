@@ -94,7 +94,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 6.6 save the file  
 6.7 in Windows Explorer go to **C:\railsinstaller\ffcrm\config** and rename **database.mysql.yml** to **database.yml**  
 6.8 go to **C:\railsinstaller\ffcrm\lib\fat_free_crm** and open **permissions.rb** in your editor  
-6.9 change line 45 from: 
+    change line 45 from: 
 
           scope :my, lambda { |options = {}|  
 to  
@@ -103,18 +103,29 @@ to
   
 (remove the space and 2 curly brackets after =)  
   
-6.A add a line underneath what you just changed that says:  
+6.9 add a line underneath what you just changed that says:  
   
           options={} unless options  
 
-then save the file  
+**then save the file**  
 
-6.B go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor
+6.A go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor
 
-6.C  
+    scroll down to the bottom of the file and paste the following code in just above **end**  
 
+       config.action_mailer.delivery_method = :smtp
 
+       ActionMailer::Base.smtp_settings = { 
+         :address => "smtp.gmail.com", 
+         :enable_starttls_auto => true, 
+         :port => 587, 
+         :authentication => :plain, 
+         :user_name => "user@domain.com", 
+         :password => 'password' 
+       }
 
+       config.action_mailer.default_url_options = { :host => 'dev.mydomain.com' }  
+  
 
 
 
