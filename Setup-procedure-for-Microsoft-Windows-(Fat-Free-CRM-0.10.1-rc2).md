@@ -70,8 +70,10 @@ If you do not have a notepad app that can recognize different character sets (Wi
 3.6  **CMD** gem install --no-rdoc --no-ri rails3-generators  
 3.7  when command is complete close the Command Prompt Window
 
-###4.0 Install mysql2 lib and libmysql.dll###
-
+###4.0 Install mysql2 lib and libmysql.dll###  
+  
+**CMD** means type the command that follows then press Enter  
+  
 4.1  unzip **mysql-5.5.8-win32.zip** go into the mysql-5.5.8-win32 folder and copy the subfolder **include** to C:\xampp\mysql  The structure should then be **C:\xampp\mysql\include** containing a large nuber of .h files  
 4.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 4.3  **CMD** cd C:\railsinstaller\  
@@ -129,8 +131,10 @@ to
   
 then double check to make sure **end** is still the last line of the file and **save the file.**
 
-###7.0 Configure the application and create the database
-
+###7.0 Configure the application and create the database  
+  
+**CMD** means type the command that follows then press Enter  
+  
 7.1  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 7.2  **CMD** cd C:\railsinstaller\ffcrm\config  
 7.3  **CMD** bundle install  
