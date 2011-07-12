@@ -100,7 +100,7 @@ to
   
           scope :my, lambda { |options =|  
   
-(remove the space and 2 curly brackets after =)  
+**remove the space and 2 curly brackets after =**  
   
 6.9 add a line underneath what you just changed that says:  
   
