@@ -78,10 +78,10 @@ If you do not have a notepad app that can recognize different character sets (Wi
 4.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 4.3  **CMD** cd C:\railsinstaller\  
 4.4  **CMD** subst X: C:\xampp\mysql  
-4.4  **CMD** gem install --no-rdoc --no-ri mysql2 -v 0.2.7 -- with-mysql-dir=X: --with-mysql-lib=X:\bin --with-mysql-include=X:\include  
-4.5  **CMD** gem update bundler  
-4.6  when command is complete close the Command Prompt Window  
-4.7  using Windows Explorer, go to **C:\xampp\mysql\bin** and copy **libmysql.dll** to **C:\RailsInstaller\Ruby1.8.7\bin**  
+4.5  **CMD** gem install --no-rdoc --no-ri mysql2 -v 0.2.7 -- with-mysql-dir=X: --with-mysql-lib=X:\bin --with-mysql-include=X:\include  
+4.6  **CMD** gem update bundler  
+4.7  when command is complete close the Command Prompt Window  
+4.8  using Windows Explorer, go to **C:\xampp\mysql\bin** and copy **libmysql.dll** to **C:\RailsInstaller\Ruby1.8.7\bin**  
 
 ###5.0 Install the Fat Free CRM application###
 
