@@ -16,6 +16,7 @@ Single, working network connection with a **fixed IP address** that responds to 
 3Gb of NTFS formatted free disk space  
 User Account Control disabled on Vista and 7  
 Anti-virus software disabled  
+Any 3rd party firewall disabled (Windows firewall is ok)  
 Ability to use the Windows GUI and command prompt  
 Ability to manually configure any firewall software in use
 
