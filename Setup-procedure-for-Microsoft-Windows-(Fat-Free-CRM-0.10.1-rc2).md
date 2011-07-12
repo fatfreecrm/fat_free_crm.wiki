@@ -129,10 +129,12 @@ then double check to make sure **end** is still the last line of the file and **
 
 ###7.0 Configure application and create the database
 
-7.1  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**
-7.2  **CMD** cd C:\railsinstaller\ffcrm\config
-7.3  **CMD** bundle install
-7.4    
+7.1  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
+7.2  **CMD** cd C:\railsinstaller\ffcrm\config  
+7.3  **CMD** bundle install  
+7.4  this command takes about 5 minutes to complete and appears to hang several times  
+7.5  **CMD** rake db:create RAILS_ENV=production  
+    
 
   
  
