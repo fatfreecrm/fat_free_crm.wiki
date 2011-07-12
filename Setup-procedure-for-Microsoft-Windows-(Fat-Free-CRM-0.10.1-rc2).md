@@ -70,7 +70,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 3.6  **CMD** gem install --no-rdoc --no-ri rails3-generators  
 3.7  when command is complete close the Command Prompt Window
 
-###4.0 Install mysql2 lib and libmysql.dll###  
+###4.0 Install mysql2 lib and libmysql.dll  
   
 **CMD** means type the command that follows then press Enter  
   
