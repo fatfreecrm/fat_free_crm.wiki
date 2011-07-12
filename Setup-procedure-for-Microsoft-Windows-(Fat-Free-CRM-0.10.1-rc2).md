@@ -49,7 +49,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 1.B  go back to the XAMPP control panel (on taskbar or icon in the tray area)  
 1.C  beside **MySql**, click [Stop], count to 5, then click [Start]  
 1.D  go to http://127.0.0.1/phpmyadmin and login with username **root** and password from step 1.A  
-1.E  if login is successful MySQL is running and you can click the exit icon (top left corner of page)  
+1.E  if login is successful MySQL is running and you can click the green exit icon (top left corner of page)  
 1.F  close browser and all windows and restart vm/computer  
 
 ###2.0 Install railsinstaller###
@@ -57,4 +57,8 @@ If you do not have a notepad app that can recognize different character sets (Wi
 2.1  double-click  railsinstaller-1.2.0.exe  then click [Next] to step through  
 2.2  accept license, default folder, click **[Install]**, wait, then click **[Finish]**  
 2.3  enter a name and email (user@host.org is ok).  When the command completes close the window  
+
+###3.0 Install rubygems###
+
+3.1  unzip rubygems-1.8.5.zip and move the folder to C:\RailsInstaller 
 
