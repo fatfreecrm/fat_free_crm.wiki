@@ -90,9 +90,23 @@ If you do not have a notepad app that can recognize different character sets (Wi
 6.2 in Windows Explorer go to **C:\railsinstaller\ffcrm\config** and open **database.mysql.yml** in your editor  
 6.3 scroll down to the section with **production:**  
 6.4 type the MySQL password you wrote down in step 1.A beside password: leaving a space after the colon  
-6.5 add a line at the bottom of this section **host: 127.0.0.1**  
-6.6 save the file
+6.5 add a line under **socket: /tmp/mysql.sock** that says **host: 127.0.0.1**  
+6.6 save the file  
 6.7 in Windows Explorer go to **C:\railsinstaller\ffcrm\config** and rename **database.mysql.yml** to **database.yml**  
+6.8 go to **C:\railsinstaller\ffcrm\lib\fat_free_crm** and open **permissions.rb** in your editor  
+6.9 change line 45 from: 
+
+          scope :my, lambda { |options = {}|  
+to  
+          scope :my, lambda { |options =|  
+  
+(remove the space and 2 curly brackets after =)  
+  
+6.A add a line underneath that says:  
+  
+options={} unless options  
+
+
 
 
 
