@@ -135,5 +135,10 @@ then double check to make sure **end** is still the last line of the file and **
 7.4  this command takes about 5 minutes to complete and appears to hang several times  
 7.5  **CMD** rake db:create RAILS_ENV=production  
 7.6  **CMD** rake crm:setup RAILS_ENV=production  
+7.7  enter the administrator username and password you want when asked (and write them down) then type yes (and press enter) to continue  
 
-###8.0 Run
+###8.0 Run Fat Free CRM
+
+8.1  **CMD** rails server -e production
+8.2  wait for server start (can take 30 seconds) a timed server log will appear when it's ready
+8.3  the application is available on the local machine at http://127.0.0.1:3000  
