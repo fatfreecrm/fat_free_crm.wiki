@@ -194,3 +194,5 @@ https://github.com/michaeldv/fat_free_crm/issues/50
 Long discussion on installing mysql2  
 http://rorguide.blogspot.com/2011/03/installing-mysql2-gem-on-ruby-192-and.html  
   
+Discussion on actionmailer error  
+https://groups.google.com/forum/#!topic/fat-free-crm-users/xyNzc-PL-6g  
