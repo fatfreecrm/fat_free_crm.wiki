@@ -37,19 +37,20 @@ If you do not have a notepad app that can recognize different character sets (Wi
 
 1.1  double-click  xampp-win32-1.7.4-VC6-installer.exe  
 1.2  wait for installer to verify, choose language, default installation folder  
-1.3  on **XAMPP Options** screen, tick **Install MySQL as service**, then click Install, wait, click Finish
-1.4  wait for installation finished message, click OK, click No to the control panel question
-1.5  restart the vm/computer
-1.6  double-click  XAMPP Control Panel icon on desktop, check that MySql has "running" beside it
-1.7  click **Start** beside Apache, if windows firewall is enabled and gives a warning, click UNBLOCK
-1.8  open your browser and go to http://127.0.0.1 choose language
+1.3  on **XAMPP Options** screen, tick **Install MySQL as service**, then click Install, wait, click Finish  
+1.4  wait for installation finished message, click OK, click No to the control panel question  
+1.5  restart the vm/computer  
+1.6  double-click  XAMPP Control Panel icon on desktop, check that MySql has "running" beside it  
+1.7  click **Start** beside Apache, if windows firewall is enabled and gives a warning, click UNBLOCK  
+1.8  open your browser and go to http://127.0.0.1 choose language  
 1.9  click **Security** in left column, scroll down page that opens, click xamppsecurity.php link  
-1.A  enter a MySQL root password and click **Password changing** then write it down
-1.B  Go back to the XAMPP control panel (on taskbar or icon in the tray area)
-1.C  Beside **MySql**, click Stop, count to 5, then click Start
-1.D  Go to http://127.0.0.1/phpmyadmin and login with username **root** and password from step 1.A
-1.E  If login is successful MySQL is running and you can click the exit icon (top left corner of page)
-1.F  close browser and all windows and restart vm/computer
+1.A  enter a MySQL root password and click **Password changing** then write it down  
+1.B  go back to the XAMPP control panel (on taskbar or icon in the tray area)  
+1.C  beside **MySql**, click Stop, count to 5, then click Start  
+1.D  go to http://127.0.0.1/phpmyadmin and login with username **root** and password from step 1.A  
+1.E  if login is successful MySQL is running and you can click the exit icon (top left corner of page)  
+1.F  close browser and all windows and restart vm/computer  
+
 
 
 
