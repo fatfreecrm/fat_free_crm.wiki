@@ -107,6 +107,11 @@ to
   
           options={} unless options  
 
+then save the file  
+
+6.B go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor
+
+6.C  
 
 
 
