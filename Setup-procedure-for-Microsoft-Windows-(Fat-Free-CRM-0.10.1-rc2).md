@@ -188,3 +188,5 @@ _Sauces_
 Bundler 1.0.14 failure  
 http://stackoverflow.com/questions/6213600/error-fatal-i-dont-handle-protocol-git-when-using-bundle-install  
   
+Incompatible code in permissions.rb  
+https://github.com/michaeldv/fat_free_crm/issues/50  
