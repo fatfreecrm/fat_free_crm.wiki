@@ -63,7 +63,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 3.1  unzip rubygems-1.8.5.zip and copy the folder from the zip to C:\RailsInstaller The structure should then be **C:\Railsinstaller\rubygems-1.8.5** with subfolders bin, test, util and more  
 3.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 3.3  **CMD** cd C:\Railsinstaller\rubygems-1.8.5  
-3.4  **CMD** ruby setup.rb  (wait for command to complete)  
+3.4  **CMD** ruby setup.rb  
 3.5  **CMD** gem install --no-rdoc --no-ri rake -v 0.8.7  
 3.6  **CMD** gem install --no-rdoc --no-ri rails3-generators  
 3.7  when command is complete close the Command Prompt Window
@@ -72,14 +72,17 @@ If you do not have a notepad app that can recognize different character sets (Wi
 
 4.1  unzip **mysql-5.5.8-win32.zip** go into the mysql-5.5.8-win32 folder and copy the subfolder **include** to C:\xampp\mysql  The structure should then be **C:\xampp\mysql\include** containing a large nuber of .h files  
 4.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
-4.3  **CMD** cd C:\Railsinstaller\  
+4.3  **CMD** cd C:\railsinstaller\  
 4.4  **CMD** subst X: C:\xampp\mysql  
 4.4  **CMD** gem install --no-rdoc --no-ri mysql2 -v 0.2.7 -- with-mysql-dir=X: --with-mysql-lib=X:\bin --with-mysql-include=X:\include  
 4.5  **CMD** gem update bundler  
 4.6  when command is complete close the Command Prompt Window  
 4.7  using Windows Explorer, go to **C:\xampp\mysql\bin** and copy libmysql.dll to **C:\RailsInstaller\Ruby1.8.7\bin**  
 
-** THE RAILS SERVER INSTALLATION IS NOW COMPLETE **  
+###5.0 Install the Fat Free CRM application###
+
+5.1  unzip **michaeldv-fat_free_crm-0.10.1-rc2-0-g37bc96e.zip** and copy the folder **michaeldv-fat_free_crm-37bc96e** to C:\RailsInstaller then right click and rename it to FFCRM
+5.3  the structure should then be **C:\RailsInstaller\FFCRM** containing lots of subfolders and files
 
   
  
