@@ -93,8 +93,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 6.5 add a line under **socket: /tmp/mysql.sock** that says **host: 127.0.0.1**  
 6.6 save the file  
 6.7 in Windows Explorer go to **C:\railsinstaller\ffcrm\config** and rename **database.mysql.yml** to **database.yml**  
-6.8 go to **C:\railsinstaller\ffcrm\lib\fat_free_crm** and open **permissions.rb** in your editor  
-    change line 45 from: 
+6.8 go to **C:\railsinstaller\ffcrm\lib\fat_free_crm** and open **permissions.rb** in your editor and change line 45 from: 
 
           scope :my, lambda { |options = {}|  
 to  
