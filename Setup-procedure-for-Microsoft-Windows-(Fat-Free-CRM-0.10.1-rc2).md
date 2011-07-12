@@ -109,9 +109,7 @@ to
 
 **then save the file**  
 
-6.A go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor
-
-    scroll down to the bottom of the file and paste the following code in just above **end**  
+6.A go to **C:\railsinstaller\ffcrm\config\environments** and open **production.rb** in your editor and paste the following code in just above **end**  
 
        config.action_mailer.delivery_method = :smtp
 
