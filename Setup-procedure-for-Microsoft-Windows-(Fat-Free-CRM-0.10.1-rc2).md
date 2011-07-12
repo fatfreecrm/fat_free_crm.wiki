@@ -154,4 +154,13 @@ then double check to make sure **end** is still the last line of the file and **
               Port number: 3000  
  
 then click OK to the dialogs  
-9.5  you can then type http://192.168.1.1:3000 (use your own IP address) to access Fat Free CRM  
+9.5  you can then type http://192.168.1.1:3000 (replace 192.168.1.1 with your own IP address) to access Fat Free CRM from any computer on your local subnet  
+
+###10.0 Coming up in part 2 (when i have time or if someone else writes it first)  
+
+10.1  how to launch the application as a windows service
+10.2  how to add a confirmation dialog when deleting leads
+10.3  how to harden the application for improved security  
+  
+  
+Developed by the Pinstripes Server Lab, July 2011
