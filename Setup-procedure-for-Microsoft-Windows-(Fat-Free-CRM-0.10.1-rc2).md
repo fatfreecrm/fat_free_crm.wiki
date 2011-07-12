@@ -23,7 +23,7 @@ Ability to manually configure any firewall software in use
 
 If you intend to deploy Fat Free CRM in a production environment there is more work involved to achieve an acceptable level of performance and security. The versions of software I used may not be the most recent and may have security issues that you should review. Installing the operating system, server stack, application and data on the same physical disk will not provide sufficient performance in production use. You should consider running the software and stack under a separate and limited user account to restrict file system access in the event of intrusion.
 
-### Software you will need to download
+### Software to download before you begin
 
 Fat Free CRM **0.10.1-rc2** from https://github.com/michaeldv/fat_free_crm/downloads  
 **railsinstaller 1.2.0** from http://www.railsinstaller.org  
@@ -50,6 +50,11 @@ If you do not have a notepad app that can recognize different character sets (Wi
 1.D  go to http://127.0.0.1/phpmyadmin and login with username **root** and password from step 1.A  
 1.E  if login is successful MySQL is running and you can click the exit icon (top left corner of page)  
 1.F  close browser and all windows and restart vm/computer  
+
+###2.0 Install railsinstaller###
+
+2.1  
+
 
 
 
