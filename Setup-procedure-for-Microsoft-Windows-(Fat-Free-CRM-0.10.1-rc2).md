@@ -103,9 +103,10 @@ to
   
 (remove the space and 2 curly brackets after =)  
   
-6.A add a line underneath that says:  
+6.A add a line underneath what you just changed that says:  
   
-options={} unless options  
+          options={} unless options  
+
 
 
 
