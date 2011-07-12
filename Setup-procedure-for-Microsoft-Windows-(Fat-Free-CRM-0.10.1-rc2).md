@@ -98,6 +98,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 
           scope :my, lambda { |options = {}|  
 to  
+  
           scope :my, lambda { |options =|  
   
 (remove the space and 2 curly brackets after =)  
