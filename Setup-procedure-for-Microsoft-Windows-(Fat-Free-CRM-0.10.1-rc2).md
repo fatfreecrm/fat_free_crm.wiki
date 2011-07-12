@@ -158,8 +158,8 @@ then click OK to the dialogs
 
 ###10.0 Coming up in part 2 (when i have time or if someone else writes it first)  
 
-10.1  how to launch the application as a windows service
-10.2  how to add a confirmation dialog when deleting leads
+10.1  how to launch the application as a windows service  
+10.2  how to add a confirmation dialog when deleting leads  
 10.3  how to harden the application for improved security  
   
   
