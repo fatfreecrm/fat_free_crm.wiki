@@ -145,12 +145,13 @@ then double check to make sure **end** is still the last line of the file and **
 
 ###9.0 Open firewall for network access
 
-9.1  The server listens on port 3000 so this must be opened at the firewall to allow access from the network  
-9.2  On Windows Vista or 7 go to the Control Panel, then the **Network and Sharing Center**, then click Windows Firewall (bottom left) then **Change settings** (on the right). Go to step 9.4  
-9.3  On Windows XP go to the Control Panel, then **Network and Internet Connections**, then click Windows Firewall at the bottom  
+9.1  the server listens on port 3000 so this must be opened at the firewall to allow access from the network  
+9.2  on Windows Vista or 7 go to the Control Panel, then the **Network and Sharing Center**, then click Windows Firewall (bottom left) then **Change settings** (on the right). Go to step 9.4  
+9.3  on Windows XP go to the Control Panel, then **Network and Internet Connections**, then click Windows Firewall at the bottom  
 9.4  when the Windows Firewall Settings dialog box appears, click the Exceptions tab, then click [Add port] and use the following:  
   
               Name:        Rails
               Port number: 3000  
  
 then click OK to the dialogs  
+9.5  you can then type http://192.168.1.1:3000 (use your own IP address) to access Fat Free CRM  
