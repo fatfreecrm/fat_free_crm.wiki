@@ -98,9 +98,9 @@ If you do not have a notepad app that can recognize different character sets (Wi
           scope :my, lambda { |options = {}|  
 to  
   
-          scope :my, lambda { |options =|  
+          scope :my, lambda { |options|  
   
-**remove the space and 2 curly brackets after =**  
+**delete everything after options including all spaces**  
   
 6.9 add a line underneath what you just changed that says:  
   
@@ -127,14 +127,13 @@ to
   
 then double check to make sure **end** is still the last line of the file and **save the file.**
 
-###7.0 Configure application and create the database
+###7.0 Configure the application and create the database
 
 7.1  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
 7.2  **CMD** cd C:\railsinstaller\ffcrm\config  
 7.3  **CMD** bundle install  
 7.4  this command takes about 5 minutes to complete and appears to hang several times  
 7.5  **CMD** rake db:create RAILS_ENV=production  
-    
+7.6  **CMD** rake crm:setup RAILS_ENV=production  
 
-  
- 
+###8.0 Run
