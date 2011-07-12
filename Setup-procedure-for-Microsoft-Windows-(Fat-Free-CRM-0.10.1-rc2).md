@@ -59,6 +59,8 @@ If you do not have a notepad app that can recognize different character sets (Wi
 2.3  enter a name and email (user@host.org is ok).  When the command completes close the window  
 
 ###3.0 Install rubygems, rake and other libs###
+  
+**CMD** means type the command that follows then press Enter  
 
 3.1  unzip rubygems-1.8.5.zip and copy the folder from the zip to C:\RailsInstaller The structure should then be **C:\Railsinstaller\rubygems-1.8.5** with subfolders bin, test, util and more  
 3.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
