@@ -142,3 +142,12 @@ then double check to make sure **end** is still the last line of the file and **
 8.1  **CMD** rails server -e production  
 8.2  wait for server start (can take 30 seconds) a timed server log will appear when it's ready  
 8.3  the application is available on the local machine at http://127.0.0.1:3000  
+
+###9.0 Open firewall for network access
+
+9.1  The server listens on port 3000 so this must be opened at the firewall to allow access from the network
+9.2  On Windows Vista or 7 go to the **Network and Sharing Center** then click Windows Firewall (bottom left) then **Change settings** (on the right), then when the Windows Firewall Settings dialog box appears, click the Exceptions tab, then click [Add port] and use the following:  
+              Name:        Rails
+              Port number: 3000  
+then click OK to the dialogs  
+ 
