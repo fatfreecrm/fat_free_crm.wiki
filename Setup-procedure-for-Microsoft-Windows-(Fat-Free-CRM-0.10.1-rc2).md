@@ -104,7 +104,7 @@ to
   
           scope :my, lambda { |options|  
   
-**delete everything after options including all spaces**  
+**delete everything between options and the vertical line**  
   
 6.9 add a line underneath what you just changed that says:  
   
