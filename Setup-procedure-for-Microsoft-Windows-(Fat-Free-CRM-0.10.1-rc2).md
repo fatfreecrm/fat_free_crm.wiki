@@ -32,3 +32,9 @@ Fat Free CRM **0.10.1-rc2** from https://github.com/michaeldv/fat_free_crm/downl
 **mysql-5.5.8-win32.zip** from http://downloads.mysql.com/archives.php?p=mysql-5.5&v=5.5.8  
 
 If you do not have a notepad app that can recognize different character sets (Windows Notepad is not really up to the task) then I suggest **Metapad 3.6** from http://liquidninja.com/metapad/download.html
+
+### 1.0 Install XAMPP
+
+1.1  double-click  xampp-win32-1.7.4-VC6-installer.exe
+1.2  wait for installer to verify, choose language, default installation folder
+1.3  on **XAMPP Options** screen, tick **Install MySQL as service**, then click Install
