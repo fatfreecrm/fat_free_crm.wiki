@@ -145,9 +145,11 @@ then double check to make sure **end** is still the last line of the file and **
 
 ###9.0 Open firewall for network access
 
-9.1  The server listens on port 3000 so this must be opened at the firewall to allow access from the network
+9.1  The server listens on port 3000 so this must be opened at the firewall to allow access from the network  
 9.2  On Windows Vista or 7 go to the **Network and Sharing Center** then click Windows Firewall (bottom left) then **Change settings** (on the right), then when the Windows Firewall Settings dialog box appears, click the Exceptions tab, then click [Add port] and use the following:  
+  
               Name:        Rails
               Port number: 3000  
+ 
 then click OK to the dialogs  
  
