@@ -2,7 +2,7 @@ _12-July-2011 v1.0 by Pinstripes_
 
 ### Introduction
 
-This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers. I used stack installers to avoid many problems "new users" have setting up a Rails server. It works with Windows XP SP3, Vista SP2 and Windows 7. There are many things that could be done differently and/or better - I tried to find the most straightforward way for my cow orkers to try out Fat Free CRM on Windows and if you are trying to do the same then this is for you.
+This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers. I used stack installers to avoid many problems "new users" have setting up a Rails server. It works with Windows XP SP3, Vista SP2 and Windows 7. There are many things that could be done differently and/or better - I tried to find the most straightforward way for my colleagues to try out Fat Free CRM on Windows and if you are trying to do the same then this is for you.
 
 ### Disclaimer
 
