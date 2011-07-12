@@ -42,7 +42,7 @@ If you do not have a notepad app that can recognize different character sets (Wi
 1.4  wait for installation finished message, click OK, click No to the control panel question  
 1.5  restart the vm/computer  
 1.6  double-click  XAMPP Control Panel icon on desktop, check that MySql has "running" beside it  
-1.7  click **[Start]** beside Apache, if windows firewall is enabled and gives a warning, click [UNBLOCK] 
+1.7  click **[Start]** beside Apache, if windows firewall is enabled and gives a warning, click [UNBLOCK]  
 1.8  open your browser and go to http://127.0.0.1 choose language  
 1.9  click **Security** in left column, scroll down page that opens, click xamppsecurity.php link  
 1.A  enter a MySQL root password and click **Password changing** then write it down  
