@@ -84,5 +84,23 @@ If you do not have a notepad app that can recognize different character sets (Wi
 5.1  unzip **michaeldv-fat_free_crm-0.10.1-rc2-0-g37bc96e.zip** and copy the folder **michaeldv-fat_free_crm-37bc96e** to C:\RailsInstaller then right click and rename it to FFCRM  
 5.2  the structure should then be **C:\RailsInstaller\FFCRM** containing lots of subfolders and files
 
+###6.0 Edit configuration files###
+
+6.1 at this point you will need to edit 3 different text files with a UNIX compatible editor. Windows notepad is NOT suitable. If you do not have a different editor please scroll up to **Software to download before you begin** and download metapad from the link, then unzip and run it. The files can be dragged and dropped straight in to metapad.  
+6.2 in Windows Explorer go to **C:\railsinstaller\ffcrm\config** and open **database.mysql.yml** in your editor
+6.3 scroll down to the section with **production:**
+6.4 type the MySQL password you wrote down in step 1.A beside password: leaving a space after the colon, for example **password: mypass**  
+
+
+
+
+
+
+
+5.3  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**
+5.4  **CMD** cd C:\railsinstaller\ffcrm\config
+5.5  **CMD** dir
+5.6  
+
   
  
