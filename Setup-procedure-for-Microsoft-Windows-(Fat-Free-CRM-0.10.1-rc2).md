@@ -66,3 +66,14 @@ If you do not have a notepad app that can recognize different character sets (Wi
 3.4  **CMD** ruby setup.rb  (wait for command to complete)  
 3.5  **CMD** gem install --no-rdoc --no-ri rake -v 0.8.7  
 3.6  **CMD** gem install --no-rdoc --no-ri rails3-generators  
+3.7  when command is complete 
+
+###4.0 Install mysql2 lib and libmysql.dll###
+
+4.1  unzip **mysql-5.5.8-win32.zip** go into the mysql-5.5.8-win32 folder and copy the subfolder **include** to C:\xampp\mysql  The structure should then be **C:\xampp\mysql\include** containing a large nuber of .h files  
+4.2  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
+4.3  **CMD** cd C:\Railsinstaller\  
+4.4  **CMD** subst X: C:\xampp\mysql  
+4.4  **CMD** gem install --no-rdoc --no-ri mysql2 -v 0.2.7 -- with-mysql-dir=X: --with-mysql-lib=X:\bin --with-mysql-include=X:\include
+  
+ 
