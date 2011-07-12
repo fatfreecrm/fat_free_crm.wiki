@@ -42,12 +42,12 @@ If you do not have a notepad app that can recognize different character sets (Wi
 1.4  wait for installation finished message, click OK, click No to the control panel question  
 1.5  restart the vm/computer  
 1.6  double-click  XAMPP Control Panel icon on desktop, check that MySql has "running" beside it  
-1.7  click **Start** beside Apache, if windows firewall is enabled and gives a warning, click UNBLOCK  
+1.7  click **[Start]** beside Apache, if windows firewall is enabled and gives a warning, click [UNBLOCK] 
 1.8  open your browser and go to http://127.0.0.1 choose language  
 1.9  click **Security** in left column, scroll down page that opens, click xamppsecurity.php link  
 1.A  enter a MySQL root password and click **Password changing** then write it down  
 1.B  go back to the XAMPP control panel (on taskbar or icon in the tray area)  
-1.C  beside **MySql**, click Stop, count to 5, then click Start  
+1.C  beside **MySql**, click [Stop], count to 5, then click [Start]  
 1.D  go to http://127.0.0.1/phpmyadmin and login with username **root** and password from step 1.A  
 1.E  if login is successful MySQL is running and you can click the exit icon (top left corner of page)  
 1.F  close browser and all windows and restart vm/computer  
@@ -55,6 +55,6 @@ If you do not have a notepad app that can recognize different character sets (Wi
 ###2.0 Install railsinstaller###
 
 2.1  double-click  railsinstaller-1.2.0.exe  then click [Next] to step through  
-2.2  accept license, default folder, click **Install**, wait, then click **[Finish]**  
+2.2  accept license, default folder, click **[Install]**, wait, then click **[Finish]**  
 2.3  enter a name and email (user@host.org is ok).  When the command completes close the window  
 
