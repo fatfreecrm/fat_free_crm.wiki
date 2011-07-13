@@ -62,13 +62,13 @@ If you do not have a notepad app that can recognize different character sets (Wi
   
 **CMD** means type the command that follows then press Enter  
 
-3.1  unzip rubygems-1.8.5.zip and copy the folder from the zip to C:\RailsInstaller The structure should then be **C:\Railsinstaller\rubygems-1.8.5** with subfolders bin, test, util and more  
+3.1  unzip rubygems-1.8.5.zip and copy the folder from the zip to C:\RailsInstaller The structure should then be **C:\RailsInstaller\rubygems-1.8.5** with subfolders bin, test, util and more  
 3.2  go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**  
-3.3  **CMD** cd C:\Railsinstaller\rubygems-1.8.5  
+3.3  **CMD** cd C:\railsinstaller\rubygems-1.8.5  
 3.4  **CMD** ruby setup.rb  
 3.5  **CMD** gem install --no-rdoc --no-ri rake -v 0.8.7  
 3.6  **CMD** gem install --no-rdoc --no-ri rails3-generators  
-3.7  when command is complete close the Command Prompt Window
+3.7  when command is complete close the Command Prompt window
 
 ###4.0 Install mysql2 lib and libmysql.dll  
   
