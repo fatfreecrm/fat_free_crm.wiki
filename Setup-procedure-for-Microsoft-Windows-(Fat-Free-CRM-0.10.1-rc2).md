@@ -180,7 +180,7 @@ then click OK to the dialogs
 10.3  how to harden the application for improved security  
   
   
-_Developed by the Pinstripes Server Lab, July 2011_  
+_Developed by the Pinstripes Windows Server Lab, July 2011_  
   
   
 _Sauces_  
