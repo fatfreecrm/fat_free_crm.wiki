@@ -12,11 +12,11 @@ This procedure is provided without any express or implied warranty and using it 
 
 Fresh installation of Microsoft Windows XP SP3, Vista SP2 or 7 **32-bit** (physical or VM)  
 Single, working network connection with a **fixed IP address** that responds to ping  
-512Mb RAM (XP VM),  768Mb RAM (XP Physical), 1Gb RAM (Vista, 7 VM), 1.5Gb RAM (Vista, 7 Physical)  
+512Mb RAM (XP VM),  768Mb (XP Physical), 1Gb (Vista, 7 VM), 1.5Gb (Vista, 7 Physical)  
 2Gb of NTFS formatted free disk space  
 User Account Control disabled on Vista and 7  
 Anti-virus software disabled  
-Any 3rd party firewall disabled (Windows firewall is ok)  
+Any 3rd party firewall disabled during installation (Windows firewall is ok)  
 Ability to use the Windows GUI and command prompt  
 Ability to manually configure any firewall software in use
 
@@ -142,7 +142,7 @@ to
   
 then double check to make sure **end** is still the last line of the file and **save the file.**
 
-###7.0 Configure the application and create the database  
+###7.0 Configure the application and create a blank database  
   
 **CMD** means type the command that follows then press Enter  
   
@@ -181,7 +181,7 @@ then click OK to the dialogs
   
   
 _Developed by the Pinstripes Windows Server Lab, July 2011_  
-  
+    
   
 _Sauces_  
 
