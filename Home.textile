@@ -21,7 +21,7 @@ h3. User's Guide
   ** [[Campaigns]]
   ** [[Navigation Bar]]
 
-* *"Email Dropbox":http://wiki.github.com/michaeldv/fat_free_crm/dropbox*
+* *"Email Dropbox":http://wiki.github.com/fatfreecrm/fat_free_crm/dropbox*
 
 * *[[Rake Command Reference]]*
 
@@ -38,7 +38,7 @@ h3. Developer's Zone
 
 * *[[Submitting Patches]]*
 * *[[Coding Style Guide]]*
-* *"Localization Guidelines":http://wiki.github.com/michaeldv/fat_free_crm/localization*
+* *"Localization Guidelines":https://github.com/fatfreecrm/fat_free_crm/wiki/localization*
 
 h3. Community
 * *[[Discussion Forums]]*
