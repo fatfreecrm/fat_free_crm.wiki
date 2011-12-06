@@ -33,9 +33,8 @@ h3. User's Guide
 
 h3. Developer's Zone
 * *[[Developer's Cookbook]]*
-
+* *[[Creating a plugin]]*
 * *[[Callback Hooks]]*
-
 * *[[Submitting Patches]]*
 * *[[Coding Style Guide]]*
 * *"Localization Guidelines":https://github.com/fatfreecrm/fat_free_crm/wiki/localization*
