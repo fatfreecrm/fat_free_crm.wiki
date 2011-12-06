@@ -1,0 +1,24 @@
+This page is very much in-progress as the way to create a plugin has changed quite a lot now that FFCRM is on Rails 3.
+
+Quick note to include on routes:
+
+h3. Routing
+
+When creating routes inside your plugin that you want to use. Do the following:
+
+bc. FatFreeCRM::Application.routes.draw do
+  resources :contacts do
+    get :meta_search, :on => :collection
+  end
+end
+
+This will add the route `GET contacts/meta_search` to the contacts controller.
+
+Please note that the following will *not* work:
+
+bc. FatFreeCRM::Application.routes.draw do
+  %w(accounts campaigns contacts leads opportunities tasks).each do |controller|
+    get "/#{controller}/meta_search"
+  end
+
+You must declare your routes inside the resources block so that your new route is evaluated within it's context. This will ensure your new route appears in the correct position above the `contacts/show` route. Otherwise, the `contacts/show` route will match on `contacts/meta_search` where it interprets 'meta_search' as the id portion of the url. 
