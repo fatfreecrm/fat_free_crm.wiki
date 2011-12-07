@@ -13,7 +13,7 @@ h3. Belgium - France
  * "by2.be":http://www.by2.be
  * "IBUA DATA":http://www.ibuadata.com
  * "Limnee":http://www.limnee.com
- * "simplissime.fr"http://simplissime.fr
+ * "simplissime.fr":http://simplissime.fr
 
 h3. Canada
  * "Code Rubik":http://www.coderubik.com
@@ -29,7 +29,7 @@ h3. Croatia
  * "University of Split":http://www.utt.hr
 
 h3. Czech Republic
- *"JChSoft":http://www.jchsoft.cz	
+ * "JChSoft":http://www.jchsoft.cz	
 
 h3. Finland
  * "Tietoteema oy":http://www.tietoteema.fi
