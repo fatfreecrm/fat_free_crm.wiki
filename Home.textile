@@ -26,6 +26,7 @@ h3. Getting Started
 h3. Navigating the User Interface
 
 * *[[Contacts]]*
+** *[[Merging Contacts]]*
 * *[[Accounts]]*
 * *[[Tasks]]*
 * *[[Opportunities]]*
