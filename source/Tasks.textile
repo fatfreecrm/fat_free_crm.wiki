@@ -1,6 +1,8 @@
-<hr>
+h2. Tasks
 
-Tasks is a model used for managing assignments. They allow the user to set deadlines, and assign them to other users. These can be defined during the setup of the CRM.  
+Tasks is a model used for managing assignments. They allow the user to set deadlines, and assign them to other users. These can be defined during the setup of the CRM.
+
+endprologue.
 
 <hr>
 
@@ -16,7 +18,7 @@ Once created, the user can associate a task with a contact, an account, a lead, 
 
 <hr>
 
-Created tasks can be viewed in the task model of the CRM, and are listed by priority of completion, with more imminent tasks at the top (ASAP is in red, Today is in green, Tomorrow and Next Week are in gray, etc...). To mark a task as completed, simply click the check box next to it in the task queue. (NOTE: A user can only mark their own tasks as completed, and thus, to complete tasks, the user must view the "Pending" filter, covered in the next section). Also visible on the task tracking model is a keyword to the left of the individual task, describing the nature of the task, such as "trip" or "lunch". 
+Created tasks can be viewed in the task model of the CRM, and are listed by priority of completion, with more imminent tasks at the top (ASAP is in red, Today is in green, Tomorrow and Next Week are in gray, etc...). To mark a task as completed, simply click the check box next to it in the task queue. (NOTE: A user can only mark their own tasks as completed, and thus, to complete tasks, the user must view the "Pending" filter, covered in the next section). Also visible on the task tracking model is a keyword to the left of the individual task, describing the nature of the task, such as "trip" or "lunch".
 
 <hr>
 

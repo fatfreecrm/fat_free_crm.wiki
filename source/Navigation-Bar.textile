@@ -1,8 +1,13 @@
+h2. Navigation Bar
+
+endprologue.
+
+
 <hr>
 
 !http://jackhq.s3.amazonaws.com/jackfile/ffcrm-navbar.png(Navigation Bar)!
 
-The navigation bar at the top of the web page holds a "Welcome, USER" greeting, "Quick Find" link, a "Profile" link, and a log out button. 
+The navigation bar at the top of the web page holds a "Welcome, USER" greeting, "Quick Find" link, a "Profile" link, and a log out button.
 
 <hr>
 
@@ -18,4 +23,4 @@ The navigation bar at the top of the web page holds a "Welcome, USER" greeting, 
 
 <hr>
 
-The Profile link directs the user to their profile page, where their personal information can be viewed and edited. The user can also upload pictures and change their password from this page, by using the links in the top right of the window. 
+The Profile link directs the user to their profile page, where their personal information can be viewed and edited. The user can also upload pictures and change their password from this page, by using the links in the top right of the window.

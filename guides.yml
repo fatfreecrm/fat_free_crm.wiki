@@ -1,124 +1,122 @@
+---
 title: Documentation
 description: Fat Free CRM Documentation
-
-authors:
-  Core Team:
-    - name: Michael Dvorkin
-      nick: michaeldv
-      description: Michael Dvorkin is the creator of Fat Free CRM and member of the Fat Free CRM core team.
-    - name: Jose Luis Gordo Romero
-      nick: jgordor
-      description: Jose Luis Gordo Romero is contributor to Fat Free CRM and member of the Fat Free CRM core team.
-    - name: Nathan Broadbent
-      nick: ndbroadbent
-      description: Nathan Broadbent is a contributor to Fat Free CRM and member of the Fat Free CRM core team.
-    - name: Stephen Kenworthy
-      nick: steveyken
-      description: Stephen Kenworthy is a contributor to Fat Free CRM and member of the Fat Free CRM core team.
-    - name: Ben Tillman
-      nick: warp
-      description: Ben Tillman is a contributor to Fat Free CRM and member of the Fat Free CRM core team.
-    - name: Matthew Gow
-      nick: mattgow
-      description: Matthew Gow is a project manager, contributing to the Fat Free CRM community in the areas of documentation and support.
-
 index:
   Getting Started:
-    - title: Installation
-      url: installation
-      text: Everything you need to know about installing Fat Free CRM.
-    - title: Loading Demo Data
-      url: demo_data
-      text: How to test drive Fat Free CRM
-    - title: Server Configuration
-      url: server_configuration
-      text: Steps to get your Fat Free CRM application up and running in a production environment.
-  Basic Configuration:
-    - title: Products and Variants
-      url: products_and_variants
-      text: This guide covers the basic representation of products and their possible variants.
-    - title: Inventory
-      url: inventory
-      text: Information on the powerful inventory management system used by Spree
-    - title: Taxonomy/Categorization
-      url: taxonomy
-      text: This guide covers various methods for categorizing your products.
-    - title: Payments
-      url: payments
-      text: "This guides explains how Spree's payment system works and how to implement your own payment methods."
-    - title: Payment Gateways
-      url: payment_gateways
-      text: This guide covers how to setup a payment gateway using ActiveMerchant or another gateway solution of your choice
-    - title: Zones
-      url: zones
-      text: This guide covers how to configure a zone for shipping, taxation or other custom purpose.
-    - title: Adjustments
-      url: adjustments
-      text: This guide covers the role that adjustments in taxation, shipping and promotions.
-    - title: Taxation
-      url: taxation
-      text: Information on how to configure the tax calculations for your site (including Sales Tax and VAT.)
-    - title: Shipping
-      url: shipping
-      text: Information on how to configure shipping options as well as building your own shipping calculator.
-    - title: Promotions
-      url: promotions
-      text: Using and extending the promotion system to provide discount coupons and other offers to customers
+  - title: Overview
+    url: Overview
+    text: An introduction to Fat Free CRM
+  - title: Installation
+    url: Installation
+    text: Everything you need to know about installing Fat Free CRM.
+  - title: Loading Demo Data
+    url: Loading-Demo-Data
+    text: Load sample data to test out Fat Free CRM
+  - title: Site-wide Settings
+    url: Site-wide-Settings
+    text: ''
+  - title: Release Notes
+    url: Release-Notes
+    text: ''
+  - title: Online Demo
+    url: Online-Demo
+    text: ''
+  - title: Frequently Asked Questions
+    url: Frequently-Asked-Questions
+    text: ''
+  - title: Quickly Setup a Newly Installed Linux Server
+    url: Quickly-Setup-a-Newly-Installed-Linux-Server
+    text: ''
+  - title: Setup procedure for Microsoft Windows
+    url: Setup-procedure-for-Microsoft-Windows
+    text: ''
   Navigating the User Interface:
-    - title: The Permissions Tab
-      url: customization
-      text: The guide introduces the various options available when customizing a Spree site.
-    - title: Contacts
-      url: view_customization
-      text: Covers how to change and extend the standard views the make up a Spree application.
-    - title: Asset Customization
-      url: asset_customization
-      text: Explains Spree's use of the Rails asset pipeline, and how to customized the javascripts, stylesheets and images provided by Spree.
-    - title: Logic Customization
-      url: logic_customization
-      text: Highlights the options available when replacing / extending the internal code of Spree.
-    - title: Extensions & Themes
-      url: extensions
-      text: This guide covers the technical details of the extension system.
-    - title: Creating Extensions
-      url: creating_extensions
-      text: This guide covers how to create an extension.
+  - title: Contacts
+    url: Contacts
+    text: ''
+  - title: Accounts
+    url: Accounts
+    text: ''
+  - title: Tasks
+    url: Tasks
+    text: ''
+  - title: Opportunities
+    url: Opportunities
+    text: ''
+  - title: Leads
+    url: Leads
+    text: ''
+  - title: Campaigns
+    url: Campaigns
+    text: ''
+  - title: The Permissions Tab
+    url: The-Permissions-Tab
+    text: ''
+  - title: Navigation Bar
+    url: Navigation-Bar
+    text: ''
   Digging Deeper:
-    - title: Spree Checkout Process
-      url: checkout
-      text: This guides covers the Spree checkout process and shows you how to customize the steps.
-    - title: Migrating Data to Spree
-      url: migration
-      text: Some tips on how to transfer large amounts of data into Spree.
-    - title: Internationalization/Localization
-      url: i18n
-      text: This guide covers issues related to using Spree in different countries and locales.
-    - title: Testing Spree Applications
-      url: testing
-      text: This guide covers how to test the Spree source code as well as how to write new tests.
-    - title: Securing Spree Applications
-      url: security
-      text: Information on how to secure your Spree application (including roles and permission settings.)
-    - title: Preferences
-      url: preferences
-      text: Information on how to administer the the various preferences in Spree
-    - title: REST API
-      url: rest
-      text: Details on interacting with Spree using the RESTful API.
-    - title: Product Groups and Scopes
-      url: scopes_and_groups
-      text: Information on how to define groups of products by various criteria.
-    - title: Searching and Faceting
-      url: searching
-      text: Information on how to support powerful search and filtering operations.
-    - title: Contributing to Spree
-      url: contributing_to_spree
-      text: Do you enjoy Spree and want to "give something back?" This guide contains information on how to contribute to the Spree project.
-  Best Practices:
-    - title: Developer Tips
-      url: developer_tips
-      text: This guides contains a miscellany of useful advice from Spree developers, including how to design your Spree project so as to minimize problems should you decide to upgrade to a newer version.
-    - title: SEO Considerations
-      url: seo_considerations
-      text: Information on how to leverage the existing SEO features of Spree as well as on general SEO best practices.
-
+  - title: Email Dropbox
+    url: Email-Dropbox
+    text: ''
+  - title: Rake Command Reference
+    url: Rake-Command-Reference
+    text: ''
+  - title: Available Plugins
+    url: Available-Plugins
+    text: ''
+  - title: Providing Feedback
+    url: Providing-Feedback
+    text: ''
+  Developers:
+  - title: Creating a plugin
+    url: Creating-a-plugin
+    text: ''
+  - title: Callback Hooks
+    url: Callback-Hooks
+    text: ''
+  - title: Submitting Patches
+    url: Submitting-Patches
+    text: ''
+  - title: Coding Style Guide
+    url: Coding-Style-Guide
+    text: ''
+  - title: Localization Guidelines
+    url: Localization-Guidelines
+    text: ''
+  Community:
+  - title: Discussion Forums
+    url: Discussion-Forums
+    text: ''
+  - title: Fat Free CRM Users
+    url: Fat-Free-CRM-Users
+    text: ''
+  - title: Fat Free CRM Contributors
+    url: Fat-Free-CRM-Contributors
+    text: ''
+authors:
+  Core Team:
+  - name: Michael Dvorkin
+    nick: michaeldv
+    description: Michael Dvorkin is the creator of Fat Free CRM and member of the
+      Fat Free CRM core team.
+  - name: Jose Luis Gordo Romero
+    nick: jgordor
+    description: Jose Luis Gordo Romero is contributor to Fat Free CRM and member
+      of the Fat Free CRM core team.
+  - name: Nathan Broadbent
+    nick: ndbroadbent
+    description: Nathan Broadbent is a contributor to Fat Free CRM and member of the
+      Fat Free CRM core team.
+  - name: Stephen Kenworthy
+    nick: steveyken
+    description: Stephen Kenworthy is a contributor to Fat Free CRM and member of
+      the Fat Free CRM core team.
+  - name: Ben Tillman
+    nick: warp
+    description: Ben Tillman is a contributor to Fat Free CRM and member of the Fat
+      Free CRM core team.
+  - name: Matthew Gow
+    nick: mattgow
+    description: Matthew Gow is a project manager, contributing to the Fat Free CRM
+      community in the areas of documentation and support.

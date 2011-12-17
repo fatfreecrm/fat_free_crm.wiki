@@ -1,10 +1,15 @@
+h2. Site-wide Settings
+
 Site-wide settings are stored in the settings.yml file which is stored under the in the config/ directory.  This file serves as the central location for all Fat Free CRM Settings.  The basic work flow to change a settings is first to open the settings.yml file, then to change the file to update to new settings, then to run the <code>rake crm:settings:load</code> command to make the settings go into effect.
+
+endprologue.
+
 
 h2. Settings Commands
 
 Site-wide settings can be loaded and viewed using a couple of commands from the command line
 
-To see your current set of settings: 
+To see your current set of settings:
 
 <pre>
 <code>
@@ -59,7 +64,7 @@ Per User Locale allows users to have an individually set locale, this is useful 
 
 h3. User Signup
 
-The user signup option determines whether users will be able to come to the site and signup to use your CRM. 
+The user signup option determines whether users will be able to come to the site and signup to use your CRM.
 
 |_. :user_signup: |_. Explanation |
 | :allowed | users can sign up and use the system once they have registered. |
@@ -120,7 +125,7 @@ This section controls the sections that available for campaign statuses.  It is 
 
 |_. Section |_. Format |_. Notes |
 | campaign_status: | - :planned | This list is the available options when choosing campaign statuses |
-| campaign_status_color: | :planned    : palegreen | This section assigns a "CSS color code":http://www.w3schools.com/CSS/css_colorsfull.asp to the options from the campaign status list | 
+| campaign_status_color: | :planned    : palegreen | This section assigns a "CSS color code":http://www.w3schools.com/CSS/css_colorsfull.asp to the options from the campaign status list |
 
 h3. Lead Status and Source
 

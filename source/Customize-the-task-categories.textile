@@ -1,6 +1,13 @@
+h2. Customizing the task categories
+
 There is currently no way of updating the task categories through the web interface to Fat Free CRM.
 
-The task categories are defined in the @config/settings.yml@ file. The default settings are as follows:
+The task categories are defined in the @config/settings.yml@ file.
+
+endprologue.
+
+
+The default settings are as follows:
 
 <pre><code>task_category
   :call          : Call

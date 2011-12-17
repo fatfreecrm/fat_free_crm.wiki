@@ -1,3 +1,7 @@
+h2. FAQ
+
+endprologue.
+
 h3. How do I setup Fat Free CRM in production mode?
 
 p. Run the following from the command prompt:

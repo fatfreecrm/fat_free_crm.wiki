@@ -1,3 +1,5 @@
+h2. Release Notes
+
 <b>Important</b>: to upgrade from previous versions of Fat Free CRM:
 * backup existing source code and Fat Free CRM database
 * update the source code by running <code>git pull</code> command or by unpacking the "code archive":http://github.com/michaeldv/fat_free_crm/downloads
@@ -6,6 +8,9 @@
 
    <code>$ rake db:migrate</code><br>
    <code>$ rake crm:settings:load</code>
+
+endprologue.
+
 
 h3. 0.10.1 "Euwe": Aug 31, 2010
 

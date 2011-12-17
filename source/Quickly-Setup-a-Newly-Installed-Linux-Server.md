@@ -1,10 +1,17 @@
+## Setup Linux machine from scratch
+
+### Disclaimer
+
+This procedure is provided without any express or implied warranty and using it is entirely at your own risk. Installing any software on a computer can have unintended consequences.  You should back up your important files before trying this or any other installation.
+
+endprologue.
+
 You can run the following command to quickly install Fat Free CRM on a Debian-based server.
 It will take about 20 minutes to complete.
 
 `sudo apt-get install -y --force-yes curl; sudo su - -c "bash < <(curl -sL http://is.gd/q6sEHA)"`
 
 It has been tested on a clean Ubuntu 10.10. If you are hosting Fat Free CRM on a public site then you will need to reconfigure the database for security reasons.
-
 
 It runs the following steps:
 
@@ -21,14 +28,14 @@ It runs the following steps:
 * Configure passenger standalone service (runs on startup)
 * Set permissions
 * Start passenger service, which:
-* => Downloads and compiles Nginx
-* => Installs Phusion Passenger Standalone
-* => Starts the web server on port :80
+  * Downloads and compiles Nginx
+  * Installs Phusion Passenger Standalone
+  * Starts the web server on port :80
 
 
 
 Here is the script that is executed:
-    
+
     #!/bin/bash
     #
     # Deploy Fat Free CRM (rails3 branch) to a freshly installed Ubuntu machine.
@@ -37,7 +44,6 @@ Here is the script that is executed:
     # After this process has finished, you should be able to load http://localhost in your browser.
     # 'http://fat_free_crm' and http://xx.xx.xx.xx (IP address) should be accessible from other machines.
     # (type 'ifconfig' in terminal to find your IP address)
-
 
     # Variables
     # ----------------------------------------------------------

@@ -1,2 +1,7 @@
+h2. Discussion forums
+
+endprologue.
+
 * Fat Free CRM Users: "http://groups.google.com/group/fat-free-crm-users":http://groups.google.com/group/fat-free-crm-users
 * Fat Free CRM Developers: "http://groups.google.com/group/fat-free-crm-dev":http://groups.google.com/group/fat-free-crm-dev
+

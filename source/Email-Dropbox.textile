@@ -2,13 +2,15 @@ h3. Email Dropbox feature
 
 This feature enables attaching emails as asset notes by forwarding or copying emails to dropbox address.
 
+endprologue.
+
 h4. Use cases
 
  * Write an email to an account, contact or lead, Bcc to the dropbox imap account, and this email will be attached to detected accounts/contacts/leads in the system.
  * Forward an existing contact/lead/account email to dropbox, this will be attached to the detected account/contact/lead in the system (the firsts email address in the body of the email).
  * Entity: Forward or Write an email to the dropbox and in the first line of the body write:
    ** Opportunity Name of the opportunity
-   *** or 
+   *** or
    ** Campaign Name of the campaign
    ** The email will be attached to the Campaign/Opportunity with that name
 

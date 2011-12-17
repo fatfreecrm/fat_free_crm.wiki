@@ -9,47 +9,48 @@ Please feel free to contribute!
 
 h3. Getting Started
 
-* [[Overview]]
+* *[[Overview]]*
 ** An introduction to Fat Free CRM
-* [[Installation]]
+* *[[Installation]]*
 ** Everything you need to know about installing Fat Free CRM.
-* [[Loading Demo Data]]
-* [[Site-wide Settings]]
-* [[Release Notes]]
-* [[Online Demo]]
-* [[Frequently Asked Questions]]
-* [[Quickly Setup a Newly Installed Linux Server]]
-* [[Setup procedure for Microsoft Windows (Fat Free CRM 0.10.1 rc2)]]
+* *[[Loading Demo Data]]*
+** Load sample data to test out Fat Free CRM
+* *[[Site-wide Settings]]*
+* *[[Release Notes]]*
+* *[[Online Demo]]*
+* *[[Frequently Asked Questions]]*
+* *[[Quickly Setup a Newly Installed Linux Server]]*
+* *[[Setup procedure for Microsoft Windows]]*
 
 
 h3. Navigating the User Interface
 
-* [[The Permissions Tab]]
-* [[Contacts]]
-* [[Accounts]]
-* [[Tasks]]
-* [[Opportunities]]
-* [[Leads]]
-* [[Campaigns]]
-* [[Navigation Bar]]
+* *[[Contacts]]*
+* *[[Accounts]]*
+* *[[Tasks]]*
+* *[[Opportunities]]*
+* *[[Leads]]*
+* *[[Campaigns]]*
+* *[[The Permissions Tab]]*
+* *[[Navigation Bar]]*
 
 h3. Digging Deeper
 
-* [[Email Dropbox]]
-* [[Rake Command Reference]]
-* [[Available Plugins]]
-* [[Providing Feedback]]
+* *[[Email Dropbox]]*
+* *[[Rake Command Reference]]*
+* *[[Available Plugins]]*
+* *[[Providing Feedback]]*
 
 h3. Developers
 
-* [[Creating a plugin]]
-* [[Callback Hooks]]
-* [[Submitting Patches]]
-* [[Coding Style Guide]]
-* [[Localization Guidelines]]
+* *[[Creating a plugin]]*
+* *[[Callback Hooks]]*
+* *[[Submitting Patches]]*
+* *[[Coding Style Guide]]*
+* *[[Localization Guidelines]]*
 
 h3. Community
 
-* [[Discussion Forums]]
-* [[Fat Free CRM Users]]
-* [[Fat Free CRM Contributors]]
+* *[[Discussion Forums]]*
+* *[[Fat Free CRM Users]]*
+* *[[Fat Free CRM Contributors]]*

@@ -1,4 +1,9 @@
+h2. Fat Free CRM Users
+
 The following is (incomplete) list of people and companies around the world who use Fat Free CRM. Feel free to "edit this page":http://github.com/michaeldv/fat_free_crm/wikis/fat-free-crm-users/edit and add your name to the list if you are using Fat Free CRM.
+
+endprologue.
+
 
 h3. Australia
  * "Logic &amp; Pixels":http://logicandpixels.com.au
@@ -29,7 +34,7 @@ h3. Croatia
  * "University of Split":http://www.utt.hr
 
 h3. Czech Republic
- * "JChSoft":http://www.jchsoft.cz	
+ * "JChSoft":http://www.jchsoft.cz
 
 h3. Finland
  * "Tietoteema oy":http://www.tietoteema.fi
@@ -100,7 +105,7 @@ h3. United States
  * "Bendyworks":http://bendyworks.com
  * "Bryce McDonnell":http://www.brycemcdonnell.com
  * "CabinRentals.us":http://cabinrentals.us
- * "Classleaf":http://www.classleaf.com 
+ * "Classleaf":http://www.classleaf.com
  * "D.a. Productions":http://dathompson.com
  * "Elad Meidar":http://www.eizesus.com
  * "Eely Raduc":http://www.4xindia.com

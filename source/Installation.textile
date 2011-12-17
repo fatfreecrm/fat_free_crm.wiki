@@ -1,4 +1,10 @@
-h2. Setting Up The Database
+h2. Installation Guide
+
+The following instructions will help you set up Fat Free CRM on a server, or your local machine.
+
+endprologue.
+
+h3. Setting Up The Database
 
 Fat Free CRM supports MySQL and SQLite databases. The source code comes with two sample database configuration files: <code>config/database.mysql.yml</code> for MySQL and <code>config/database.sqlite.yml</code> for SQLite. Based on your choice of the database create the actual database configuration file, for example:
 
@@ -13,13 +19,13 @@ Edit config/database.yml and specify database names and authentication details. 
 
 <code>$ rake db:create</code>
 
-h2. Setting Up The Application
+h3. Setting Up The Application
 
 The next step is to load default Fat Free CRM settings, such as menu structures, default colors, etc. and create the Admin user. This is done by running the following rake task:
 
 <code>$ rake crm:setup</code>
 
-h2.  Loading Demo Data
+h3.  Loading Demo Data
 
 You can test drive Fat Free CRM by loading sample records that are generated on the fly and mimic the actual use. *Important*: loading demo will delete all the existing data.
 
@@ -31,14 +37,14 @@ You can reset the database and reload demo data at any time by using:
 
 <code>$ rake crm:demo:reload</code>
 
-h2. Running The App
+h3. Running The App
 
 Now you should be able to launch the Rails server and point your web browser to +http://localhost:3000+
 
 <code>$ ruby script/server</code> (rails 2)
 <code>$ rails server</code> (rails 3)
 
-h2. For Developers
+h3. For Developers
 
 Fat Free CRM can be customized by implementing callback hooks and extended by creating Rails Engines plugins. Check out these sample repositories demonstrating the concepts:
 
