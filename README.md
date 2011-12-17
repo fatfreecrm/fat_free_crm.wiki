@@ -79,4 +79,4 @@ Thanks
 ======
 
 This guides repository was [forked](https://github.com/spree/spree-guides) from the
-excellent [Spree](http://spreecommerce.com) project.
+excellent [Spree](http://spreecommerce.com) project. They are true pioneers in the Rails world.
