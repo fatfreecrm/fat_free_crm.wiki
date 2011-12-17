@@ -1,4 +1,4 @@
-h2. Fat Free CRM Users
+h2. People using Fat Free CRM
 
 The following is (incomplete) list of people and companies around the world who use Fat Free CRM. Feel free to "edit this page":http://github.com/michaeldv/fat_free_crm/wikis/fat-free-crm-users/edit and add your name to the list if you are using Fat Free CRM.
 

@@ -52,5 +52,5 @@ h3. Developers
 h3. Community
 
 * *[[Discussion Forums]]*
-* *[[Fat Free CRM Users]]*
 * *[[Fat Free CRM Contributors]]*
+* *[[People using Fat Free CRM]]*
