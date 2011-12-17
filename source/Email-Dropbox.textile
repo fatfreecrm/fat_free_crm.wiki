@@ -1,4 +1,4 @@
-h3. Email Dropbox feature
+h2. Email Dropbox feature
 
 This feature enables attaching emails as asset notes by forwarding or copying emails to dropbox address.
 

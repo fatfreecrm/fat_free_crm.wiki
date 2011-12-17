@@ -1,4 +1,4 @@
-h2. Setup procedure for Microsoft Windows
+## Setup procedure for Microsoft Windows
 
 This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers. I used stack installers to avoid many problems "new users" have setting up a Rails server. It works with Windows XP SP3, Vista SP2 and Windows 7. There are many things that could be done differently and/or better - I tried to find the most straightforward way for my colleagues to try out Fat Free CRM on Windows and if you are trying to do the same then this is for you.
 
@@ -43,20 +43,20 @@ If you do not have a notepad app that can recognize different character sets (Wi
 1.4  wait for installation finished message, click OK, click No to the control panel question
 1.5  restart the vm/computer
 1.6  double-click  XAMPP Control Panel icon on desktop, check that MySql has "running" beside it
-1.7  click **[Start]** beside Apache, if windows firewall is enabled and gives a warning, click [UNBLOCK]
+1.7  click **`Start`** beside Apache, if windows firewall is enabled and gives a warning, click `UNBLOCK`
 1.8  open your browser and go to http://127.0.0.1 choose language
 1.9  click **Security** in left column, scroll down page that opens, click xamppsecurity.php link
 1.A  enter a MySQL root password and click **Password changing** then write it down
 1.B  go back to the XAMPP control panel (on taskbar or icon in the tray area)
-1.C  beside **MySql**, click [Stop], count to 5, then click [Start]
+1.C  beside **MySql**, click `Stop`, count to 5, then click `Start`
 1.D  go to http://127.0.0.1/phpmyadmin and login with username **root** and password from step 1.A
 1.E  if login is successful MySQL is running and you can click the green exit icon (top left corner of page)
 1.F  close browser and all windows and restart the vm/computer
 
 ###2.0 Install railsinstaller###
 
-2.1  double-click  railsinstaller-1.2.0.exe  then click [Next] to step through
-2.2  accept license, default folder, click **[Install]**, wait, then click **[Finish]**
+2.1  double-click  railsinstaller-1.2.0.exe  then click `Next` to step through
+2.2  accept license, default folder, click **`Install`**, wait, then click **`Finish`**
 2.3  enter a name and email (user@host.org is ok).  When the command completes close the window
 
 ###3.0 Install rubygems, rake and other libs###
@@ -166,7 +166,7 @@ then double check to make sure **end** is still the last line of the file and **
 9.1  the server listens on port 3000 so this must be opened at the firewall to allow access from the network
 9.2  on Windows Vista or 7 go to the Control Panel, then the **Network and Sharing Center**, then click Windows Firewall (bottom left) then **Change settings** (on the right). Go to step 9.4
 9.3  on Windows XP go to the Control Panel, then **Network and Internet Connections**, then click Windows Firewall at the bottom
-9.4  when the Windows Firewall Settings dialog box appears, click the Exceptions tab, then click [Add port] and use the following:
+9.4  when the Windows Firewall Settings dialog box appears, click the Exceptions tab, then click `Add port` and use the following:
 
               Name:        Rails
               Port number: 3000

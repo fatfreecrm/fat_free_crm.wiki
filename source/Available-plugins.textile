@@ -1,3 +1,5 @@
+h2. Available Plugins
+
 The following is the list of Fat Free CRM plugins hosted at Github.
 Please contact individual plugin authors for support information.
 
