@@ -5,8 +5,6 @@ and as a lead is converted to a client, they become an account.
 This makes it very easy to assign accounts to sales associates.
 Each sales associate can manage these accounts, and present them with new opportunities.
 
-endprologue.
-
 h3. Creating Accounts
 
 !http://jackhq.s3.amazonaws.com/jackfile/ffcrm-create-account.png(Create Account)!
