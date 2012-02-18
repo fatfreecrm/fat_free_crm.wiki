@@ -113,7 +113,7 @@ Calendar Date Format stores how dates are stored in the database.  By default a 
 
 h3. Email Dropbox
 
-This section contains the necessary information for the Email dropbox feature.  This feature lets users email the CRM and have the information from the email stored in the CRM.  To learn more about the dropbox feature, check out the [[Dropbox]] Page.
+This section contains the necessary information for the Email dropbox feature.  This feature lets users email the CRM and have the information from the email stored in the CRM.  To learn more about the dropbox feature, check out the [[Email Dropbox]] Page.
 
 h3. Main and Admin Tabs
 
