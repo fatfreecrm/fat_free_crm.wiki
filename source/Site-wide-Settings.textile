@@ -1,30 +1,24 @@
 h2. Site-wide Settings
 
-Site-wide settings are stored in the settings.yml file which is stored under the in the config/ directory.  This file serves as the central location for all Fat Free CRM Settings.  The basic work flow to change a settings is first to open the settings.yml file, then to change the file to update to new settings, then to run the <code>rake crm:settings:load</code> command to make the settings go into effect.
+Fat Free CRM settings are stored in three places, and are loaded in the following order:
+ 
+1. config/config.default.yml
+2. config/config.yml  (if exists)
+3. 'settings' table in database  (if exists)
+
+Any settings in @config/config.yml@ will override those in
+@config/config.default.yml@, and settings in the database table have the highest priority.
+
+This settings arrangement offers a lot of flexibility:
+
+# No manual configuration is required to start the application after installation
+# IT administrators can set up the default configuration via config.yml, with capistrano
+# Admin users can simply change settings via the admin interface (NOTE: not yet implemented)
+
+
+The basic work flow to change a settings is first to open the @config/config.yml@ file, then to change the file to update to new settings, then to restart the application to make the settings go into effect.
 
 endprologue.
-
-
-h2. Settings Commands
-
-Site-wide settings can be loaded and viewed using a couple of commands from the command line
-
-To see your current set of settings:
-
-<pre>
-<code>
-rake crm:settings:show
-</code>
-</pre>
-
-After you change the settings file, to put new setting into effect:
-
-<pre>
-<code>
-rake crm:settings:load
-</code>
-</pre>
-
 
 h2. Available Settings and their Meaning
 

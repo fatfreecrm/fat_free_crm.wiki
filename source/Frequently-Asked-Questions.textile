@@ -19,16 +19,30 @@ p. When running with Apache web server and "Phusion Passenger":http://www.modrai
 
 h3. How do I change tab title, such as "Accounts" to "Affiliates"?
 
-p. Edit @config/settings.yml@ configuration file, then run:
-<pre>$ rake crm:settings:load</pre>
+* Copy the @:tabs@ hash from @config/config.default.yml@ to @config/config.yml@
+* Change the @:text@ key to your desired string.
+
+For example, to rename the accounts tab to "Affiliates", you would change the following line:
+
+<pre>  { :active: false, :text: :tab_accounts, :url: {:controller: "accounts" } },</pre>
+
+to this:
+
+<pre>  { :active: false, :text: "Affiliates", :url: {:controller: "accounts" } },</pre>
+
 
 h3. How do I successfully upgrade without losing all the data that I've created?
 
 p. First off, make backup copy of your database:
 <pre>$ mysqldump -u username -p -d fat_free_crm_production > fat_free_crm_production.sql</pre>
 
+p. If you are upgrading from the Rails 2.x version of Fat Free CRM, you will need to upgrade
+   your database schema:
+   
+<pre>$ rake crm:upgrade:schema</pre>
+
 p. Run migrations to bring database up to date:
 <pre>$ rake db:migrate</pre>
 
-p. Review @config/settings.yml@ configuration file, then load the latest settings:
-<pre>$ rake crm:settings:load </pre>
+p. Look at the default configuration file (@config/config.default.yml@) to see if you need to
+   copy and change any settings in @config/config.yml@.
