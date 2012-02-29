@@ -123,9 +123,9 @@ Here is the script that is executed:
     cd $app_path
     bundle install --without development test
 
-    # *) Create & migrate Fat Free CRM database & load settings
+    # *) Create & migrate Fat Free CRM database
     # ----------------------------------------------------------
-    RAILS_ENV=production rake db:create db:migrate crm:settings:load
+    RAILS_ENV=production rake db:create db:migrate
 
 
     # *) Create default admin user
