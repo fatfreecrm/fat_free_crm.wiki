@@ -2,8 +2,9 @@ $:.unshift(File.expand_path('./lib', ENV['rvm_path'])) # Add RVM's lib directory
 require "rvm/capistrano"                  # Load RVM's capistrano plugin.
 require "bundler/capistrano"
 
+set :edge, true
+
 set :application, (exists?(:edge) ? "ffcrm-edge" : "ffcrm")
-set :user, 'fat_free_crm'
 set :group, 'www-data'
 set :domain, 'www.fatfreecrm.com'
 
@@ -14,8 +15,7 @@ set :scm, :git
 role :web, domain
 role :app, domain
 role :db,  domain, :primary => true
-
-set :repository,  "git://github.com/fatfreecrm/fat_free_crm_guides.git"
+set :repository,  "git://github.com/fatfreecrm/fat_free_crm.wiki.git"
 
 if exists?(:edge)
   set :branch, "master"
