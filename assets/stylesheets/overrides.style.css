@@ -1,5 +1,5 @@
 
-body { font-family: adelle-1, adelle-2, Helvetica, Arial, sans-serif; background: #f9f9f9; line-height: 23px; }
+body { font-family: 'Droid Sans', Helvetica, Arial, sans-serif; background: #f9f9f9; line-height: 23px; }
 
 /* ======= Elements ======= */
 
@@ -152,7 +152,7 @@ img.right         { margin: 0px 0px 20px 25px; }
   color: #206197;
   font-size: 19px;
   font-style: italic;
-  font-family: "adelle-1","adelle-2";
+  font-family: 'Droid Sans';
   position: absolute;
   margin: 150px 0px 10px 0px;
   text-shadow: 1px 1px 0px #add2f1; }
@@ -414,7 +414,7 @@ img.right         { margin: 0px 0px 20px 25px; }
 .spot {
   float: left;
   margin: 0 10px 30px;
-  font-family: "adelle-1","adelle-2";
+  font-family: 'Droid Sans';
   color: #37393a;
   display: inline-block;
   background: #eff0f1;
@@ -577,7 +577,7 @@ img.github-logo {
 .quote {
   color: #4D4F50;
   padding: 20px 24px;
-  font-family: "adelle-1","adelle-2";
+  font-family: 'Droid Sans';
   font-size: 15px;
   font-style: italic;
   display: block;
@@ -585,7 +585,7 @@ img.github-logo {
 .source {
   margin: 0px 0px 0px 152px;
   color: #4D4F50;
-  font-family: "adelle-1","adelle-2";
+  font-family: 'Droid Sans';
   font-size: 17px; }
 
 
@@ -617,7 +617,7 @@ img.github-logo {
 .post em {
   font-size: 13px;
   font-style: italic;
-  font-family: "adelle-1","adelle-2", serif; }
+  font-family: 'Droid Sans', serif; }
 code {
   font-size: 13px;
   margin: 5px 0; }
@@ -715,7 +715,7 @@ code {
   padding: 33px 10px 30px; }
 .plan-line h5 {
   color: #438BC6;
-  font-family: adelle-1,adelle-2;
+  font-family: 'Droid Sans';
   font-size: 15.5px;
   font-style: normal;
   letter-spacing: 0.02em;
@@ -1105,7 +1105,7 @@ label strong {
 	overflow: visible;
 	width: auto;
 	font-size: 20px;
-	font-family: "adelle-1","adelle-2";
+	font-family: 'Droid Sans';
 	font-weight: normal;
 	letter-spacing: 0.05em;
 	text-transform: uppercase;
@@ -1245,7 +1245,7 @@ button.small {
 	overflow: visible;
 	width: auto;
 	font-size: 14px;
-	font-family: "adelle-1","adelle-2";
+	font-family: 'Droid Sans';
 	font-weight: normal;
 	letter-spacing: 0.05em;
 	text-transform: uppercase;
@@ -1290,7 +1290,7 @@ button.small {
   font-family: freight-sans-pro; }
 .focus h1 {
   text-align: center;
-  font-family: adelle-1, adelle-2, Helvetica, Arial, sans-serif; }
+  font-family: 'Droid Sans', Helvetica, Arial, sans-serif; }
 .focus .focus-inner {
   padding: 40px 50px 20px; }
 .focus fieldset {
