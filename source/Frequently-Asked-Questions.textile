@@ -19,7 +19,7 @@ p. When running with Apache web server and "Phusion Passenger":http://www.modrai
 
 h3. How do I change tab title, such as "Accounts" to "Affiliates"?
 
-* Copy the @:tabs@ hash from @config/config.default.yml@ to @config/config.yml@
+* Copy the @:tabs@ hash from @config/settings.default.yml@ to @config/settings.yml@
 * Change the @:text@ key to your desired string.
 
 For example, to rename the accounts tab to "Affiliates", you would change the following line:
@@ -44,5 +44,5 @@ p. If you are upgrading from the Rails 2.x version of Fat Free CRM, you will nee
 p. Run migrations to bring database up to date:
 <pre>$ rake db:migrate</pre>
 
-p. Look at the default configuration file (@config/config.default.yml@) to see if you need to
-   copy and change any settings in @config/config.yml@.
+p. Look at the default configuration file (@config/settings.default.yml@) to see if you need to
+   copy and change any settings in @config/settings.yml@.

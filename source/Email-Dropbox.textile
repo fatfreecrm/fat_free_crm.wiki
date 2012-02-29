@@ -37,8 +37,8 @@ h4. Notifications
 
 h3. Configuration
 
-You should copy the <code>email_dropbox</code> configuration settings from <code>config/config.default.yml<code> 
-to <code>config/config.yml<code> and fill them in, including the imap account credentials, and the folder to scan/move settings and your hostname for the notifications. Subfolders in imap may be accessed as inbox.folder (ex inbox.processed) in <code>config/config.yml<code>.
+You should copy the <code>email_dropbox</code> configuration settings from <code>config/settings.default.yml<code> 
+to <code>config/settings.yml<code> and fill them in, including the imap account credentials, and the folder to scan/move settings and your hostname for the notifications. Subfolders in imap may be accessed as inbox.folder (ex inbox.processed) in <code>config/settings.yml<code>.
 
 Once you've configured the email dropbox, test the connection/folder configuration with:
 

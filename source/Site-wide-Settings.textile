@@ -2,21 +2,21 @@ h2. Site-wide Settings
 
 Fat Free CRM settings are stored in three places, and are loaded in the following order:
  
-1. config/config.default.yml
-2. config/config.yml  (if exists)
+1. config/settings.default.yml
+2. config/settings.yml  (if exists)
 3. 'settings' table in database  (if exists)
 
-Any settings in @config/config.yml@ will override those in
-@config/config.default.yml@, and settings in the database table have the highest priority.
+Any settings in @config/settings.yml@ will override those in
+@config/settings.default.yml@, and settings in the database table have the highest priority.
 
 This settings arrangement offers a lot of flexibility:
 
 # No manual configuration is required to start the application after installation
-# IT administrators can set up the default configuration via config.yml, with capistrano
+# IT administrators can set up the default configuration via settings.yml, with capistrano
 # Admin users can simply change settings via the admin interface (NOTE: not yet implemented)
 
 
-The basic work flow to change a settings is first to open the @config/config.yml@ file, then to change the file to update to new settings, then to restart the application to make the settings go into effect.
+The basic work flow to change a settings is first to open the @config/settings.yml@ file, then to change the file to update to new settings, then to restart the application to make the settings go into effect.
 
 endprologue.
 
