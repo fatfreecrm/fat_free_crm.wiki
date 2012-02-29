@@ -72,15 +72,17 @@
             <%= yield %>
           </div>
         </div>
-        <div class="sidebar">
-          <div class="sidebar-inner">
-            <div class="spot">
-              <div class="spot-inner" id="chapter-listing">
-                <%= yield :index_section %>
+        <% if content_for?(:index_section) %>
+          <div class="sidebar">
+            <div class="sidebar-inner">
+              <div class="spot">
+                <div class="spot-inner" id="chapter-listing">
+                  <%= yield :index_section %>
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        <% end %>
       </div>
     </div>
   </div>
