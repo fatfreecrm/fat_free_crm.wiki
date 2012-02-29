@@ -1,6 +1,6 @@
 GIT
   remote: git://github.com/fatfreecrm/guides.git
-  revision: c21004d2faa7cdc1fd3a59f211657c60e6ee8ec7
+  revision: f5b9cae5c0f8a788b35578966ff5b1170decb090
   specs:
     guides (0.7.2)
       RedCloth (~> 4.2.7)
