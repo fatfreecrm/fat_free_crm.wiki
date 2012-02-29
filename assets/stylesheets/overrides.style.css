@@ -10,7 +10,7 @@ h4                { text-shadow: white 1px 1px 0px; color: #599716; font-style: 
 h5                { text-shadow: white 1px 1px 0px; color: #333333; font-style: normal; font-weight: normal; font-size: 13px; margin-bottom: 0.5em; line-height: 1em; }
 h6                { text-shadow: white 1px 1px 0px; color: #333333; font-style: normal; font-weight: normal; font-size: 10px; margin-bottom: 0.5em; line-height: 1em; }
 h2 img, h3 img, h4 img, h5 img, h6 img { margin: 0; }
-p                 { color: #4D4F50; margin: 0 0 .8em; font-size: 16px; font-family: ff-tisa-web-pro-1, ff-tisa-web-pro-2, serif; line-height: 1.3em; }
+p                 { color: #4D4F50; margin: 0 0 .8em; font-size: 16px; font-family: 'Droid Sans', serif; line-height: 1.3em; }
 p img.left        { display: inline; float: left; margin: 1.5em 1.5em 1.5em 0; padding: 0; }
 p img.right       { display: inline; float: right; margin: 1.5em 0 1.5em 1.5em; padding: 0; }
 a                 { color: #870a0a; text-decoration: underline; }
@@ -35,7 +35,7 @@ del               { color: #666666; }
 pre               { margin: 2em 0; white-space: pre; }
 pre, code, tt     { font-family: "lucida console", monospace; font-size: 0.85em; line-height: 1.3; }
 li ul, li ol      { margin: 0 1.5em; }
-ul                { margin: 0 1em 1.5em; font-family: ff-tisa-web-pro-1,ff-tisa-web-pro-2,serif; list-style-type: disc; color: #4D4F50; }
+ul                { margin: 0 1em 1.5em; font-family: 'Droid Sans',serif; list-style-type: disc; color: #4D4F50; }
 ol                { margin: 0 1em 1.5em; list-style-type: decimal; }
 dl                { margin: 0 0 1.5em 0; }
 dl dt             { font-weight: bold; }
@@ -59,7 +59,7 @@ form ol li        { padding: 6px 0; }
 label             { font-size: 11.5px; font-family: facitweb-1,facitweb-2; color: #4D4F50; letter-spacing: 0.05em; text-transform: uppercase; padding: 0 4px 0 0; }
 fieldset          { padding: 16px 20px; margin: 0 0 1em 0; border: 1px solid #DDDDDD; }
 fieldset select   { font-size: 14px; margin: 5px 0 0 0; }
-legend            { font-family: ff-tisa-web-pro-1,ff-tisa-web-pro-2; background: #F9F9F9; color: #4D4F50; padding: 0px 8px 0 0; margin: 0; letter-spacing: 0.04em; font-weight: normal; font-size: 14px; }
+legend            { font-family: 'Droid Sans'; background: #F9F9F9; color: #4D4F50; padding: 0px 8px 0 0; margin: 0; letter-spacing: 0.04em; font-weight: normal; font-size: 14px; }
 input.text, input.title, input[type=email], input[type=text], input[type=password] { margin: 4px 0; padding: 5px; }
 input[type=radio], input[type=checkbox] { margin: 0 5px 0px 0px; width: 15px; }
 input[type=checkbox], input.checkbox, input[type=radio], input.radio { font-family: monospace; top: 0; }
