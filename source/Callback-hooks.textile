@@ -2,7 +2,7 @@ h2. Callback hooks
 
 Callback hooks provide a mechanism to change the behavior and presentation of FatFreeCRM without having to modify the application code itself.
 
-endprologue.
+
 
 h2. Types of hooks
 

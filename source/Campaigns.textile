@@ -1,6 +1,6 @@
 h2. Campaigns
 
-endprologue.
+
 
 <hr>
 

@@ -10,7 +10,7 @@ h2. Release Notes
    <code>$ rake db:migrate</code><br>
    <code>$ rake crm:upgrade:schema</code>
 
-endprologue.
+
 
 
 h3. 0.10.1 "Euwe": Aug 31, 2010

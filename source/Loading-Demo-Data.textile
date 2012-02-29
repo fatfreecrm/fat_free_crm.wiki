@@ -4,7 +4,7 @@ You can test drive Fat Free CRM by loading sample records that are generated
 on the fly and mimic the actual use. IMPORTANT: loading demo data will delete all the
 existing data.
 
-endprologue.
+
 
 
 To load the demo data, simply run the following command:

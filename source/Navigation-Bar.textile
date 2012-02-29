@@ -1,6 +1,6 @@
 h2. Navigation Bar
 
-endprologue.
+
 
 
 <hr>

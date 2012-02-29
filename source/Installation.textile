@@ -2,7 +2,7 @@ h2. Installation Guide
 
 The following instructions will help you set up Fat Free CRM on a server, or your local machine.
 
-endprologue.
+
 
 h3. Setting Up The Database
 

@@ -1,6 +1,6 @@
 ## Localization Guidelines
 
-endprologue.
+
 
 * Create Fat Free CRM fork by going to "http://github.com/fatfreecrm/fat_free_crm":http://github.com/fatfreecrm/fat_free_crm and clicking *`fork`* button. This will fork the main repository and redirect to your fork page: %{color:green}http://github.com/&lt;your-username&gt;/fat_free_crm%. Notice "Your clone URL" link: %{color:green}git@github.com:&lt;your-username&gt;/fat_free_crm.git%. Use it to make a local clone of your fork: <p><code>$ git clone git@github.com:{your-username}/fat_free_crm.git</code></p>
 

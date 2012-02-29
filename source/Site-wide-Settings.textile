@@ -18,7 +18,7 @@ This settings arrangement offers a lot of flexibility:
 
 The basic work flow to change a settings is first to open the @config/settings.yml@ file, then to change the file to update to new settings, then to restart the application to make the settings go into effect.
 
-endprologue.
+
 
 h2. Available Settings and their Meaning
 

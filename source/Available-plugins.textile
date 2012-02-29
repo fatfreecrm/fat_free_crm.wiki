@@ -3,7 +3,7 @@ h2. Available Plugins
 The following is the list of Fat Free CRM plugins hosted at Github.
 Please contact individual plugin authors for support information.
 
-endprologue.
+
 
 | Plugin | Description | Depends on |
 | "crm_cats":http://github.com/tractis/crm_cats |  Adds categorization support to all major Fat Free CRM models   |  |

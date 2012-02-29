@@ -5,7 +5,7 @@ There is currently no way of updating the task categories through the web interf
 The default task categories are defined in the @config/settings.default.yml@ file,
 and should be copied to @config/settings.yml@ if you need to change them.
 
-endprologue.
+
 
 
 The default settings are as follows:

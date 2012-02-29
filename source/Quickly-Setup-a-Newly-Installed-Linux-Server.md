@@ -4,7 +4,7 @@
 
 This procedure is provided without any express or implied warranty and using it is entirely at your own risk. Installing any software on a computer can have unintended consequences.  You should back up your important files before trying this or any other installation.
 
-endprologue.
+
 
 You can run the following command to quickly install Fat Free CRM on a Debian-based server.
 It will take about 20 minutes to complete.

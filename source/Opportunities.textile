@@ -2,7 +2,7 @@ h2. Opportunities
 
 Opportunities are used to document new opportunities with existing accounts or new leads.  Opportunities can be associated with a user, account, lead, and tasks.
 
-endprologue.
+
 
 
 <hr>

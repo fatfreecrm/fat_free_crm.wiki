@@ -2,7 +2,7 @@ h2. Contacts
 
 The contacts model contains all the contact information for a person that the business connects with.  Users can store the contacts name, phone number, email address, street address, as well as additional information such as title, alternate phone number, etc. Contacts can have a user name assigned to them, as well as be associated with a user account.
 
-endprologue.
+
 
 <hr>
 
