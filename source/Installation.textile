@@ -21,7 +21,7 @@ Edit config/database.yml and specify database names and authentication details. 
 
 h3. Setting Up The Application
 
-The next step is to load default Fat Free CRM settings, such as menu structures, default colors, etc. and create the Admin user. This is done by running the following rake task:
+The next step is to set up the Fat Free CRM database, and create the Admin user. This is done by running the following rake task:
 
 <code>$ rake crm:setup</code>
 
