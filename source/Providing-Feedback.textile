@@ -1,5 +1,9 @@
 h2. Feedback
 
-If you have general questions please consider posting them to Fat Free CRM "Users":http://groups.google.com/group/fat-free-crm-users or "Developers":http://groups.google.com/group/fat-free-crm-dev discussions forums. Please submit specific bugs and feature requests at "Lighthouse":http://fatfreecrm.lighthouseapp.com.
+* Please submit general bug reports and feature requests to our "support forum":http://support.fatfreecrm.com.
 
+* Please submit specific bug reports (preferably including error logs or backtraces) to the "Github Issue Tracker":https://github.com/fatfreecrm/fat_free_crm/issues.
 
+* If you have general questions or would like to be involved in the community,
+please post to the Google Groups for Fat Free CRM 
+"Users":http://groups.google.com/group/fat-free-crm-users or "Developers":http://groups.google.com/group/fat-free-crm-dev. 
