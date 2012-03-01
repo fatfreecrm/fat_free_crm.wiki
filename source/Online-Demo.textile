@@ -1,5 +1,0 @@
-h2. Online Demo
-
-
-
-An online demo of Fat Free CRM is available at "http://demo.fatfreecrm.com":http://demo.fatfreecrm.com.

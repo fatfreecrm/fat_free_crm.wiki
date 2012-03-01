@@ -1,5 +1,5 @@
 ---
-title: FFCRM Guides
+title: Fat Free CRM Guides
 description: Fat Free CRM Documentation
 index:
   Getting Started:
@@ -9,6 +9,12 @@ index:
   - title: Installation
     url: Installation
     text: Everything you need to know about installing Fat Free CRM.
+  - title: Setup a Linux Server
+    url: Setup-a-Linux-Server
+    text: ''
+  - title: Setup a Microsoft Windows Server
+    url: Setup-a-Microsoft-Windows-Server
+    text: ''
   - title: Loading Demo Data
     url: Loading-Demo-Data
     text: Load sample data to test out Fat Free CRM
@@ -18,17 +24,8 @@ index:
   - title: Release Notes
     url: Release-Notes
     text: ''
-  - title: Online Demo
-    url: Online-Demo
-    text: ''
   - title: Frequently Asked Questions
     url: Frequently-Asked-Questions
-    text: ''
-  - title: Quickly Setup a Newly Installed Linux Server
-    url: Quickly-Setup-a-Newly-Installed-Linux-Server
-    text: ''
-  - title: Setup procedure for Microsoft Windows
-    url: Setup-procedure-for-Microsoft-Windows
     text: ''
   Navigating the User Interface:
   - title: Contacts
@@ -94,6 +91,7 @@ index:
   - title: Fat Free CRM Contributors
     url: Fat-Free-CRM-Contributors
     text: ''
+    
 authors:
   Core Team:
   - name: Michael Dvorkin
