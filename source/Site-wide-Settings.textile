@@ -2,11 +2,11 @@ h2. Site-wide Settings
 
 Fat Free CRM settings are stored in three places, and are loaded in the following order:
  
-1. config/settings.default.yml
-2. config/settings.yml  (if exists)
-3. 'settings' table in database  (if exists)
+# @config/settings.default.yml@
+# @config/settings.yml@  (if exists)
+# @settings@ table in database  (if exists)
 
-Any settings in @config/settings.yml@ will override those in
+Thus, any settings that your specify in @config/settings.yml@ will override those in
 @config/settings.default.yml@, and settings in the database table have the highest priority.
 
 This settings arrangement offers a lot of flexibility:
