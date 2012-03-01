@@ -1,8 +1,6 @@
 h2. Contributors
 
-The following people have contributed bug fixes and patches to the Fat Free CRM:
-
-
+The following people have contributed bug fixes and patches to Fat Free CRM:
 
   * "Andrew Neil":http://github.com/pccl
   * "Apirak Panatkool":http://github.com/apirak
@@ -29,3 +27,6 @@ The following people have contributed bug fixes and patches to the Fat Free CRM:
   * "Tom Meier":http://github.com/tommeier
   * "Trevor Oke":http://github.com/thefury
   * "Russell Niller":http://github.com/rdniller ("Jack Russell Software Co.":http://github.com/jackhq)
+  * "Nathan Broadbent":http://github.com/ndbroadbent
+  * "Ben Tillman":http://github.com/warp
+  * "Steve Kenworthy":http://github.com/steveyken
