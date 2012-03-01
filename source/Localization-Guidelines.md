@@ -1,28 +1,48 @@
 ## Localization Guidelines
 
-* Create a Fat Free CRM fork by visiting the [Github project page](http://github.com/fatfreecrm/fat_free_crm) and clicking the `fork` button. 
+Create a Fat Free CRM fork by visiting the [Github project page](http://github.com/fatfreecrm/fat_free_crm) and clicking the `fork` button. 
 This will fork (copy) the main repository to your github account.
 Clone your forked repository to your computer by typing: 
 <p><code>$ git clone git@github.com:{your-username}/fat_free_crm.git</code></p>
 
-* Follow the [Fat Free CRM installation instructions](/Installation.html). 
+Follow the [Fat Free CRM installation instructions](/Installation.html). 
 
-Once you have it up and running take a look at locale files in <code>config/locales</code> directory. Each translation consists of two files: <code>{locale}.yml</code> containing Ruby on Rails message translations as maintained by "rails-i18n project":http://github.com/svenfuchs/rails-i18n, and  <code>{locale}_fat_free_crm.yml</code> file that stores all Fat Free CRM-specific messages; this is the one that requires translation.
-<br>
+Once you have it up and running take a look at locale files in `config/locales` directory.
 
-* Start by copying US/English locale file, for example:<p><code>$ cp config/locale/en-US_fat_free_crm.yml config/locale/fi_fat_free_crm.yml</code></p>
+Each language will have two files:
 
-* Change first two lines in your new <code>{locale}_fat_free_crm.yml</code> file to specify your locale and language names, then proceed with translating individual messages.
-<br>
+* `{locale}.yml` - contains Ruby on Rails translations maintained by [rails-i18n](http://github.com/svenfuchs/rails-i18n)
+* `{locale}_fat_free_crm.yml` - contains Fat Free CRM-specific messages (this is the one that requires translation.)
 
-* To test your translation change *Language* option on *User's Profile* page. Fat Free CRM should reload the page with currently selected language. To change default language setting, add or edit the @:locale@ key in <code>config/settings.yml</code>, then restart your server.
+Start by copying the US/English locale file, for example:
 
-* To commit your changes and push them to Github do the following:
-<p><code>$ git status</code>
-<code>$ git diff</code>
-<code>$ git add .</code>
-<code>$ git commit -a -m "Translated to {language}"</code>
-<code>$ git push</code>
-</p>
+<p><code>$ cp config/locale/en-US_fat_free_crm.yml config/locale/fi_fat_free_crm.yml</code></p>
 
-* Send a pull request to merge your translation into the master branch.
+Change the first two lines in your new `{locale}_fat_free_crm.yml` file to specify your locale and language names, then proceed with translating individual messages.
+
+
+To test your translation change the *Language* option on the *User's Profile* page. 
+Fat Free CRM should reload the page with the currently selected language. 
+To change the default language setting, add or edit the `:locale` key in `config/settings.yml`, then restart your server.
+
+To commit your changes and push them to Github, do the following:
+
+<pre><code>
+# See list of changed files
+$ git status
+ 
+# See actual changes within files
+$ git diff     
+
+# Add all changed files
+$ git add .   
+
+# Commit changes
+$ git commit -a -m "Translated to {language}"
+
+# Push changes to your repository on Github
+$ git push origin master
+</code></pre>
+
+Finally, send a "pull request" so that your translation can be merged into the master branch.
+If you haven't done this before, please read Github's [support page for pull requests](http://help.github.com/send-pull-requests/).

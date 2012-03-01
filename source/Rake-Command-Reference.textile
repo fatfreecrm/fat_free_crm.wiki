@@ -10,5 +10,4 @@ h2. Rake Command Reference
 | rake spec:acceptance | Run the acceptance specs in spec/acceptance |
 | rake spec:no_acceptance | Run all specs except acceptance tests |
 
-
 See the full list of rake tasks by running @rake -T@ from the Fat Free CRM directory.
