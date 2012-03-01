@@ -99,12 +99,12 @@ img.right         { margin: 0px 0px 20px 25px; }
 .tool-inner {
   margin: 0;
   background: #001425;
-  padding: 9px 10px 12px; }
+  padding: 0px 10px 8px; }
 .tool .logo {
   float: left; }
 .tool-nav {
   display: inline;
-  float: right;
+  float: left;
   margin: 19px 0 0 0; }
   .tool-nav ul {
     list-style: none;
@@ -113,11 +113,11 @@ img.right         { margin: 0px 0px 20px 25px; }
     .tool-nav li {
       list-style-image: none;
       list-style-type: none;
-      margin: 0px 0px 0px 20px;
+      margin: 0px 0px 0px 30px;
       display: inline;
       float: left;
       background-image: none;
-      font-size: 14px;
+      font-size: 15px;
       color: #C3BFBE; }
       .tool-nav li a {
         font-family: facitweb-1,facitweb-2;
@@ -129,9 +129,12 @@ img.right         { margin: 0px 0px 20px 25px; }
         display: block; }
         .tool-nav li a:hover,
         .tool-nav li.sub a:hover {
-          color: #75b333; }
+          color: #aaddff; }
       .tool-nav li.sub a {
         color: #7cb2de; }
+      .tool-nav li.current a {
+        color: #99faff;
+        text-shadow: 1px 1px 2px #7799ee }
 
 /* ======= Structure: splash ======= */
 
