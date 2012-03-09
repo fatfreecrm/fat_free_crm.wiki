@@ -10,7 +10,7 @@ existing data.
 To load the demo data, simply run the following command:
 
 <pre>
-   $ rake crm:demo:load
+   $ rake ffcrm:demo:load
 </pre>
 
 Among other things, the demo generator creates 8 sample user records with the
@@ -20,7 +20,7 @@ and heather. You can login with any of these names using the name as password.
 You can reset the database and reload demo data at any time by using:
 
 <pre>
-   $ rake crm:demo:reload
+   $ rake ffcrm:demo:reload
 </pre>
 
 h2. Running The App

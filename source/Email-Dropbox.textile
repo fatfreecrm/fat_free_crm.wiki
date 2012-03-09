@@ -42,15 +42,15 @@ to <code>config/settings.yml<code> and fill them in, including the imap account 
 
 Once you've configured the email dropbox, test the connection/folder configuration with:
 
-<p><code>$ rake crm:dropbox:setup</code></p>
+<p><code>$ rake ffcrm:dropbox:setup</code></p>
 
 If the test passed, you are ready! automate the email crawler (dropbox) task:
  * Manual execution
-   ** <code>$ rake crm:dropbox:run</code>
+   ** <code>$ rake ffcrm:dropbox:run</code>
  * You can setup a cron job
    ** <code>*/5 * * * * /path/to/script/dropbox.sh > /dev/null 2&>1</code>
     *** /path/to/script/dropbox.sh
-    *** <code>cd /path/to/ffc; rake RAILS_ENV=production crm:dropbox:run</code>
-    *** <code> */5 * * * *  bash -c 'cd /path/to/ffc; /pathtorake/rake crm:dropbox:run RAILS_ENV=production'  >/dev/null 2&>1  </code>
+    *** <code>cd /path/to/ffc; rake RAILS_ENV=production ffcrm:dropbox:run</code>
+    *** <code> */5 * * * *  bash -c 'cd /path/to/ffc; /pathtorake/rake ffcrm:dropbox:run RAILS_ENV=production'  >/dev/null 2&>1  </code>
 
 (Remember to check that permissions for appfolder match cronuser)

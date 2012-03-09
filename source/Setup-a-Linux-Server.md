@@ -130,7 +130,7 @@ Here is the script that is executed:
 
     # *) Create default admin user
     # ----------------------------------------------------------
-    RAILS_ENV=production rake crm:setup:admin USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
+    RAILS_ENV=production rake ffcrm:setup:admin USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
 
 
     # *) Configure machine hostname

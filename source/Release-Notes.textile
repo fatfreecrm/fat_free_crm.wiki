@@ -8,7 +8,7 @@ h2. Release Notes
 * run the following commands:</p>
 
    <code>$ rake db:migrate</code><br>
-   <code>$ rake crm:upgrade:schema</code>
+   <code>$ rake db:schema:upgrade</code>
 
 
 
@@ -45,7 +45,7 @@ h3. 0.9.9b: Jan 7, 2010
 * Made some minor CSS tweaks to improve page layout.
 
 h3. 0.9.9a: Dec 31, 2009
-* Added <code>rake crm:settings:show</code> task to display current system settings.
+* Added <code>rake ffcrm:settings:show</code> task to display current system settings.
 * Fixed password reset submission form.
 * Fixed Ruby 1.9 compatibility issue.
 
@@ -55,14 +55,14 @@ h3. 0.9.9 "Capablanca": Dec 28, 2009
 
 <p><b>Important:</b> this release updates <code>config/settings.yml</code> file that has to be reloaded. Please run the following commands after you update the source code:</p>
 
-<code>$ rake crm:settings:load RAILS_ENV=production</code>
-<code>$ rake crm:settings:load RAILS_ENV=development</code>
+<code>$ rake ffcrm:settings:load RAILS_ENV=production</code>
+<code>$ rake ffcrm:settings:load RAILS_ENV=development</code>
 
 <p>Other notable changes and fixes in 0.9.9 release include:</p>
 
 * Added search support when running with Postgres database backend.
 * Improved Ruby 1.9 compatibility. All specs pass with both Ruby 1.8.7 and 1.9.1.
-* Added optional <code>PLUGIN=plugin</code> parameter to <code>rake crm:settings:load</code> task.
+* Added optional <code>PLUGIN=plugin</code> parameter to <code>rake ffcrm:settings:load</code> task.
 * Streamlined CSS styles to fix text wrapping.
 * Many small tweaks and fixes on Campaign and Opportunity tabs.
 * Fixed time calculations for dashboard activities.
@@ -90,7 +90,7 @@ h3. 0.9.8 "Lasker": Oct 14, 2009
 * Added support for creating opportunities with the same name (ex. for different accounts).
 * Deprecated model UUIDs when running with MySQL database backend (MySQL user no longer requires SYSTEM or TRIGGER privileges).
 * Refactored permissions by moving the code from plugin to the core library.
-* Added @rake crm:hooks@ task that shows the list of available Fat Free CRM callback hooks.
+* Added @rake ffcrm:hooks@ task that shows the list of available Fat Free CRM callback hooks.
 * Made Rails cache core classes in when developing Fat Free CRM plugin (classes are no longer reloaded on each request).
 * Default required Rails version has been changed to v2.3.4 (and Fat Free CRM works fine with Rails 2.3.3 and 2.3.2).
 
@@ -99,12 +99,12 @@ h3. 0.9.7 "Steinitz": Sep 6, 2009
 <p>This is primarily follow-on and bug fixing release to the previous v0.9.6. Notable new feature is added support for custom tabs which primarily affects Fat Free CRM developers. Other changes include:</p>
 
 * Fixed user signup vulnerability.
-* Fixed @rake crm:setup:admin@ task to make sure it actually assigns admin attribute.
+* Fixed @rake ffcrm:setup:admin@ task to make sure it actually assigns admin attribute.
 * Fixed assigning and revoking admin rights in user administration.
 * Fix to make it possible to run Rake tasks when settings are missing.
 * Search now accepts period and quote characters.
 * Open up "Quick find" on click rather than on mouseover.
-* Suppress terminal echo when asking for admin password in @rake crm:setup:admin@ task.
+* Suppress terminal echo when asking for admin password in @rake ffcrm:setup:admin@ task.
 * Upgraded "Rails Engines":http://github.com/lazyatom/engines/tree/master plugin (edge 2009-06-16).
 * Plugin registration now accepts tab parameter (see "crm_sample_tabs":http://github.com/michaeldv/crm_sample_tabs/tree/master plugin for usage example).
 * Some code refactring and minor visual tweaks.
@@ -120,8 +120,8 @@ h3. 0.9.6: Aug 24, 2009
   ** @:not_allowed@ -- (__default value__) users can only be added by system administrator.
   ** @:allowed@ -- users can sign up and use the system once they have registered.
   ** @:needs_approval@ -- users can sign up but must be approved before they can use the system.
-* Created @rake crm:setup:admin@ task to create admin user. @rake crm:setup@ now invokes this task by default.
+* Created @rake ffcrm:setup:admin@ task to create admin user. @rake ffcrm:setup@ now invokes this task by default.
 * Added timezone support. Fat Free CRM captures local time as reported by the web browser and adjusts all time values accordingly.
 * Implemented plugin dependencies to be able to change plugin loading order.
 * Updated settings to allow Fat Free CRM to run from a subdirectory.
-* Added warning about database reset in @rake crm:setup@ task.
+* Added warning about database reset in @rake ffcrm:setup@ task.

@@ -28,19 +28,19 @@ h3. Setting Up The Application
 
 The next step is to set up the Fat Free CRM database, and create the Admin user. This is done by running the following rake task:
 
-<code>$ rake crm:setup</code>
+<code>$ rake ffcrm:setup</code>
 
 h3.  Loading Demo Data
 
 You can test drive Fat Free CRM by loading sample records that are generated on the fly and mimic the actual use. *Important*: loading demo will delete all the existing data.
 
-<code>$ rake crm:demo:load</code>
+<code>$ rake ffcrm:demo:load</code>
 
 Among other things the demo generator creates 8 sample user records with the following usernames: +aaron+, +ben+, +cindy+, +dan+, +emily+, +frank+, +george+, and +heather+. You can login with any of these names using the name as password.
 
 You can reset the database and reload demo data at any time by using:
 
-<code>$ rake crm:demo:reload</code>
+<code>$ rake ffcrm:demo:reload</code>
 
 h3. Running The App
 

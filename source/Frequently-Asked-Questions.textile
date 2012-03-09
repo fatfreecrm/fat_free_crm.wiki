@@ -5,7 +5,7 @@ h2. FAQ
 h3. How do I setup Fat Free CRM in production mode?
 
 p. Run the following from the command prompt:
-<pre>$ RAILS_ENV=production && rake crm:setup</pre>
+<pre>$ RAILS_ENV=production && rake ffcrm:setup</pre>
 
 h3. How do I run Fat Free CRM in production mode?
 
@@ -39,7 +39,7 @@ p. First off, make backup copy of your database:
 p. If you are upgrading from the Rails 2.x version of Fat Free CRM, you will need to upgrade
    your database schema:
    
-<pre>$ rake crm:upgrade:schema</pre>
+<pre>$ rake db:schema:upgrade</pre>
 
 p. Run migrations to bring database up to date:
 <pre>$ rake db:migrate</pre>

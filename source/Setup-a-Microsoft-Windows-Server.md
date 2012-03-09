@@ -136,7 +136,7 @@ Then double check to make sure `end` is still the last line of the file and **sa
 cd C:\railsinstaller\ffcrm\config
 bundle install  # (this command takes about 5 minutes to complete)
 rake db:create RAILS_ENV=production
-rake crm:setup RAILS_ENV=production
+rake ffcrm:setup RAILS_ENV=production
 </code></pre>
 3.  Enter the administrator username and password you want when asked, then type yes (and press enter) to continue.
 
