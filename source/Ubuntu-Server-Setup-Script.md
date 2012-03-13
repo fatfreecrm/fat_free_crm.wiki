@@ -1,9 +1,8 @@
-## Setup Linux machine from scratch
+## Script to setup Ubuntu Linux Server
 
 ### Disclaimer
 
 This procedure is provided without any express or implied warranty and using it is entirely at your own risk. Installing any software on a computer can have unintended consequences.  You should back up your important files before trying this or any other installation.
-
 
 
 You can run the following command to quickly install Fat Free CRM on a Debian-based server.

@@ -1,0 +1,100 @@
+h2. Installation on Linux or Mac OS
+
+h3. Set Up Configuration (Database & Settings)
+
+Fat Free CRM supports PostGreSQL, MySQL and SQLite databases. The source code comes with
+sample database configuration files, such as: 
+
+* @config/database.mysql.yml@ for MySQL
+* @config/database.postgres.yml@ for PostgreSQL
+* @config/database.sqlite.yml@ for SQLite
+
+Based on your choice of database, create @config/database.yml@:
+
+bc. cp config/database.mysql.yml config/database.yml
+
+
+* Edit @config/database.yml@ and specify database names and authentication details.
+
+* Then, edit your @Gemfile@ and uncomment only your chosen database.
+
+
+h3. Install Gem Dependencies
+
+After you have uncommented the right database adapter in your @Gemfile@,
+run the following command from the application's root directory:
+
+bc. bundle install --without heroku
+
+h3. Create Database
+
+Now you are ready to create the database:
+
+bc. rake db:create
+
+h3. Configure Application (Optional)
+
+You can configure Fat Free CRM settings, such as your host, base URL, language (locale),
+menu structures, default colors, and email authentication.
+
+Fat Free CRM settings are stored in three places, and are loaded in the following order:
+
+# config/settings.default.yml
+# config/settings.yml  (if exists)
+# 'settings' table in database  (if exists)
+
+Settings loaded last have the highest priority, and override any settings from the previous sources.
+
+To override any settings:
+
+* Create a blank file at @config/settings.yml@
+* Copy the settings that you want to override from @config/settings.default.yml@,
+and configure the values.
+* Commit @config/settings.yml@ to the git repo with the following commands:
+
+bc. git add -f config/settings.yml
+git commit -m "Added config/settings.yml"
+
+
+Example:
+
+If all you want to do is change the language to French, your @config/settings.yml@ file only needs to contain the following line:
+
+bc. :locale: "fr"
+
+h3. Set Up Admin User
+
+Run the following rake task:
+
+bc. rake ffcrm:setup
+
+The previous command will prompt you for an admin user, password and email.
+If you want to run this task without any user input, you can set the following variables:
+
+bc. rake ffcrm:setup USERNAME=admin PASSWORD=password EMAIL=admin@example.com
+
+h3. Load Demo Data (Optional)
+
+You can test drive Fat Free CRM by loading sample records that are generated
+on the fly mimic the actual use.
+
+**IMPORTANT**: Loading demo will delete all existing data from your database.
+
+bc. rake ffcrm:demo:load
+
+Among other things the demo generator creates 8 sample user records with the
+following usernames: +aaron+, +ben+, +cindy+, +dan+,
++elizabeth+, +frank+, +george+, and +heather+.
+You can log in with any of these names using the name as password.
+The demo site at "http://demo.fatfreecrm.com":http://demo.fatfreecrm.com provides access as a sample user as well.
+
+You can reset the database and reload demo data at any time by using:
+
+bc. rake ffcrm:demo:reload
+
+h3. Run the App
+
+Now you should be able to launch the Rails server and point your web browser
+to http://localhost:3000
+
+bc. rails server

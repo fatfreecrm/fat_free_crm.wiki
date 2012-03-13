@@ -1,32 +1,31 @@
 ---
-title: Fat Free CRM Guides
+title: Documentation
 description: Fat Free CRM Documentation
 index:
   Getting Started:
   - title: Overview
     url: Overview
     text: An introduction to Fat Free CRM
-  - title: Installation
-    url: Installation
-    text: Everything you need to know about installing Fat Free CRM.
-  - title: Setup a Linux Server
-    url: Setup-a-Linux-Server
-    text: ''
-  - title: Setup a Microsoft Windows Server
-    url: Setup-a-Microsoft-Windows-Server
-    text: ''
+  Installation:
+  - title: Setup Linux or MacOS
+    url: Setup-Linux-or-MacOS
+    text: Installing Fat Free CRM on Linux or Mac OS X
+  - title: Setup Heroku
+    url: Setup-Heroku
+    text: Setting up a Heroku instance for Fat Free CRM
+  - title: Setup Microsoft Windows
+    url: Setup-Microsoft-Windows
+    text: Installing Fat Free CRM on Microsoft Windows
+  - title: Ubuntu Server Setup Script
+    url: Ubuntu-Server-Setup-Script
+    text: Run this bash script to quickly setup a Ubuntu server
+  Configuration:
   - title: Loading Demo Data
     url: Loading-Demo-Data
     text: Load sample data to test out Fat Free CRM
   - title: Site-wide Settings
     url: Site-wide-Settings
-    text: ''
-  - title: Release Notes
-    url: Release-Notes
-    text: ''
-  - title: Frequently Asked Questions
-    url: Frequently-Asked-Questions
-    text: ''
+    text: Configure your Fat Free CRM installation
   Navigating the User Interface:
   - title: Contacts
     url: Contacts
@@ -65,6 +64,12 @@ index:
   - title: Providing Feedback
     url: Providing-Feedback
     text: ''
+  - title: Frequently Asked Questions
+    url: Frequently-Asked-Questions
+    text: ''
+  - title: Release Notes
+    url: Release-Notes
+    text: ''
   Developers:
   - title: Creating a plugin
     url: Creating-a-plugin
@@ -79,7 +84,6 @@ index:
   - title: Fat Free CRM Contributors
     url: Fat-Free-CRM-Contributors
     text: ''
-    
 authors:
   Core Team:
   - name: Michael Dvorkin

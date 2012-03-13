@@ -1,0 +1,17 @@
+h2. Set up a Fat Free CRM Instance on Heroku
+
+You will first need to install the heroku gem on your system.
+
+<code>gem install heroku</code>
+
+To set up Fat Free CRM on Heroku, run the following commands:
+
+<code>
+app_name="{{organization-crm}}" # <- Replace with your desired application name
+heroku create $app_name --stack cedar
+git push heroku master
+heroku run rake ffcrm:setup USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
+heroku config:add HEROKU=true
+</code>
+
+All done! You should now be able to visit @{{app_name}}.heroku.com@

@@ -6,21 +6,30 @@ Fat Free CRM is open source Ruby on Rails-based customer relationship management
 This wiki is used to generate the documentation at "guides.fatfreecrm.com":http://guides.fatfreecrm.com.
 Please feel free to contribute!
 
-
 h3. Getting Started
 
 * *[[Overview]]*
 ** An introduction to Fat Free CRM
-* *[[Installation]]*
-** Everything you need to know about installing Fat Free CRM.
+
+
+h3. Installation
+
+* *[[Setup Linux or MacOS]]*
+** Installing Fat Free CRM on Linux or Mac OS X
+* *[[Setup Heroku]]*
+** Setting up a Heroku instance for Fat Free CRM
+* *[[Setup Microsoft Windows]]*
+** Installing Fat Free CRM on Microsoft Windows
+* *[[Ubuntu Server Setup Script]]*
+** Run this bash script to quickly setup a Ubuntu server
+
+
+h3. Configuration
+
 * *[[Loading Demo Data]]*
 ** Load sample data to test out Fat Free CRM
 * *[[Site-wide Settings]]*
-* *[[Release Notes]]*
-* *[[Online Demo]]*
-* *[[Frequently Asked Questions]]*
-* *[[Quickly Setup a Newly Installed Linux Server]]*
-* *[[Setup procedure for Microsoft Windows]]*
+** Configure your Fat Free CRM installation
 
 
 h3. Navigating the User Interface
@@ -34,23 +43,24 @@ h3. Navigating the User Interface
 * *[[The Permissions Tab]]*
 * *[[Navigation Bar]]*
 
+
 h3. Digging Deeper
 
 * *[[Email Dropbox]]*
 * *[[Rake Command Reference]]*
 * *[[Available Plugins]]*
 * *[[Providing Feedback]]*
+* *[[Frequently Asked Questions]]*
+* *[[Release Notes]]*
+        
 
 h3. Developers
 
 * *[[Creating a plugin]]*
 * *[[Callback Hooks]]*
-* *[[Submitting Patches]]*
-* *[[Coding Style Guide]]*
 * *[[Localization Guidelines]]*
+
 
 h3. Community
 
-* *[[Discussion Forums]]*
 * *[[Fat Free CRM Contributors]]*
-* *[[People using Fat Free CRM]]*
