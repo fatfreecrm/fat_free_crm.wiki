@@ -14,7 +14,7 @@ h3. Getting Started
 
 h3. Installation
 
-* *[[Setup Linux or MacOS]]*
+* *[[Setup Linux or Mac OS]]*
 ** Installing Fat Free CRM on Linux or Mac OS X
 * *[[Setup Heroku]]*
 ** Setting up a Heroku instance for Fat Free CRM
@@ -46,6 +46,8 @@ h3. Navigating the User Interface
 
 h3. Digging Deeper
 
+* *[[Running as a Rails Engine]]*
+** Run Fat Free CRM within a separate Rails application
 * *[[Email Dropbox]]*
 * *[[Rake Command Reference]]*
 * *[[Available Plugins]]*

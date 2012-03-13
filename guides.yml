@@ -7,8 +7,8 @@ index:
     url: Overview
     text: An introduction to Fat Free CRM
   Installation:
-  - title: Setup Linux or MacOS
-    url: Setup-Linux-or-MacOS
+  - title: Setup Linux or Mac OS
+    url: Setup-Linux-or-Mac-OS
     text: Installing Fat Free CRM on Linux or Mac OS X
   - title: Setup Heroku
     url: Setup-Heroku
@@ -52,6 +52,9 @@ index:
     url: Navigation-Bar
     text: ''
   Digging Deeper:
+  - title: Running as a Rails Engine
+    url: Running-as-a-Rails-Engine
+    text: Run Fat Free CRM within a separate Rails application
   - title: Email Dropbox
     url: Email-Dropbox
     text: ''
