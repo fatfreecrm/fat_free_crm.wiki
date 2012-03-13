@@ -2,7 +2,7 @@ h2. Set up a Fat Free CRM Instance on Heroku
 
 You will first need to install the heroku gem on your system.
 
-<code>gem install heroku</code>
+bc. gem install heroku
 
 To set up Fat Free CRM on Heroku, run the following commands:
 
