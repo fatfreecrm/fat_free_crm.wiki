@@ -5,9 +5,9 @@ h2. Running Fat Free CRM as a Rails Engine
 Fat Free CRM can be run as either a standalone Rails Application (the standard way),
 or as a Rails Engine.
 
-If you install Fat Free CRM in the standard way, you may run into problems if you make customizations
+If you install Fat Free CRM in the standard way, you may run into problems if you make customizations,
 or install plugins. When your repository gets out of sync with the main codebase, you might find yourself
-frustrated by merge conflicts, or forgetting what you have changed.
+frustrated by merge conflicts, or forgetting the things that you changed.
 
 The advantage of running Fat Free CRM as an Engine is that your customizations can be kept separate from the 
 main codebase. You can create a bare Rails application that packages your version of Fat Free CRM, as well as plugins, configuration and deployment scripts. You can update Fat Free CRM by simply changing the version number in your Gemfile.
