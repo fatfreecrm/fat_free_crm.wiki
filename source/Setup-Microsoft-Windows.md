@@ -133,7 +133,7 @@ Then double check to make sure `end` is still the last line of the file and **sa
 1.  Go to RailsInstaller on the Start menu and click **Command Prompt with Ruby and Rails**
 2.  Run the following commands:
 <pre><code>
-cd C:\railsinstaller\ffcrm\config
+cd C:\railsinstaller\ffcrm
 bundle install  # (this command takes about 5 minutes to complete)
 rake db:create RAILS_ENV=production
 rake ffcrm:setup RAILS_ENV=production
