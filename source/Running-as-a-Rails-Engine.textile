@@ -64,7 +64,13 @@ bc. gem 'fat_free_crm', :git => 'git://github.com/fatfreecrm/fat_free_crm.git'
 
 bc. bundle install
 
-7. Create database, run migrations, setup admin user, etc.:
+7. Add the following to <tt>environment/application.rb</tt> after <tt>class Application < Rails::Application</tt>
+
+bc. Railties.engines.each do |engine|
+  config.paths['db/migrate'] += engine.paths['db/migrate'].existent
+end
+
+8. Create database, run migrations, setup admin user, etc.:
 
 bc. rake ffcrm:setup
 
