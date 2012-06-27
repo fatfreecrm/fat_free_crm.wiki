@@ -24,3 +24,4 @@ Please contact individual plugin authors for support information.
 | "crm_supervised_mailings":http://github.com/tractis/crm_supervised_mailings |  Supervised mass-mailing app for FatFreeCrm.   |  |
 | "crm_tags":http://github.com/michaeldv/crm_tags |  Adds tagging support to all major Fat Free CRM models.   |  |
 | "crm_web_to_lead":http://github.com/michaeldv/crm_web_to_lead |  Example callback hook to capture lead data submitted from remote form.   |  |
+| "ffcrm_ldap":http://github.com/sebjacobs/ffcrm_ldap |  Plugin which allows your users to authenticate using LDAP.   |  |
