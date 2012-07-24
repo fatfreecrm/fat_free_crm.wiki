@@ -1,0 +1,6 @@
+h2. Contributing to this guide
+
+We welcome community involvement in improving this guide. If you see something
+that isn't quite right or that needs updating, this is what you can do:
+
+<< Coming soon >>
