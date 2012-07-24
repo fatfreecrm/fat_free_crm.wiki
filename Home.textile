@@ -66,3 +66,4 @@ h3. Developers
 h3. Community
 
 * *[[Fat Free CRM Contributors]]*
+* *[[Contributing to this guide]]*
