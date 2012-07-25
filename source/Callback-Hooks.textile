@@ -25,7 +25,7 @@ Things like @get_leads@ and @get_contacts@.
 
 Let's look at the leads controller @/app/controllers/leads_controller.rb@ and the @get_leads@ private method that does the actually fetching of lead records:
 
-I edit a bit for readability.
+I've editted a bit for readability.
 
 <pre>
 <code>
