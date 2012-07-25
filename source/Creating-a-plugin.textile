@@ -1,13 +1,74 @@
 h2. Creating a plugin
 
-Recent changes to the codebase mean that FatFreeCRM plugins can now be developed separately and installed as gems. They can be used whether FatFreeCRM is running either as an engine (see [[Running-as-a-Rails-Engine]])  or as a standard application (see [[Setup-Linux-or-Mac-OS]] or [[Setup-Microsoft-Windows]])
+Recent changes to the codebase mean that FatFreeCRM plugins can now be developed as Rails Engines and included as gems. They can be used whether FatFreeCRM is running either as an engine itself (see [[Running-as-a-Rails-Engine]]) or as a standalone application (see [[Setup-Linux-or-Mac-OS]] or [[Setup-Microsoft-Windows]]).
 
-Various plugins have already been updated to use the new plugin architecture. These include:
+Various plugins have already been updated to use the new engine-based plugin architecture. These include:
 * "ffcrm_merge":https://github.com/fatfreecrm/ffcrm_merge
 * "ffcrm_crowd":https://github.com/fatfreecrm/ffcrm_crowd
 * "ffcrm_service_hooks":https://github.com/fatfreecrm/ffcrm_service_hooks
 
-For now, it is worth reading through the source code to get a feel for what is required.
+If you're feeling adventurous, feel free to browse the source to get a feel for what is required.
 
-We plan to enhance this page with detailed plugin creation steps in soon.
+h3. Starting from Scratch
 
+Note: we're essentially just creating a rails engine here and then including fat_free_crm in the gemspec.
+
+* Firstly, ensure you have a recent version of rails checked out. I'm writing this with v3.2.6, which is what FatFreeCRM is currently pegged to.
+
+```rails -v```
+
+* Then, create a new rails plugin. The following line will create a new plugin called ffcrm_awesome, ensure ruby 1.8 compatible hashes are used and selects postgresql as the default database.
+
+```rails plugin new ffcrm_awesome --old-style-hash --full -d postgresql```
+
+* Next, cd into your newly created plugin folder and start editting your gemspec. Add the following as a dependency:
+
+```s.add_dependency 'fat_free_crm'```
+
+* Fill out the rest of the gemspec file as necessary.
+
+* Run bundle install and bundle show to confirm fat_free_crm has been included in your plugin.
+
+```bundle install
+bundle show fat_free_crm```
+
+h3. Adding a new controller action
+
+Here's how to add a new controller action called 'awesome' that will apply to all your entities within FatFreeCRM.
+
+* Inside your plugin, create a new file called {plugin_root}/lib/ffcrm_awesome/controllers.rb with the following text:
+
+bc. [Account, Campaign, Contact, Lead, Opportunity, Task].each do |model|
+  controller = (model.name.pluralize + 'Controller').constantize
+  controller.class_eval do
+    def awesome
+      # Insert awesome controller action code here      
+    end
+  end
+end
+
+* Next, ensure your controller hooks into the plugin initialisation process: augment the Engine class in {plugin_root}/lib/engines.rb with a config block as follows:
+
+bc. class Engine < Rails::Engine
+  config.to_prepare do
+    require 'ffcrm_awesome/controllers'
+  end
+end
+    
+* Configure your {plugin_root}/config/routes.rb file to include the new action:
+
+bc. Rails.application.routes.draw do
+  %w(accounts campaigns contacts leads opportunities tasks).each do |controller|
+    match "/#{controller}/awesome" => "#{controller}#awesome", :as => "#{controller}_awesome"
+  end
+end
+
+TODO
+
+h3. Adding model methods to your plugin
+
+h3. Adding your plugin to your FatFreeCRM instance
+
+* Run "rake routes" to confirm that the new route has been added.
+
+h3. Testing your plugin with Combustion
