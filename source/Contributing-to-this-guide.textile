@@ -1,6 +1,10 @@
 h2. Contributing to this guide
 
-We welcome community involvement in improving this guide. If you see something
-that isn't quite right or that needs updating, this is what you can do:
+We welcome community involvement in improving this guide. If you see something that isn't quite right or that needs updating, you are welcome to update our wiki yourself.
 
-* If you already have write access to "fat free crm wiki":https://github.com/fatfreecrm/fat_free_crm/wiki/, you can simply edit the wiki and "guides.fatfreecrm.com":http://guides.fatfreecrm.com/ will be updated automatically from there.
+"guides.fatfreecrm.com":http://guides.fatfreecrm.com/ gets its content from the "wiki":https://github.com/fatfreecrm/fat_free_crm/wiki/ over on github. Head over to the "wiki":https://github.com/fatfreecrm/fat_free_crm/wiki/, edit the page, and the content on "guides.fatfreecrm.com":http://guides.fatfreecrm.com/ will be updated automatically (after a few hours or so!).
+
+h3. Guidelines
+
+* Try and make your documentation follow similar conventions already in the wiki.
+* Be careful about making sweeping changes. Ask on the "fat free crm list":https://groups.google.com/forum/?fromgroups#!forum/fat-free-crm-users first if you're unsure about the changes you want to make.
