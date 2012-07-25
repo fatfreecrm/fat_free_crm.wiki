@@ -1,5 +1,13 @@
 h2. Creating a plugin
 
-This page is a stub. We want to provide a useful "how to" create a plugin given the new rails 3.1 framework that FFCRM is running on. Apologies if you get this and we haven't written it yet.
+Recent changes to the codebase mean that FatFreeCRM plugins can now be developed separately and installed as gems. They can be used whether FatFreeCRM is running either as an engine (see [[Running-as-a-Rails-Engine]])  or as a standard application (see [[Setup-Linux-or-Mac-OS]] or [[Setup-Microsoft-Windows]])
 
+Various plugins have already been updated to use the new plugin architecture. These include:
+* "ffcrm_merge":https://github.com/fatfreecrm/ffcrm_merge
+* "ffcrm_crowd":https://github.com/fatfreecrm/ffcrm_crowd
+* "ffcrm_service_hooks":https://github.com/fatfreecrm/ffcrm_service_hooks
+
+For now, it is worth reading through the source code to get a feel for what is required.
+
+We plan to enhance this page with detailed plugin creation steps in soon.
 
