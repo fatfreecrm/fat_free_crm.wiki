@@ -63,12 +63,58 @@ bc. Rails.application.routes.draw do
   end
 end
 
-TODO
-
-h3. Adding model methods to your plugin
 
 h3. Adding your plugin to your FatFreeCRM instance
 
-* Run "rake routes" to confirm that the new route has been added.
+To test your plugin straight-away on your local FatFreeCRM instance, simply add your plugin to the Gemfile using the path where your gem resides.
+
+For example:
+
+bc. gem 'ffcrm_awesome', :path => '/home/steve/rails/ffcrm_awesome'
+
+Run @bundle install@ and @rake routes | grep awesome@. You should see your "awesome" method added to all the controllers as above.
+
+Note: when you release your @awesome@ gem, don't forget to remove the @:path@ part of the gem file above.
+
+
+h3. Adding model methods to your plugin
+
+To enhance an existing FatFreeCRM model, one approach is to create a new module and then include it into the existing FatFreeCRM model.
+
+* Create a new module in your plugin at @{plugin_root}/lib/ffcrm_awesome/awesomeness.rb@ with the following code:
+
+bc. module FfcrmAwesome
+  module Awesomeness
+    def awesome
+      "Do something that makes FatFreeCRM awesome"
+    end
+  end
+end
+
+* Now ensure your module is loaded and added to the Account entity. Extend @{plugin_root}/lib/engine.rb
+
+bc. module FfcrmAwesome
+  class Engine < ::Rails::Engine
+    config.to_prepare do
+      require 'ffcrm_awesome/controllers'
+      require 'ffcrm_awesome/awesomeness'
+      Account.class_eval do
+        include FfcrmAwesome::Awesomeness
+      end
+    end
+  end
+end
+
+* Load your FatFreeCRM app in a @rails console@ and confirm that Accounts now have the @awesome!@ method
+
+bc. >> Account.first.awesome
+=> "Do something that makes FatFreeCRM awesome"
+
+Note: if you make changes to your plugin code you will need to restart your @rails console@. Simply typing @reload@ will not reload the plugin code.
+
 
 h3. Testing your plugin with Combustion
+
+"Combustion":https://github.com/freelancing-god/combustion helps you test your rails engines by providing an interface to the parts of rails that you need in order to test. The "github":https://github.com/freelancing-god/combustion page contains detailed setup information and the steps below mainly come from there.
+
+TODO

@@ -186,3 +186,10 @@ ul.nav {
   z-index: 100;
   border: none;
 }
+
+pre {
+  background-color: #DAE1E5;
+  border: 1px solid #CCC;
+  padding: 6px 10px;
+  border-radius: 3px;
+}
