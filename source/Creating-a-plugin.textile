@@ -11,7 +11,9 @@ If you're feeling adventurous, feel free to browse the source to get a feel for 
 
 h3. Starting from Scratch
 
-Note: we're essentially just creating a rails engine here and then including fat_free_crm in the gemspec.
+The steps below essentially just create a rails engine and link it to FatFreeCRM. If you'd like to skip straight to the code or have a copy of this tutorial checked out to follow along, you can clone the @ffcrm_awesome@ repo.
+
+bc. git clone git://github.com/fatfreecrm/ffcrm_awesome.git
 
 * Firstly, ensure you have a recent version of rails checked out. I'm writing this with v3.2.6, which is what FatFreeCRM is currently pegged to.
 
@@ -21,16 +23,12 @@ Note: we're essentially just creating a rails engine here and then including fat
 
 ```rails plugin new ffcrm_awesome --old-style-hash --full -d postgresql```
 
-* Next, cd into your newly created plugin folder and start editting your gemspec. Add the following as a dependency:
+* Next, cd into your newly created plugin folder and start editting your Gemfile. Add @fat_free_crm@ (we're using the git version as a gem hasn't been released for a while).
 
-```s.add_dependency 'fat_free_crm'```
+bc. gem 'fat_free_crm', :git => 'git://github.com/fatfreecrm/fat_free_crm.git'
 
-* Fill out the rest of the gemspec file as necessary.
+* Run @bundle install@ to include FatFreeCRM.
 
-* Run bundle install and bundle show to confirm fat_free_crm has been included in your plugin.
-
-```bundle install
-bundle show fat_free_crm```
 
 h3. Adding a new controller action
 
@@ -72,7 +70,7 @@ For example:
 
 bc. gem 'ffcrm_awesome', :path => '/home/steve/rails/ffcrm_awesome'
 
-Run @bundle install@ and @rake routes | grep awesome@. You should see your "awesome" method added to all the controllers as above.
+* Run @bundle install@ and @rake routes | grep awesome@. You should see your "awesome" method added to all the controllers as above.
 
 Note: when you release your @awesome@ gem, don't forget to remove the @:path@ part of the gem file above.
 
@@ -117,4 +115,66 @@ h3. Testing your plugin with Combustion
 
 "Combustion":https://github.com/freelancing-god/combustion helps you test your rails engines by providing an interface to the parts of rails that you need in order to test. The "github":https://github.com/freelancing-god/combustion page contains detailed setup information and the steps below mainly come from there.
 
-TODO
+* Add @rspec-rails@ and @combustion@ to your plugin's gemspec file
+
+bc. s.add_development_dependency 'rspec-rails', '~> 2.0'
+s.add_development_dependency 'capybara', '~> 1.1.2'
+s.add_development_dependency 'combustion', '~> 0.3.1'
+
+* Run @bundle install@ and initialise @rspec@
+
+bc. bundle install && rails generate rspec:install
+
+* Edit spec/spec_helper.rb to include @Combustion.initialize!@. This must go before @rspec/rails@ and @capybara/rspec@. The top of your file should start like this:
+
+bc.. require 'rubygems'
+require 'bundler'
+require 'rails/all'
+
+Bundler.require :default, :development
+
+require 'capybara/rspec'
+
+Combustion.initialize!
+
+require 'rspec/rails'
+require 'rspec/autorun'
+require 'capybara/rails'
+
+
+... rest of spec_helper file goes here.
+
+p. 
+* Now initialize @combustion@ which will create a rails project in your @spec/internal@ folder.
+
+bc. bundle exec combust
+
+* To ensure combustion uses your FatFreeCRM schema, copy your @db/schema.rb@ file from your FatFreeCRM instance to @spec/internal/db/schema.rb@.
+
+* Edit @spec/internal/config/database.yml@ to point to your test db.
+
+bc. test:
+  adapter: postgresql
+  database: ffcrm_awesome_test
+  username:
+  password:
+  schema_search_path: public
+  min_messages: warning
+
+* Write a test for the @awesome@ controller method we created above. Call the file @spec/routing/awesome_spec.rb@.
+
+bc.. require 'spec_helper'
+
+describe ContactsController do
+  describe "routing" do
+    it "generates awesome route for contacts" do
+      { :get => "/contacts/awesome" }.should route_to(:controller => "contacts", :action => "awesome")
+    end
+  end
+end
+
+p. 
+* Run @rspec spec@ and you should find you have a passing test.
+
+
+Thanks for reading and hopefully now you can go and make FatFreeCRM even more awesome!
