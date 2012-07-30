@@ -17,11 +17,11 @@ bc. git clone git://github.com/fatfreecrm/ffcrm_awesome.git
 
 * Firstly, ensure you have a recent version of rails checked out. I'm writing this with v3.2.6, which is what FatFreeCRM is currently pegged to.
 
-```rails -v```
+bc. rails -v
 
 * Then, create a new rails plugin. The following line will create a new plugin called ffcrm_awesome, ensure ruby 1.8 compatible hashes are used and selects postgresql as the default database.
 
-```rails plugin new ffcrm_awesome --old-style-hash --full -d postgresql```
+bc. rails plugin new ffcrm_awesome --old-style-hash --full -d postgresql
 
 * Next, cd into your newly created plugin folder and start editting your Gemfile. Add @fat_free_crm@ (we're using the git version as a gem hasn't been released for a while).
 
