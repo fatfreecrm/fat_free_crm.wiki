@@ -3,7 +3,18 @@ h2. Available Plugins
 The following is the list of Fat Free CRM plugins hosted at Github.
 Please contact individual plugin authors for support information.
 
+Fat Free CRM's plugin architecture has been rewritten to follow Rails 3 style railties plugins. The following are examples of plugins that have been written to incorporate the new way. Older plugins that rely on 'vendor/plugins' no longer work. (They are listed in the second table.)
 
+| Plugin | Description |
+| "ffcrm_service_hooks":https://github.com/fatfreecrm/ffcrm_service_hooks | Adds the ability to send service hooks when content changes |
+| "ffcrm_crowd":https://github.com/fatfreecrm/ffcrm_crowd | Adds 'crowd' authentication to Fat Free CRM | 
+| "ffcrm_mingle":https://github.com/fatfreecrm/ffcrm_mingle | Integrates Mingle into Fat Free CRM |
+| "ffcrm_merge":https://github.com/fatfreecrm/ffcrm_merge | Adds the ability to merge one entity into another of the same type |
+| "ffcrm_app":https://github.com/fatfreecrm/ffcrm_app | An example for how to write an app that includes Fat Free CRM as an engine |
+
+See [[Creating-a-plugin]] for details about how to create a plugin from scratch.
+
+Older plugins that work on Fat Free CRM v0.10.x
 
 | Plugin | Description | Depends on |
 | "crm_cats":http://github.com/tractis/crm_cats |  Adds categorization support to all major Fat Free CRM models   |  |
