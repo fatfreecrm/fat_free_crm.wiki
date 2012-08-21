@@ -61,6 +61,7 @@ h3. Developers
 * *[[Creating a plugin]]*
 * *[[Callback Hooks]]*
 * *[[Localization Guidelines]]*
+* *[[Commercial licensing]]*
 
 
 h3. Community
