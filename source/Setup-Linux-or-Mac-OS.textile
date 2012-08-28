@@ -21,8 +21,17 @@ bc. cp config/database.mysql.yml config/database.yml
 
 h3. Install Gem Dependencies
 
-After you have uncommented the right database adapter in your @Gemfile@,
-run the following command from the application's root directory:
+You may need to install some platform specific libraries to satisfy all the gem dependencies.
+
+* On Centos (RedHat), the following command will install them:
+
+bc. yum install ImageMagick-devel libxml2 libxml2-devel libxslt libxslt-devel
+
+* or, if you are on a Debian based system:
+
+bc. sudo apt-get install libmagick++-dev libxml2 libxml2-dev libxslt1 libxslt1-dev
+
+Run the following command from the application's root directory:
 
 bc. bundle install --without heroku
 
