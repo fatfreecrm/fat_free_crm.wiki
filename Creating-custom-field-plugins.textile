@@ -188,7 +188,9 @@ h3. Creating the CustomFieldLookup input class for SimpleForm
 
 FatFreeCRM uses the "simple_form":https://github.com/plataformatec/simple_form gem to generate model forms. Simple_form provides a neat way of adding a new type of form field.
 
-Create a file called "app/inputs/lookup_input.rb" with the following:
+Create a file called "app/inputs/lookup_input.rb" with the following code:
+
+*Key note:* The naming of the class is particularly important here. SimpleForm will look for a class called "<your-type-name>Input" so it is crucial that we call it 'LookupInput' as "lookup" is the name registered when Field.register was called previously.
 
 <pre><code>class LookupInput < SimpleForm::Inputs::CollectionSelectInput
 
@@ -248,3 +250,38 @@ end
 </code></pre>
 
 The bulk of the work here is done in the 'input' method. We use SimpleForm's builder to create the select box, ensuring various configuration options are added and, most importantly, overriding the option values that show in the select box. This is done in the 'lookup_values' function. It needs to provide a [[value,key], [value,key]] array that is commonly used in Rails to turn lists into select options.
+
+h3. Adding javascript
+
+The final step is to add some javascript to turn on the "Chosen":http://harvesthq.github.com/chosen/ select boxes that FatFreeCRM uses. (This converts ordinary <select> fields into funky searchable containers. See the "Chosen":http://harvesthq.github.com/chosen/ website for examples.
+
+Add the following code to 'app/assets/javascripts/ffcrm_lookup_field/ffcrm_lookup_field.js.coffee':
+
+<pre><code>(($j) ->
+
+  # Initializes ajaxChosen selectors for lookup fields
+  #   by inserting ourselves into the function call stream
+  old_init_chosen_fields = crm.init_chosen_fields
+  crm.init_chosen_fields = ->
+    $$('.lookup.autocomplete').each (field) ->
+      new ajaxChosen field, {
+        allow_single_deselect: true
+        show_on_activate: true
+        url: field.readAttribute('data-autocomplete-url')
+        parameters: { limit: 25 }
+        query_key: "auto_complete_query"
+      }
+    
+    old_init_chosen_fields()
+
+) (jQuery)
+</code></pre>
+
+And ensure 'app/assets/javascripts/ffcrm_lookup_field.js.coffee' manifest contains a reference to the file you just created:
+
+<pre><code>//= require ffcrm_lookup_field/ffcrm_lookup_field
+</code></pre>
+
+h3. Taking things further
+
+That's all there is to creating your own custom fields. I'm hoping this tutorial encourages others to create and opensource their own so that we can build up a repository of extra custom fields.
