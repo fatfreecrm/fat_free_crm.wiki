@@ -86,7 +86,7 @@ Further down in the class, we define methods for each of these settings to ensur
 
 h4. The render method
 
-It is important to define a 'render' method to display your values. This is called when the record (that your custom field is defined on) is viewed. The lookup_values method does most of the heavy lifting, ensure the correct model is looked up, that security is respected (using the "my" method) and that "lookup_method" is called on each of the records that match.
+It is important to define a 'render' method to display your values. This is called when the record (that your custom field is defined on) is viewed. The lookup_values method does most of the heavy lifting, ensuring that the correct model is looked up, that security is respected (using the "my" method) and that "lookup_method" is called on each of the records that match.
 
 h3. Registering the custom field with FatFreeCRM
 
@@ -106,6 +106,81 @@ end
 
 Note that Field.register takes three parameters:
 
-* :as - this is the id representing your custom field type. It cannot have the same id as another custom field.
+* :as - this is the id representing your custom field type. It should not have the same id as another custom field.
 * klass - this is the class referencing your custom field.
-* type - this is the database column type that will be created when an instance of your custom field is added to an entity
+* type - this is the database column type that will be created when an instance of your custom field is added to an entity.
+
+h3. Creating a partial for admin/fields
+
+If your custom field doesn't need any special settings, then you can start your server and head over to '/admin/fields' and start creating new custom fields. Your new custom field should show up in the "Field type" list when you click 'Create field' and the standard set of custom field options will be shown.
+
+However, in our example we have some settings that need to be configured each time a new custom lookup field is created.
+
+Create a file in your plugin called "app/views/admin/custom_fields/_lookup_field.html.haml" with the following content:
+
+<pre><code>
+= f.fields_for :settings, @field do |s|
+
+  %table
+    %tr
+      %td
+        .label.top.req
+          = image_tag "info_tiny.png", :title => t('field_types.lookup.lookup_class_name.hint'), :class => "tooltip-icon"
+          = s.label :lookup_class_name, t('field_types.lookup.lookup_class_name.title')
+        = s.text_field :lookup_class_name
+      %td= spacer
+      %td
+        .label.top.req
+          = image_tag "info_tiny.png", :title => t('field_types.lookup.lookup_field.hint'), :class => "tooltip-icon"
+          = s.label :lookup_field, t('field_types.lookup.lookup_field.title')
+        = s.text_field :lookup_field
+
+    %tr
+      %td
+        .label.top.req
+          = image_tag "info_tiny.png", :title => t('field_types.lookup.lookup_method.hint'), :class => "tooltip-icon"
+          = s.label :lookup_method, t('field_types.lookup.lookup_method.title')
+        = s.text_field :lookup_method
+      %td= spacer
+      %td
+        = s.check_box :autocomplete
+        = s.label :autocomplete, t('field_types.lookup.autocomplete.title')
+        %br
+        = s.check_box :multiselect
+        = s.label :multiselect, t('field_types.lookup.multiselect.title')
+        
+    %tr
+      %td
+        = f.label :hint, :class => "label top"
+        = f.text_field :hint
+      %td= spacer
+      %td
+        = f.label :placeholder, :class => "label top"
+        = f.text_field :placeholder
+        
+    %tr
+      %td
+        .label.top
+        = f.check_box :required
+        = f.label :required
+        %br
+        = f.check_box :disabled
+        = f.label :disabled
+</code></pre>
+
+Whenever a custom field is created, Rails will look for a partial "_<your-type-name>_field.html.haml" (or erb if you prefer). This type name corresponds to the 'as' parameter in the call to Field.register in the previous section. If the partial isn't found, the standard custom field partial will be shown, otherwise, as above, the custom field template is loaded and inserted into the page via an ajax call.
+
+You'll note in the partial above that we are defining fields for our custom settings:
+
+Abbreviated below:
+<pre><code>= f.fields_for :settings, @field do |s|
+  = s.text_field :lookup_class_name
+  = s.text_field :lookup_field
+  = s.check_box :autocomplete
+  = s.text_field :lookup_method
+  = s.check_box :autocomplete
+
+= f.text_field :hint
+= f.text_field :placeholder
+</code></pre>
+
