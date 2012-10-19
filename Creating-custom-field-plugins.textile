@@ -22,9 +22,7 @@ Here's what we'll do:
 
 h3. Creating the CustomFieldLookup model
 
-In your plugin, create a file called app/models/fields/custom_field_lookup.rb and insert the following code
-
-*Key note:* this must subclass from CustomField
+In your plugin, create a file called *app/models/fields/custom_field_lookup.rb* and insert the following code:
 
 <pre><code>class CustomFieldLookup < CustomField
 
@@ -51,5 +49,63 @@ In your plugin, create a file called app/models/fields/custom_field_lookup.rb an
     lookup_class_name.tableize.classify.constantize
   end
   
+  # Convenience methods for settings
+  #------------------------------------------------------------------------------
+  Settings.each do |name|
+    define_method name do
+      settings["#{name}"]
+    end
+    define_method "#{name}=" do |value|
+      settings["#{name}"] = value
+    end
+  end
+
+  # Define boolean settings methods for convenience
+  #------------------------------------------------------------------------------
+  %w(autocomplete multiselect).each do |name|
+    define_method "#{name}?" do
+      settings["#{name}"] == '1'
+    end
+  end
+
 end</code></pre>
 
+*Key note:* this must subclass from CustomField
+
+h4. Settings
+
+The CustomField class allows us to hook into the "settings" field. This is a hash that is stored in the Field table whenever a CustomField is created. Use this to store specific configuration about this instance of the Custom Field. The code above stores following settings:
+
+* lookup_class_name - the name of the ActiveRecord class to get records from e.g. "account"
+* lookup_field - the name of the column that will act as the "key" for the model e.g. "id"
+* lookup_method - the method or column that return the value of each selected item. e.g. "name"
+* autocomplete - do we want the Chosen select box to behave like an autocomplete and query the database when we do a search - useful if model.all returns a very long list and you'd rather show just the first 25 entries.
+* multiselect - do we want the form element to be single-select or multi-select.
+
+Further down in the class, we define methods for each of these settings to ensure the data is stored and retrieved from the settings hash.
+
+h4. The render method
+
+It is important to define a 'render' method to display your values. This is called when the record (that your custom field is defined on) is viewed. The lookup_values method does most of the heavy lifting, ensure the correct model is looked up, that security is respected (using the "my" method) and that "lookup_method" is called on each of the records that match.
+
+h3. Registering the custom field with FatFreeCRM
+
+You must tell Fat Free CRM about your new custom field. The simplest way to do this is to call the 'register' function on the Field class. Do this when your plugin is initialised.
+
+In lib/ffcrm_lookup_field/engine.rb:
+
+<pre><code>module FfcrmLookupField
+  class Engine < ::Rails::Engine
+    paths["app/models"] << "app/models/fields/"
+    config.to_prepare do
+      Field.register(:as => 'lookup', :klass => 'CustomFieldLookup', :type => 'string')
+    end
+  end
+end
+</code></pre>
+
+Note that Field.register takes three parameters:
+
+* :as - this is the id representing your custom field type. It cannot have the same id as another custom field.
+* klass - this is the class referencing your custom field.
+* type - this is the database column type that will be created when an instance of your custom field is added to an entity
