@@ -15,10 +15,10 @@ h3. Outline
 Here's what we'll do:
 
 * Create a CustomFieldLookup model
-* Register the CustomFieldLookup with FatFreeCRM
+* Register CustomFieldLookup with FatFreeCRM
 * Create a partial that gets used in the /admin/fields to display options for creating/editting our lookup field
-* Create a lookup input class to tell simple_form how to display this field on model edit forms.
-* Add some custom javascript to hook into the Chosen library for select fields
+* Create a LookupInput class to tell "simple_form":https://github.com/plataformatec/simple_form how to display this field on model edit forms
+* Add some custom javascript to hook into the "Chosen":http://harvesthq.github.com/chosen/ library for select fields
 
 h3. Creating the CustomFieldLookup model
 
@@ -74,7 +74,7 @@ end</code></pre>
 
 h4. Settings
 
-The CustomField class allows us to hook into the "settings" field. This is a hash that is stored in the Field table whenever a CustomField is created. Use this to store specific configuration about this instance of the Custom Field. The code above stores following settings:
+The Field class allows a custom field to access the "settings" column. This is a hash that is stored in the Field table whenever a custom field is created. Use this to store specific configuration about this instance of the custom field. The code above stores following settings:
 
 * lookup_class_name - the name of the ActiveRecord class to get records from e.g. "account"
 * lookup_field - the name of the column that will act as the "key" for the model e.g. "id"
@@ -90,9 +90,9 @@ It is important to define a 'render' method to display your values. This is call
 
 h3. Registering the custom field with FatFreeCRM
 
-You must tell Fat Free CRM about your new custom field. The simplest way to do this is to call the 'register' function on the Field class. Do this when your plugin is initialised.
+You must tell FatFreeCRM about your new custom field. The simplest way to do this is to call the 'register' function on the Field class. Do this when your plugin is initialised.
 
-In lib/ffcrm_lookup_field/engine.rb:
+In *lib/ffcrm_lookup_field/engine.rb*:
 
 <pre><code>module FfcrmLookupField
   class Engine < ::Rails::Engine
@@ -106,8 +106,8 @@ end
 
 Note that Field.register takes three parameters:
 
-* :as - this is the id representing your custom field type. It should not have the same id as another custom field.
-* klass - this is the class referencing your custom field.
+* :as - this is the id representing your custom field type. It should not have the same id as another custom field. The name here is very important and will be referenced in a number of sections below.
+* klass - this is the class name (string) referencing your custom field.
 * type - this is the database column type that will be created when an instance of your custom field is added to an entity.
 
 h3. Creating a partial for admin/fields
@@ -116,7 +116,7 @@ If your custom field doesn't need any special settings, then you can start your 
 
 However, in our example we have some settings that need to be configured each time a new custom lookup field is created.
 
-Create a file in your plugin called "app/views/admin/custom_fields/_lookup_field.html.haml" with the following content:
+Create a file in your plugin called "*app/views/admin/custom_fields/_lookup_field.html.haml*" with the following content:
 
 <pre><code>
 = f.fields_for :settings, @field do |s|
@@ -188,7 +188,7 @@ h3. Creating the CustomFieldLookup input class for SimpleForm
 
 FatFreeCRM uses the "simple_form":https://github.com/plataformatec/simple_form gem to generate model forms. Simple_form provides a neat way of adding a new type of form field.
 
-Create a file called "app/inputs/lookup_input.rb" with the following code:
+Create a file called "*app/inputs/lookup_input.rb*" with the following code:
 
 *Key note:* The naming of the class is particularly important here. SimpleForm will look for a class called "<your-type-name>Input" so it is crucial that we call it 'LookupInput' as "lookup" is the name registered when Field.register was called previously.
 
@@ -249,13 +249,13 @@ Create a file called "app/inputs/lookup_input.rb" with the following code:
 end
 </code></pre>
 
-The bulk of the work here is done in the 'input' method. We use SimpleForm's builder to create the select box, ensuring various configuration options are added and, most importantly, overriding the option values that show in the select box. This is done in the 'lookup_values' function. It needs to provide a [[value,key], [value,key]] array that is commonly used in Rails to turn lists into select options.
+The bulk of the work here is done in the 'input' method. We use SimpleForm's builder to create the select box, ensuring various configuration options are added and, most importantly, overriding the option values that show in the select box. This is done in the 'lookup_values' function. It needs to provide a <pre><code>[value,key], [value,key]</code></pre> array that is commonly used in Rails to turn lists into select options.
 
 h3. Adding javascript
 
-The final step is to add some javascript to turn on the "Chosen":http://harvesthq.github.com/chosen/ select boxes that FatFreeCRM uses. (This converts ordinary <select> fields into funky searchable containers. See the "Chosen":http://harvesthq.github.com/chosen/ website for examples.
+The final step is to add some javascript to turn on the "Chosen":http://harvesthq.github.com/chosen/ select boxes that FatFreeCRM uses. (This converts ordinary < select > fields into funky searchable containers. See the "Chosen":http://harvesthq.github.com/chosen/ website for examples.
 
-Add the following code to 'app/assets/javascripts/ffcrm_lookup_field/ffcrm_lookup_field.js.coffee':
+Add the following code to '*app/assets/javascripts/ffcrm_lookup_field/ffcrm_lookup_field.js.coffee*':
 
 <pre><code>(($j) ->
 
@@ -277,7 +277,7 @@ Add the following code to 'app/assets/javascripts/ffcrm_lookup_field/ffcrm_looku
 ) (jQuery)
 </code></pre>
 
-And ensure 'app/assets/javascripts/ffcrm_lookup_field.js.coffee' manifest contains a reference to the file you just created:
+And ensure '*app/assets/javascripts/ffcrm_lookup_field.js.coffee*' manifest contains a reference to the file you just created:
 
 <pre><code>//= require ffcrm_lookup_field/ffcrm_lookup_field
 </code></pre>
