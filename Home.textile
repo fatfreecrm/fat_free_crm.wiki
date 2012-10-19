@@ -51,6 +51,7 @@ h3. Digging Deeper
 * *[[Email Dropbox]]*
 * *[[Rake Command Reference]]*
 * *[[Available Plugins]]*
+* *[[Creating Custom Field Plugins]]*
 * *[[Providing Feedback]]*
 * *[[Frequently Asked Questions]]*
 * *[[Release Notes]]*
