@@ -1,13 +1,55 @@
-Custom fields provide you with a way to extend the functionality of Accounts, Campaigns, Contacts, Leads, and Opportunities. Fat Free CRM comes with a default set of fields for each of these entities and then allows you to effectively add your own set of fields as you see fit:
+Custom fields provide you with a way to extend the functionality of Accounts, Campaigns, Contacts, Leads, and Opportunities. Fat Free CRM comes with a default set of fields for each of these entities and then allows you to effectively add your own set of fields as you see fit.
 
 Some examples:
-* You want to record a contact's date of birth: simply add a custom "date" field called 'Birthday' to Contact using the admin/fields section.
-* You want to add a checkbox list to a campaign to ensure that it meets a certain set of criteria.
+* Adding a custom "date" field called 'Birthday' to the Contact model.
+* Adding a checkbox list to the Campaign model to ensure that it meets a certain set of criteria.
 
-However, you might want to add a field type that is not available in a default Fat Free CRM instance. E.g. a "file upload" or a "select list" that looks up field key/value pairs from a specified model. This guide is about showing you how to do that and walks you through how to create a custom lookup field. Code for this tutorial is located at <insert URL>
+However, you might want to add a field type that is not available in a default Fat Free CRM instance. E.g. a "file upload" or a "select list" that looks up field key/value pairs from a specified model. This guide is about showing you how to do that. We'll walk through creating a custom lookup field. Code for this tutorial is located at "https://github.com/fatfreecrm/ffcrm_lookup_field":https://github.com/fatfreecrm/ffcrm_lookup_field
 
-h3. Getting started
+h3. Getting started (prerequisites)
 
-Firstly, this guide assumes you have already setup a plugin and added it to your FatFreeCRM instance. If not, follow the steps in [[Creating a plugin]] before proceeding. Now, go and make a cup of tea/coffee/whatever and strap in.
+Firstly, this guide assumes you have already setup a plugin and added it to your FatFreeCRM instance. If not, follow the steps in [[Creating a plugin]] before proceeding. If you want to save yourself the trouble, the final code from this tutorial is at "https://github.com/fatfreecrm/ffcrm_lookup_field":https://github.com/fatfreecrm/ffcrm_lookup_field
 
-h3. 
+h3. Outline
+
+Here's what we'll do:
+
+* Create a CustomFieldLookup model
+* Register the CustomFieldLookup with FatFreeCRM
+* Create a partial that gets used in the /admin/fields to display options for creating/editting our lookup field
+* Create a lookup input class to tell simple_form how to display this field on model edit forms.
+* Add some custom javascript to hook into the Chosen library for select fields
+
+h3. Creating the CustomFieldLookup model
+
+In your plugin, create a file called app/models/fields/custom_field_lookup.rb and insert the following code
+
+*Key note:* this must subclass from CustomField
+
+<pre><code>class CustomFieldLookup < CustomField
+
+  Settings = %w(lookup_class_name lookup_field lookup_method autocomplete multiselect)
+
+  # Renders the value
+  #------------------------------------------------------------------------------
+  def render(value)
+    value && lookup_values(value).join(', ')
+  end
+
+  # Looks up a set of values given a list of ids
+  #------------------------------------------------------------------------------
+  def lookup_values(value)
+    return [] if value.empty? # stops ransack from returning everything
+    klass = lookup_class
+    klass.search("#{lookup_field}_in" => value).result.my.map(&lookup_method.to_sym).sort
+  end
+  
+  # Returns class to lookup
+  # Note: lookup_class_name can be table or model name e.g. 'contact' or 'contacts'
+  #------------------------------------------------------------------------------
+  def lookup_class
+    lookup_class_name.tableize.classify.constantize
+  end
+  
+end</code></pre>
+
