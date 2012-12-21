@@ -6,7 +6,7 @@ It is critical that you run the following rake task to fix your address data:
 ```ruby
 rake ffcrm:update_data:fix_countries
 ```
-*However, please note, this task should only ever be run ONCE!*
+*However, please note, this task should only ever be run ONCE! And it is strongly recommended that you BACKUP YOUR DATA before running this task.*
 
 To see the full list of countries that have changed, please see https://github.com/fatfreecrm/fat_free_crm/commit/ca2fbaf2efc55a2c97c1c278806969ece7397881
 
