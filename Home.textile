@@ -59,6 +59,7 @@ h3. Digging Deeper
 
 h3. Developers
 
+* *[[Using Zeus to speed up development]]*
 * *[[Running tests]]*
 * *[[Creating a plugin]]*
 * *[[Callback Hooks]]*
