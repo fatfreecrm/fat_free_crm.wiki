@@ -59,6 +59,7 @@ h3. Digging Deeper
 
 h3. Developers
 
+* *[[Running tests]]*
 * *[[Creating a plugin]]*
 * *[[Callback Hooks]]*
 * *[[Localization Guidelines]]*
