@@ -130,6 +130,7 @@ h3. United States
  * "RPMWare Inc.":http://rpmware.com
  * "Saturn Flyer":http://www.saturnflyer.com
  * "Scott LaPlant":http://www.scottlaplant.com
+* "SemioticPixels":http://www.semioticpixels.com
  * "Service Level Corporation":http://www.servicelevel.net
  * "Silverchair Solutions":http://www.silverchairsolutions.com
  * "SocialDNA Labs":http://socialdnalabs.com
