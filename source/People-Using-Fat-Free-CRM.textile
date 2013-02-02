@@ -120,7 +120,7 @@ h3. United States
  * "e-mb Information System Corp.":http://www.gotoitsolutions.com
  * "Fire, Inc. - Rich Internet Application Development":http://www.firecollective.com
  * "Gunner Technology":http://gunnertech.com
- * "Heroku":http://www.heroku.com
+ * "Heroku (YC)":http://www.heroku.com
  * "Interactive Mediums":http://www.interactivemediums.com
  * "Jack Russell Software Company, LLC":http://www.jackhq.com
  * "JHMC Robotics, Inc.":http://www.jhmcrobotics.com
