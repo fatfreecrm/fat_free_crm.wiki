@@ -15,7 +15,7 @@ p. When using "Mongrel":http://mongrel.rubyforge.org web server launch it using 
 p. or for Rails 3.0+
 <pre>$ rails server -e production</pre>
 
-p. When running with Apache web server and "Phusion Passenger":http://www.modrails.com (also know as __mod_rails__) set @RailsEnv production@ in @httpd.conf@ file. See "Passenger User's Guide":http://www.modrails.com/documentation/Users%20guide.html#rails_env for more details.
+p. When running with Apache web server and "Phusion Passenger":http://www.modrails.com (also know as __mod_rails__) set @RailsEnv production@ in @httpd.conf@ file. See "Passenger User's Guide":http://www.modrails.com/documentation/Users%20guide%20Apache.html#rails_env for more details.
 
 h3. How do I change tab title, such as "Accounts" to "Affiliates"?
 
