@@ -15,7 +15,7 @@ p. When using "Mongrel":http://mongrel.rubyforge.org web server launch it using 
 p. or for Rails 3.0+
 <pre>$ rails server -e production</pre>
 
-p. When running with Apache web server and "Phusion Passenger":http://www.modrails.com (also know as __mod_rails__) set @RailsEnv production@ in @httpd.conf@ file. See "Passenger User's Guide":http://www.modrails.com/documentation/Users%20guide%20Apache.html#rails_env for more details.
+p. When running with Apache web server and "Phusion Passenger":http://www.modrails.com (also known as __mod_rails__) set @RailsEnv production@ in @httpd.conf@ file. See "Passenger User's Guide":http://www.modrails.com/documentation/Users%20guide%20Apache.html#rails_env for more details.
 
 h3. How do I change tab title, such as "Accounts" to "Affiliates"?
 
@@ -46,3 +46,23 @@ p. Run migrations to bring database up to date:
 
 p. Look at the default configuration file (@config/settings.default.yml@) to see if you need to
    copy and change any settings in @config/settings.yml@.
+
+h3. How to install Fat Free CRM on an existing database?
+
+p. Don't forget to backup your data first... this option may not work and could break your database.
+
+p. The default "rake ffcrm:setup" does several things:
+
+* Runs the required fat_free_crm database migrations
+* Runs any plugins migrations (though on Rails 3.2 this is no longer necessary)
+* Runs the 'ffcrm:setup:admin' task
+
+p. This is effectively the same as
+
+<pre>rake db:migrate:reset ffcrm:setup:admin</pre>
+
+p. The "rake db:migrate:reset" command will destroy your database before installing Fat Free CRM. However, if you want to preserve your existing data and install Fat Free CRM on top of it, you can try running the migrations without destroying your database using: 
+
+<pre>rake db:migrate ffcrm:setup:admin</pre>
+
+The Fat Free CRM schema is quite large (see "config/schema.db":https://github.com/fatfreecrm/fat_free_crm/blob/master/db/schema.rb), so if there are any clashes then you may well have trouble getting it to work. Please note there is not much we can do to help you if this happens!
