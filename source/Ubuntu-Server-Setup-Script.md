@@ -10,7 +10,7 @@ It will take about 20 minutes to complete.
 
 `sudo apt-get install -y --force-yes curl; sudo su - -c "bash < <(curl -sL http://is.gd/q6sEHA)"`
 
-It has been tested on a clean Ubuntu 10.10. If you are hosting Fat Free CRM on a public site then you will need to reconfigure the database for security reasons.
+It has been tested on a clean **Ubuntu 10.10**. (It **does not** work properly on later versions at the moment.) If you are hosting Fat Free CRM on a public site then you will need to reconfigure the database for security reasons.
 
 It runs the following steps:
 
