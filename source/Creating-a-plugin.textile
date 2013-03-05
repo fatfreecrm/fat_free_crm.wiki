@@ -111,70 +111,9 @@ bc. >> Account.first.awesome
 Note: if you make changes to your plugin code you will need to restart your @rails console@. Simply typing @reload@ will not reload the plugin code.
 
 
-h3. Testing your plugin with Combustion
+h3. Plugin tests
 
-"Combustion":https://github.com/freelancing-god/combustion helps you test your rails engines by providing an interface to the parts of rails that you need in order to test. The "github":https://github.com/freelancing-god/combustion page contains detailed setup information and the steps below mainly come from there.
-
-* Add @rspec-rails@ and @combustion@ to your plugin's gemspec file
-
-bc. s.add_development_dependency 'rspec-rails', '~> 2.0'
-s.add_development_dependency 'capybara', '~> 1.1.2'
-s.add_development_dependency 'combustion', '~> 0.3.1'
-
-* Run @bundle install@ and initialise @rspec@
-
-bc. bundle install && rails generate rspec:install
-
-* Edit spec/spec_helper.rb to include @Combustion.initialize!@. This must go before @rspec/rails@ and @capybara/rspec@. The top of your file should start like this:
-
-bc.. require 'rubygems'
-require 'bundler'
-require 'rails/all'
-
-Bundler.require :default, :development
-
-require 'capybara/rspec'
-
-Combustion.initialize!
-
-require 'rspec/rails'
-require 'rspec/autorun'
-require 'capybara/rails'
-
-
-... rest of spec_helper file goes here.
-
-p. 
-* Now initialize @combustion@ which will create a rails project in your @spec/internal@ folder.
-
-bc. bundle exec combust
-
-* To ensure combustion uses your FatFreeCRM schema, copy your @db/schema.rb@ file from your FatFreeCRM instance to @spec/internal/db/schema.rb@.
-
-* Edit @spec/internal/config/database.yml@ to point to your test db.
-
-bc. test:
-  adapter: postgresql
-  database: ffcrm_awesome_test
-  username:
-  password:
-  schema_search_path: public
-  min_messages: warning
-
-* Write a test for the @awesome@ controller method we created above. Call the file @spec/routing/awesome_spec.rb@.
-
-bc.. require 'spec_helper'
-
-describe ContactsController do
-  describe "routing" do
-    it "generates awesome route for contacts" do
-      { :get => "/contacts/awesome" }.should route_to(:controller => "contacts", :action => "awesome")
-    end
-  end
-end
-
-p. 
-* Run @rspec spec@ and you should find you have a passing test.
+The best way to test your plugin is to create a dummy rails project, load your plugin into it and run the tests. Thankfully, there's a simple way to do this and the best explanation I've found so far is "here":http://viget.com/extend/rails-engine-testing-with-rspec-capybara-and-factorygirl . I use this link everytime I create a new FFCRM plugin.
 
 
 Thanks for reading and hopefully now you can go and make FatFreeCRM even more awesome!
