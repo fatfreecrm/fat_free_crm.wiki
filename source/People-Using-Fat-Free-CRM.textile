@@ -56,6 +56,9 @@ h3. Ireland
 * "RB Consulting":http://www.rbconsulting.ie
 * "Webstrong Ltd":http://webstrong.ie
 
+h3. Latvia
+ * "NT Com":http://it.ntcom.lv
+
 h3. México
  * "Virtus Consultores":http://www.virtus.com.mx
 
