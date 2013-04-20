@@ -71,16 +71,16 @@ If all you want to do is change the language to French, your @config/settings.ym
 
 bc. :locale: "fr"
 
-h3. Set Up Admin User
+h3. Run database migrations and set up an admin user
 
 Run the following rake task:
 
 bc. rake ffcrm:setup
 
-The previous command will prompt you for an admin user, password and email.
-If you want to run this task without any user input, you can set the following variables:
+The previous command will migrate the database and prompt you for an admin user name, password and email.
+If you want to run the setup procedures without any user input, you can use the following (useful for automated server deployments):
 
-bc. rake ffcrm:setup USERNAME=admin PASSWORD=password EMAIL=admin@example.com
+bc. rake db:migrate && rake ffcrm:setup:admin USERNAME=admin PASSWORD=password EMAIL=admin@example.com
 
 h3. Load Demo Data (Optional)
 
