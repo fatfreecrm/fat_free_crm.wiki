@@ -10,7 +10,7 @@ bc. app_name="{{organization-crm}}" # <- Replace with your desired application n
 heroku create $app_name --stack cedar
 git push heroku master
 heroku run rake db:migrate
-heroku run rake ffcrm:setup USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
+heroku run rake ffcrm:setup:admin USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
 heroku config:add HEROKU=true
 
 All done! You should now be able to visit @{{app_name}}.heroku.com@
