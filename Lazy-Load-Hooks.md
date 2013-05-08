@@ -36,3 +36,7 @@ config.to_prepare do
   end
 end
 ```
+
+This will be triggered when the 'fat_free_crm_field' hook is run. This happens immediately after the Field class is loaded.
+
+Hooks have been placed on all models in the app/models directory. Take a look at the last line of each specific model for the name of the hook to register. They follow the "fat_free_crm_classname" convention.
