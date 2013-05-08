@@ -62,6 +62,7 @@ h3. Developers
 * *[[Using Zeus to speed up development]]*
 * *[[Running tests]]*
 * *[[Creating a plugin]]*
+* *[[Lazy Load Hooks]]*
 * *[[Callback Hooks]]*
 * *[[Localization Guidelines]]*
 * *[[Commercial licensing]]*
