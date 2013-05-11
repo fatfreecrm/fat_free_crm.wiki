@@ -15,14 +15,21 @@ h2. Release Notes
 h3. 0.11.4 December 29, 2012
 
 This is the last gem release to support ruby 1.8. From 0.12.0 onwards, only ruby 1.9.3 will be supported.
-
-h3. 0.11.3 May 9, 2012
+This release uses Rails 3.2.
 
 Please see an "important fix for country data":https://github.com/fatfreecrm/fat_free_crm/wiki/The-Countries-Problem-and-How-to-Fix-It
 
+See the "CHANGELOG":https://github.com/fatfreecrm/fat_free_crm/blob/master/CHANGELOG for more details.
+
 h3. 0.11.2 May 9, 2012
 
+CanCan is now used for the permissions model. You should now be able to create groups and add users to it.
+
+See the "CHANGELOG":https://github.com/fatfreecrm/fat_free_crm/blob/master/CHANGELOG for more details.
+
 h3. 0.11.1 March 30, 2012
+
+See the "CHANGELOG":https://github.com/fatfreecrm/fat_free_crm/blob/master/CHANGELOG for more details.
 
 h3. 0.11.0 March 10, 2012
 
