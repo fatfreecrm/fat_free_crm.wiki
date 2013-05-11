@@ -75,7 +75,7 @@ h3. 0.9.9a: Dec 31, 2009
 
 h3. 0.9.9 "Capablanca": Dec 28, 2009
 
-<p>This is the first Fat Free CRM release that "supports localization":http://wiki.github.com/fatfreecrm/fat_free_crm/localization. Developers can use locale files to translate Fat Free CRM screens and messages to their native language. </p>
+<p>This is the first Fat Free CRM release that "supports localization":https://github.com/fatfreecrm/fat_free_crm/wiki/Localization-Guidelines. Developers can use locale files to translate Fat Free CRM screens and messages to their native language. </p>
 
 <p><b>Important:</b> this release updates <code>config/settings.yml</code> file that has to be reloaded. Please run the following commands after you update the source code:</p>
 
@@ -96,7 +96,7 @@ h3. 0.9.8a: Oct 24, 2009
 
 <p>This is follow-on hotfix release that addresses issues detected in 0.9.8.</p>
 
-* Fixed rake command failure when installing Fat Free CRM plugins; *"crm_tags":http://github.com/fatfreecrm/crm_tags* plugin is now fully compatible.
+* Fixed rake command failure when installing Fat Free CRM plugins; *"crm_tags":http://github.com/michaeldv/crm_tags* plugin is now fully compatible.
 * Fixed SASS deprecation warnings making it possible to install "Fat Free CRM on Heroku":http://saturnflyer.com/blog/jim/2009/09/08/fat-free-crm-on-heroku/ again (see "this thread":http://groups.google.com/group/fat-free-crm-users/browse_thread/thread/3ee9c6144e8a61a7 for details).
 * Refactored Facebox library  to take into account @base_url@ setting (when Fat Free CRM runs from subdirectory).
 * Added support for renamed main and admin tabs in @config/settings.yml@.
@@ -105,7 +105,7 @@ h3. 0.9.8 "Lasker": Oct 14, 2009
 
 <p>This release was primarily focused on expanding plugin support in core Fat Free CRM code base, as well as on specific requests received from Fat Free CRM users. Notable changes include:</p>
 
-* Implemented "crm_tags":http://github.com/fatfreecrm/crm_tags plugin that adds tagging support to Fat Free CRM models.
+* Implemented "crm_tags":http://github.com/michaeldv/crm_tags plugin that adds tagging support to Fat Free CRM models.
 * Added full support for deploying Fat Free CRM from web server subdirectory (see instructions in config/settings.yml file).
 * Fixed a bug that caused certain tasks to disappear.
 * Fixed a bug that made it impossible to complete a task with specific due date.
@@ -130,7 +130,7 @@ h3. 0.9.7 "Steinitz": Sep 6, 2009
 * Open up "Quick find" on click rather than on mouseover.
 * Suppress terminal echo when asking for admin password in @rake ffcrm:setup:admin@ task.
 * Upgraded "Rails Engines":http://github.com/lazyatom/engines/tree/master plugin (edge 2009-06-16).
-* Plugin registration now accepts tab parameter (see "crm_sample_tabs":http://github.com/fatfreecrm/crm_sample_tabs/tree/master plugin for usage example).
+* Plugin registration now accepts tab parameter (see "crm_sample_tabs":http://github.com/michaeldv/crm_sample_tabs/tree/master plugin for usage example).
 * Some code refactring and minor visual tweaks.
 
 <p><hr size="1" color="silver"></p>
