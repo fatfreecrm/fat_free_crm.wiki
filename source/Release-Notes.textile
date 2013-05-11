@@ -18,7 +18,7 @@ This is the last gem release to support ruby 1.8. From 0.12.0 onwards, only ruby
 
 h3. 0.11.3 May 9, 2012
 
-Please see an [important fix for country data](https://github.com/fatfreecrm/fat_free_crm/wiki/The-Countries-Problem-and-How-to-Fix-It)
+Please see an "important fix for country data":https://github.com/fatfreecrm/fat_free_crm/wiki/The-Countries-Problem-and-How-to-Fix-It
 
 h3. 0.11.2 May 9, 2012
 
