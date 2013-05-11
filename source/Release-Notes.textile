@@ -41,8 +41,8 @@ h3. 0.10.1 "Euwe": Aug 31, 2010
 
 <p>Release 0.10.1 introduces two major new features:</p>
 
-* "Email Dropbox":http://wiki.github.com/fatfreecrm/fat_free_crm/dropbox -- attach emails as notes by forwarding or copying emails to dropbox address.
-* Existing assets such as Accounts, Contacs, Leads, etc. could be selected and attached to other assets.
+* "Email Dropbox":https://github.com/fatfreecrm/fat_free_crm/wiki/Email-Dropbox -- attach emails as notes by forwarding or copying emails to dropbox address.
+* Existing assets such as Accounts, Contacts, Leads, etc. could be selected and attached to other assets.
 
 Besides new features the latest release contains many smaller enhancements and bug fixes. As usual, please see the "CHANGELOG":https://github.com/fatfreecrm/fat_free_crm/blob/master/CHANGELOG file or run <code>git log</code> command fr the complete list of changes.
 
