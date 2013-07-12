@@ -84,3 +84,15 @@ h3. Fire it up
 bc. rails server
 
 2. Go to http://localhost:3000 and you'll see your new site.
+
+h3. Troubleshooting
+
+These are some of the errors that you may have encountered when deploying your fat_free_crm instance as a Rails Engine:
+
+**When making a comment on a lead that involves tagging another user (@username), you may notice that nothing gets posted and if you open up your javascript console, you would have noticed that you have gotten an Internal 500 Error.**
+
+To fix this, 
+
+1. Clone the actual fat_free_crm repository and copy config/settings.defaults.yml into your app's config/settings.yml.
+
+2. Be sure to fill in your SMTP details and that your delivery_method be uncommented.
