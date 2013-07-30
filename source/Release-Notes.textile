@@ -10,7 +10,9 @@ h2. Release Notes
    <code>$ rake db:migrate</code><br>
    <code>$ rake db:schema:upgrade</code>
 
+h3. 0.12.0
 
+The format of <code>config/settings.default.yml</code> has changed from Syck to Psych. If your app does not load, please review your settings and ensure they are compatible with the Psych format. In particular, format of the *tabs* and *admin_tabs* section of <code>config/settings.default.yml</code> has changed. If you include this section in your custom <code>config/settings.yml</code> file, you can probably just copy and paste it across from <code>config/settings.default.yml</code>.
 
 h3. 0.11.4 December 29, 2012
 
