@@ -7,7 +7,7 @@ bc. gem install heroku
 To set up Fat Free CRM on Heroku, run the following commands:
 
 bc. app_name="{{organization-crm}}" # <- Replace with your desired application name
-heroku create $app_name --stack cedar
+heroku apps:create $app_name --stack cedar
 git push heroku master
 heroku run rake db:migrate
 heroku run rake ffcrm:setup:admin USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
