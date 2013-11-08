@@ -72,9 +72,7 @@ bc. git add -f config/settings.yml
 git commit -m "Added config/settings.yml"
 
 
-Example:
-
-If all you want to do is change the language to French, your @config/settings.yml@ file only needs to contain the following line:
+*Example:* If all you want to do is change the language to French, your @config/settings.yml@ file only needs to contain the following line:
 
 bc. :locale: "fr"
 
