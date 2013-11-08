@@ -106,7 +106,7 @@ end
 * Load your FatFreeCRM app in a @rails console@ and confirm that Accounts now have the @awesome!@ method
 
 bc. >> Account.first.awesome
-=> "Do something that makes FatFreeCRM awesome"
+=> "Turning up the FatFreeCRM awesome!"
 
 Note: if you make changes to your plugin code you will need to restart your @rails console@. Simply typing @reload@ will not reload the plugin code.
 
