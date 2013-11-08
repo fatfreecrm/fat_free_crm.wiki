@@ -1,23 +1,30 @@
 h2. Installation on Linux or Mac OS
 
+Grab a copy of FatFreeCRM from GitHub
+
+<pre><code>git clone git@github.com:fatfreecrm/fat_free_crm.git fat_free_crm
+cd fat_free_crm</code></pre>
+
 h3. Set Up Configuration (Database & Settings)
 
 Fat Free CRM supports PostGreSQL, MySQL and SQLite databases. The source code comes with
-sample database configuration files, such as: 
+sample database configuration files. You will need to copy the config for your chosen db: 
 
-* @config/database.mysql.yml@ for MySQL
-* @config/database.postgres.yml@ for PostgreSQL
-* @config/database.sqlite.yml@ for SQLite
+* MySQL: @cp config/database.mysql.yml config/database.yml@
+* PostgreSQL: @cp config/database.postgres.yml config/database.yml@
+* SQLite: @cp config/database.sqlite.yml config/database.yml@ 
 
-Based on your choice of database, create @config/database.yml@:
+Edit @config/database.yml@ and specify database names and authentication details.
 
-bc. cp config/database.mysql.yml config/database.yml
+* Then, edit the @Gemfile@ and uncomment only your chosen database, near the following lines:
 
-
-* Edit @config/database.yml@ and specify database names and authentication details.
-
-* Then, edit your @Gemfile@ and uncomment only your chosen database.
-
+<pre><code>
+# Uncomment the database that you have configured in config/database.yml
+# ----------------------------------------------------------------------
+# gem 'mysql2'
+# gem 'sqlite3'
+gem 'pg'
+</code></pre>
 
 h3. Install Gem Dependencies
 
@@ -29,11 +36,11 @@ bc. yum install ImageMagick-devel libxml2 libxml2-devel libxslt libxslt-devel
 
 * or, if you are on a Debian based system:
 
-bc. sudo apt-get install libmagick++-dev libxml2 libxml2-dev libxslt1 libxslt1-dev
+bc. sudo apt-get install libmagick++-dev libxml2 libxml2-dev libxslt1.1 libxslt1-dev
 
 Run the following command from the application's root directory:
 
-bc. bundle install --without heroku
+bc. bundle install
 
 h3. Create Database
 
