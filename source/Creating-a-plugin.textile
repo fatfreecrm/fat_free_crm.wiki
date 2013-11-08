@@ -83,8 +83,8 @@ To enhance an existing FatFreeCRM model, one approach is to create a new module 
 
 bc. module FfcrmAwesome
   module Awesomeness
-    def awesome
-      "Do something that makes FatFreeCRM awesome"
+    def awesome!
+      "Turning up the FatFreeCRM awesome!"
     end
   end
 end
