@@ -104,7 +104,7 @@ Among other things the demo generator creates 8 sample user records with the fol
 * +dan+
 * +elizabeth+
 * +frank+
-* +george+*
+* +george+
 * +heather+
 
 You can log in with any of these names using the name as password.
