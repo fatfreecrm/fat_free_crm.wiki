@@ -1,6 +1,6 @@
 h2. Creating a plugin
 
-Recent changes to the codebase mean that FatFreeCRM plugins can now be developed as Rails Engines and included as gems. They can be used whether FatFreeCRM is running either as an engine itself (see [[Running-as-a-Rails-Engine]]) or as a standalone application (see [[Setup-Linux-or-Mac-OS]] or [[Setup-Microsoft-Windows]]).
+FatFreeCRM plugins are really just Rails Engines and can be included as gems in your FatFreeCRM instance. They can be used when FatFreeCRM is running as an engine itself (see [[Running-as-a-Rails-Engine]]) or as a standalone application (see [[Setup-Linux-or-Mac-OS]] or [[Setup-Microsoft-Windows]]).
 
 Various plugins have already been updated to use the new engine-based plugin architecture. These include:
 * "ffcrm_merge":https://github.com/fatfreecrm/ffcrm_merge
