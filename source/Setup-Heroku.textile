@@ -22,10 +22,15 @@ bc. git add Gemfile
 git commit
 git push heroku master
 heroku run rake db:migrate
+heroku run rake ffcrm:demo:load (if you want demo data)
 heroku run rake ffcrm:setup:admin USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
-heroku config:add HEROKU=true
 heroku ps:scale web=1
 heroku open
+
+h3. Other useful heroku commands
+
+bc. heroku restart - restart the webservers
+heroku ps - is the webserver running
 
 h3. Further reading
 
