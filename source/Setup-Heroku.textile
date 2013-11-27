@@ -1,16 +1,32 @@
+bq. Note: this document is currently being updated!
+
+Using Heroku, you can deploy a Fat Free CRM instance within minutes.
+
+h2. Pre-requisites
+
+* A heroku account - sign up at "https://www.heroku.com/":https://www.heroku.com/
+* The heroku toolkit - see "https://toolbelt.heroku.com/":https://toolbelt.heroku.com/ for installation guide
+
 h2. Set up a Fat Free CRM Instance on Heroku
 
-You will first need to install the heroku gem on your system.
+bc. git clone https://github.com/fatfreecrm/fat_free_crm.git /path/to/ffcrm
+cd /path/to/ffcrm
+heroku login
 
-bc. gem install heroku
+Add the following line to specify your ruby version in Gemfile (requires bundler > 1.2)
+@ruby "1.9.3"@
 
-To set up Fat Free CRM on Heroku, run the following commands:
+Finally, commit the change and push out to heroku:
 
-bc. app_name="{{organization-crm}}" # <- Replace with your desired application name
-heroku apps:create $app_name --stack cedar
+bc. git add Gemfile
+git commit
 git push heroku master
 heroku run rake db:migrate
 heroku run rake ffcrm:setup:admin USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
 heroku config:add HEROKU=true
+heroku ps:scale web=1
+heroku open
 
-All done! You should now be able to visit @{{app_name}}.heroku.com@
+h3. Further reading
+
+See "https://devcenter.heroku.com/articles/getting-started-with-rails3":https://devcenter.heroku.com/articles/getting-started-with-rails3
