@@ -1,5 +1,3 @@
-bq. Note: this document is currently being updated!
-
 Using Heroku, you can deploy a Fat Free CRM instance within minutes.
 
 h2. Pre-requisites
