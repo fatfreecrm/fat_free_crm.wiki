@@ -1,4 +1,4 @@
-@This README has been updated for the Heroku cedar stack.@
+*Note:* This README has been updated for the Heroku cedar stack.
 
 Using Heroku, you can deploy a Fat Free CRM instance within minutes.
 
@@ -31,6 +31,7 @@ h3. Other useful heroku commands
 
 bc. heroku restart - restart the webservers
 heroku ps - is the webserver running
+heroku logs --ps web.1 --tail   - tail the log of a specific webserver process
 
 h3. Further reading
 
