@@ -6,7 +6,7 @@ Organised and sponsored by the Crossroads Foundation.
 
 # Sprint Participants
 * Matthew Gow (Sprint organiser / Crossroads Foundation CTO)
-* Steve Kenworthy (Fat Free CRM developer / Crossroads Foundation software developer)
+* Steve Kenworthy (Fat Free CRM developer / Crossroads Foundation software developer) - steveyken(at)gmail.com
 
 <please add your names here>
 
