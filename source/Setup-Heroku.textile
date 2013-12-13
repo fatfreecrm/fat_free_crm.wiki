@@ -32,6 +32,7 @@ h3. Other useful heroku commands
 bc. heroku restart - restart the webservers
 heroku ps - is the webserver running
 heroku logs --ps web.1 --tail   - tail the log of a specific webserver process
+git push heroku your-branch-name:master - to push a different branch to the webserver
 
 h3. Further reading
 
