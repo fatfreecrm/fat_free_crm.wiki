@@ -10,7 +10,7 @@ This includes the following:
 
 ### Releases
 
-Please upgrade your instance immediately to the latest gem version 0.13.0 (0.12.1 backport coming soon) or grab the latest code from the github master branch. Note: you will be required to run "rake ffcrm:secret" before the server will restart. This will generate a new secret token for you in config/initializers/secret_token.rb
+Please upgrade your instance immediately to the latest gem versions **0.13.0** and **0.12.1** or grab the latest code from the github master branch. Note: you will be required to run "rake ffcrm:secret" before the server will restart. This will generate a new secret token for you in config/initializers/secret_token.rb
 
 For those who are unable to upgrade, please use the workarounds section below to patch your existing system.
 
