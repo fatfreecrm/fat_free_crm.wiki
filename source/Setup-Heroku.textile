@@ -13,10 +13,9 @@ bc. git clone https://github.com/fatfreecrm/fat_free_crm.git /path/to/ffcrm
 cd /path/to/ffcrm
 heroku login
 
-Add the following line to specify your ruby version in Gemfile (requires bundler > 1.2)
-@ruby "1.9.3"@
+Heroku uses ruby 2 by default, which Fat Free CRM supports/recommends. However, if you wish to use ruby 1.9, you must add @ruby "1.9.3"@ to your Gemfile (requires bundler > 1.2) and then run @bundle install@. Be sure to use ruby 1.9 on your local machine aswell.
 
-Finally, commit the change and push out to heroku:
+Commit the change and push out to heroku:
 
 bc. git add Gemfile
 git commit
