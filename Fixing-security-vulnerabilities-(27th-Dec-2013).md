@@ -3,10 +3,10 @@ Several serious security flaws have been discovered which affect **all prior ver
 ### Impact
 
 This includes the following:
-* several SQL injection attack points (via the homepage timeline and activity features - requires user to be logged in to perform an attack)
-* leakage of user data including password hashes and salts (logged in users are able to view password hashes of other users via json requests.)
-* lack of support for cycling the Rails session secret (Users are now forced to run rake ffcrm:secret when setting up a new instance)
-* ```protect_from_forgery``` was turned off by default
+* several SQL injection attack points (via the homepage timeline and activity features - requires user to be logged in to perform an attack) CVE-2013-7225
+* leakage of user data including password hashes and salts (logged in users are able to view password hashes of other users via json requests.) CVE-2013-7224 and CVE-2013-7249
+* lack of support for cycling the Rails session secret (Users are now forced to run rake ffcrm:secret when setting up a new instance) see CVE-2013-7222
+* ```protect_from_forgery``` was turned off by default CVE-2013-7223
 
 ### Releases
 
