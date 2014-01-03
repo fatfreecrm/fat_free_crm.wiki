@@ -1,3 +1,5 @@
+## Using Zeus to speed up development
+
 Zeus speeds up development of fat_free_crm by caching the rails framework.
 
 Although integration is sometimes a little buggy (esp with reloading associated engines), there are enough speed improvements to build a case for using zeus.
