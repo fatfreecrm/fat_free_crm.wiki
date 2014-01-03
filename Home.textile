@@ -64,12 +64,11 @@ h3. Developers
 * *[[Lazy Load Hooks]]*
 * *[[Callback Hooks]]*
 * *[[Localization Guidelines]]*
-* *[[Commercial licensing]]*
 * *[[The Countries Problem and How to Fix It]]*
 
 
 h3. Community
 
+* *[[Security]]* - responsible disclosure of security vulnerabilities
 * *[[Fat Free CRM Contributors]]*
 * *[[Contributing to this guide]]*
-* *[[Security]]* - responsible disclosure of security vulnerabilities
