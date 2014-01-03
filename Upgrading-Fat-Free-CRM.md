@@ -1,7 +1,8 @@
 If you are upgrading your version of Fat Free CRM it is helpful to use the following reference below to keep track of the changes that have occurred.
 
-### master (difference between master and 0.13.0)
-
+### Master (unreleased changes)
+These changes are on the master branch and not yet released as a gem.
+* Lots of code cleanup and changes
 
 
 ### 0.13.0 Upgrade Notes
