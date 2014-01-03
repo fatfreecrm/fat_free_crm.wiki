@@ -21,7 +21,7 @@ The following work has also been completed.
 * ```delivery_method``` has been removed from settings.yml as this had no effect. (Use standard Rails config/environment settings instead.)
 * Updated ```ransack_ui``` and ransack for bug fixes and improved performance
 * ```ajax-chosen``` gem is no longer used
-* ```tab_icons``` folder removed and Gentleface iconset replaced with FontAwesome
+* ```app/assets/images/tab_icons``` folder removed and Gentleface iconset replaced with FontAwesome
 * Improved cacheability of some views - using jQuery timeago plugin to calculate time deltas ("3 minutes ago") in the browser
 * Lots more bug fixes
 
