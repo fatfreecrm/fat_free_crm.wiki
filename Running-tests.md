@@ -1,3 +1,5 @@
+## Running tests
+
 Running tests can be as simple as running
 
 ```ruby
