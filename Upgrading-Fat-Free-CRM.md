@@ -1,3 +1,5 @@
+## Upgrading Fat Free CRM
+
 If you are upgrading your version of Fat Free CRM it is helpful to use the following reference below to keep track of the changes that have occurred. Please note: whilst more detailed notes can be found in the [CHANGELOG](https://github.com/fatfreecrm/fat_free_crm/blob/master/CHANGELOG) file, this page provides notice of the 'breaking' changes that you will want to know about.
 
 ### Master (unreleased changes)
