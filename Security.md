@@ -1,3 +1,5 @@
+## Security procedure
+
 If you come across a vulnerability in Fat Free CRM, we ask that you follow the guidelines below to responsibly disclose and help us patch the system.
 
 ### Responsible disclosure
