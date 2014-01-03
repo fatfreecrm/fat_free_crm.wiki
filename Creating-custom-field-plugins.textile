@@ -1,3 +1,5 @@
+## Creating custom field plugins
+
 Custom fields provide you with a way to extend the functionality of Accounts, Campaigns, Contacts, Leads, and Opportunities. Fat Free CRM comes with a default set of fields for each of these entities and then allows you to effectively add your own set of fields as you see fit.
 
 Some examples:
