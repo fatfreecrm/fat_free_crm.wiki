@@ -13,7 +13,7 @@ This version addresses the following security vulnerability disclosures.
 * CVE-2013-7225: Multiple SQL Injections
 
 The following work has also been completed.
-* **IMPORTANT** settings.yml and locale files have all been converted from Syck to Psych format (you will need to convert your personal settings.yml file, if you have one.) Syck is no longer used.
+* **IMPORTANT** settings.yml and locale files have all been converted from Syck to Psych format (you will need to convert your personal settings.yml file, if you have one.) Syck is no longer used. ```rake ffcrm:config:syck_to_psych``` will convert all yml files in config/ to the Psych format.
 * All RJS templates have been replaced with js.erb equivalents and use of prototype_legacy_helper gem deprecated.
 * Ruby 2 compatible and now recommended. Some parts of FFCRM perform 10%~25% faster on Ruby 2.0
 * delivery_method has been removed from settings.yml as this had no effect. (Use standard Rails config/environment settings instead.)
