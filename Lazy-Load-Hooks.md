@@ -1,4 +1,6 @@
-Commit e58e3fafb6d92b50e88afc7daf093d3eaa73a9ee introduces the notion of lazy load hooks as provided by ActiveSupport.
+## Lazy Load Hooks
+
+Commit e58e3faf introduces the notion of lazy load hooks as provided by ActiveSupport.
 
 Read here for more information on how to use them
 * http://www.simonecarletti.com/blog/2011/04/understanding-ruby-and-rails-lazy-load-hooks/
