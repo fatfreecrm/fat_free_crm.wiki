@@ -16,9 +16,9 @@ index:
   - title: Setup Microsoft Windows
     url: Setup-Microsoft-Windows
     text: Installing Fat Free CRM on Microsoft Windows
-  - title: Ubuntu Server Setup Script
-    url: Ubuntu-Server-Setup-Script
-    text: Run this bash script to quickly setup a Ubuntu server
+  - title: Upgrading Fat Free CRM
+    url: Upgrading-Fat-Free-CRM
+    text: Notes on the important changes between different version of Fat Free CRM
   Configuration:
   - title: Loading Demo Data
     url: Loading-Demo-Data
@@ -64,6 +64,9 @@ index:
   - title: Available Plugins
     url: Available-Plugins
     text: ''
+  - title: Creating Custom Field Plugins
+    url: Creating-Custom-Field-Plugins
+    text: ''
   - title: Providing Feedback
     url: Providing-Feedback
     text: ''
@@ -74,8 +77,17 @@ index:
     url: Release-Notes
     text: ''
   Developers:
+  - title: Using Zeus to speed up development
+    url: Using-Zeus-to-speed-up-development
+    text: ''
+  - title: Running tests
+    url: Running-tests
+    text: ''
   - title: Creating a plugin
     url: Creating-a-plugin
+    text: ''
+  - title: Lazy Load Hooks
+    url: Lazy-Load-Hooks
     text: ''
   - title: Callback Hooks
     url: Callback-Hooks
@@ -83,7 +95,13 @@ index:
   - title: Localization Guidelines
     url: Localization-Guidelines
     text: ''
+  - title: The Countries Problem and How to Fix It
+    url: The-Countries-Problem-and-How-to-Fix-It
+    text: ''
   Community:
+  - title: Security
+    url: Security
+    text: ''
   - title: Fat Free CRM Contributors
     url: Fat-Free-CRM-Contributors
     text: ''
@@ -96,10 +114,6 @@ authors:
     nick: michaeldv
     description: Michael Dvorkin is the creator of Fat Free CRM and member of the
       Fat Free CRM core team.
-  - name: Jose Luis Gordo Romero
-    nick: jgordor
-    description: Jose Luis Gordo Romero is contributor to Fat Free CRM and member
-      of the Fat Free CRM core team.
   - name: Nathan Broadbent
     nick: ndbroadbent
     description: Nathan Broadbent is a contributor to Fat Free CRM and member of the

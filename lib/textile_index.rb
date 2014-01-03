@@ -39,6 +39,3 @@ class TextileIndex
     guides_hash
   end
 end
-
-
-

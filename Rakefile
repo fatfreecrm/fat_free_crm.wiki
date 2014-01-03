@@ -1,4 +1,5 @@
 require 'rake'
+require 'yaml'
 $:.unshift File.join(File.dirname(__FILE__), 'lib')
 
 namespace :generate do
