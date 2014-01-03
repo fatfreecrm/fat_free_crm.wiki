@@ -1,4 +1,4 @@
-### Important note about countries. Please read carefully!
+## Important note about countries. Please read carefully!
 
 The country mapping in lib/plugins/country_select/lib/country_select.rb was found to be wrong. E.g. Australia was originally mapped to AS, which is officially the ISO code for American Samoa. (This is just one example!) From this point (ca2fbaf2efc55a2c97c1c278806969ece7397881) on, it will be mapped to AU, the correct ISO code for Australia. 
 
