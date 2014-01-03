@@ -20,7 +20,7 @@ h3. Installation
 ** Setting up a Heroku instance for Fat Free CRM
 * *[[Setup Microsoft Windows]]*
 ** Installing Fat Free CRM on Microsoft Windows
-* *[[Upgrading-Fat-Free-CRM]]*
+* *[[Upgrading Fat Free CRM]]*
 ** Notes on the important changes between different version of Fat Free CRM
 
 h3. Configuration
