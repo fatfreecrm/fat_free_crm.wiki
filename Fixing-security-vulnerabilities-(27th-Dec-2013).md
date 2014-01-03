@@ -1,3 +1,5 @@
+## Fixing security vulnerabilities (27th Dec 2013)
+
 Several serious security flaws have been discovered which affect **all prior versions** of Fat Free CRM. 
 
 ### Impact
