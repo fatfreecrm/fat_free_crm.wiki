@@ -1,3 +1,5 @@
+h2. Release Notes
+
 <b>Important</b>: to upgrade from previous versions of Fat Free CRM:
 * backup existing source code and Fat Free CRM database
 * update the source code by running <code>git pull</code> command
