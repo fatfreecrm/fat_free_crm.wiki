@@ -1,4 +1,4 @@
-"RailsGuns Blasting the World With Mad Love & Open Source Code"
+## "RailsGuns Blasting the World With Mad Love & Open Source Code"
 
 Help society by joining with us to hack some awesomeness into Fat Free CRM (the premier Open Source Rails Customer Relationship Management software.)
 
