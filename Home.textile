@@ -53,8 +53,7 @@ h3. Digging Deeper
 * *[[Creating Custom Field Plugins]]*
 * *[[Providing Feedback]]*
 * *[[Frequently Asked Questions]]*
-* *[[Release Notes]]*
-        
+
 
 h3. Developers
 
