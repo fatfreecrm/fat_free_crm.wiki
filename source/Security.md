@@ -11,3 +11,4 @@ Please do not disclose the issue publicly until it has been resolved and release
 ### Previous security announcements
 
 * [[Fixing-security-vulnerabilities-(27th-Dec-2013)]]
+* [[Fixing-security-vulnerabilities-(7th-Jan-2014)]]
