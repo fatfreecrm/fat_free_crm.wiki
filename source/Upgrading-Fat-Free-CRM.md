@@ -14,7 +14,7 @@ These changes are on the master branch and not yet released as a gem.
 * Lots of code cleanup and changes
 
 
-### 0.13.0 Upgrade Notes
+### 0.13.0 December 27, 2013
 
 This version addresses the following security vulnerability disclosures.
 * CVE-2013-7222: Known Session Secret
@@ -36,7 +36,7 @@ The following work has also been completed.
 * Lots more bug fixes
 
 
-### 0.12.1 Upgrade Notes
+### 0.12.1 December 27, 2013
 
 This version addresses the following security vulnerability disclosures.
 * CVE-2013-7222: Known Session Secret
@@ -48,7 +48,7 @@ This version addresses the following security vulnerability disclosures.
 **IMPORTANT** you will need to run ```rake ffcrm:secret``` after upgrading before the ```rails server``` will start.
 
 
-### 0.12.0 Upgrade Notes
+### 0.12.0 June 28, 2013 
 
 The format of <code>config/settings.default.yml</code> has changed from Syck to Psych. If your app does not load, please review your settings and ensure they are compatible with the Psych format. In particular, format of the *tabs* and *admin_tabs* section of <code>config/settings.default.yml</code> has changed. If you include this section in your custom <code>config/settings.yml</code> file, you can probably just copy and paste it across from <code>config/settings.default.yml</code>.
 
@@ -146,8 +146,8 @@ This is follow-on hotfix release that addresses issues detected in 0.9.8.
 
 * Fixed rake command failure when installing Fat Free CRM plugins; [crm_tags](http://github.com/michaeldv/crm_tags) plugin is now fully compatible.
 * Fixed SASS deprecation warnings making it possible to install [Fat Free CRM on Heroku](http://saturnflyer.com/blog/jim/2009/09/08/fat-free-crm-on-heroku/) again (see [this thread](http://groups.google.com/group/fat-free-crm-users/browse_thread/thread/3ee9c6144e8a61a7) for details).
-* Refactored Facebox library  to take into account @base_url@ setting (when Fat Free CRM runs from subdirectory).
-* Added support for renamed main and admin tabs in @config/settings.yml@.
+* Refactored Facebox library  to take into account ```base_url``` setting (when Fat Free CRM runs from subdirectory).
+* Added support for renamed main and admin tabs in ```config/settings.yml```.
 
 ### 0.9.8 "Lasker": Oct 14, 2009
 
@@ -162,7 +162,7 @@ This release was primarily focused on expanding plugin support in core Fat Free 
 * Added support for creating opportunities with the same name (ex. for different accounts).
 * Deprecated model UUIDs when running with MySQL database backend (MySQL user no longer requires SYSTEM or TRIGGER privileges).
 * Refactored permissions by moving the code from plugin to the core library.
-* Added @rake ffcrm:hooks@ task that shows the list of available Fat Free CRM callback hooks.
+* Added ```rake ffcrm:hooks``` task that shows the list of available Fat Free CRM callback hooks.
 * Made Rails cache core classes in when developing Fat Free CRM plugin (classes are no longer reloaded on each request).
 * Default required Rails version has been changed to v2.3.4 (and Fat Free CRM works fine with Rails 2.3.3 and 2.3.2).
 
@@ -171,12 +171,12 @@ This release was primarily focused on expanding plugin support in core Fat Free 
 This is primarily follow-on and bug fixing release to the previous v0.9.6. Notable new feature is added support for custom tabs which primarily affects Fat Free CRM developers. Other changes include:
 
 * Fixed user signup vulnerability.
-* Fixed @rake ffcrm:setup:admin@ task to make sure it actually assigns admin attribute.
+* Fixed ```rake ffcrm:setup:admin``` task to make sure it actually assigns admin attribute.
 * Fixed assigning and revoking admin rights in user administration.
 * Fix to make it possible to run Rake tasks when settings are missing.
 * Search now accepts period and quote characters.
 * Open up "Quick find" on click rather than on mouseover.
-* Suppress terminal echo when asking for admin password in @rake ffcrm:setup:admin@ task.
+* Suppress terminal echo when asking for admin password in ```rake ffcrm:setup:admin``` task.
 * Upgraded [Rails Engines](http://github.com/lazyatom/engines/tree/master) plugin (edge 2009-06-16).
 * Plugin registration now accepts tab parameter (see [crm_sample_tabs](http://github.com/michaeldv/crm_sample_tabs/tree/master) plugin for usage example).
 * Some code refactoring and minor visual tweaks.
@@ -186,12 +186,12 @@ This is primarily follow-on and bug fixing release to the previous v0.9.6. Notab
 The main focus of this release was to introduce Admin interface and disable unmanaged user signups. Specific changes are as follows:
 
 * Implemented Admin interface to manage users. This includes creating, editing, and deleting users, as well as approving, suspending, and reactivating user accounts.
-* Added new @:user_signup setting@ setting in @config/settings.yml@ to control user signups. Possible values are:
-  ** @:not_allowed@ -- (__default value__) users can only be added by system administrator.
-  ** @:allowed@ -- users can sign up and use the system once they have registered.
-  ** @:needs_approval@ -- users can sign up but must be approved before they can use the system.
-* Created @rake ffcrm:setup:admin@ task to create admin user. @rake ffcrm:setup@ now invokes this task by default.
+* Added new ```:user_signup setting``` setting in ```config/settings.yml``` to control user signups. Possible values are:
+  ** ```:not_allowed``` -- (__default value__) users can only be added by system administrator.
+  ** ```:allowed``` -- users can sign up and use the system once they have registered.
+  ** ```:needs_approval``` -- users can sign up but must be approved before they can use the system.
+* Created ```rake ffcrm:setup:admin``` task to create admin user. ```rake ffcrm:setup``` now invokes this task by default.
 * Added timezone support. Fat Free CRM captures local time as reported by the web browser and adjusts all time values accordingly.
 * Implemented plugin dependencies to be able to change plugin loading order.
 * Updated settings to allow Fat Free CRM to run from a subdirectory.
-* Added warning about database reset in @rake ffcrm:setup@ task.
+* Added warning about database reset in ```rake ffcrm:setup``` task.
