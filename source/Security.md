@@ -8,6 +8,11 @@ Please report issues to [security@fatfreecrm.com](mailto:security@fatfreecrm.com
 
 Please do not disclose the issue publicly until it has been resolved and released. We're more than willing to give you credit for discovering the issue, once it has been patched and announced, but until then we ask that you consider the security implications of the issue you have found and the impact on others using an un-patched system.
 
+### Security advisories
+
+When security advisories are released by the Fat Free CRM team, they will be announced on the [Fat Free CRM users](https://groups.google.com/forum/#!forum/fat-free-crm-users) google group. If you wish to receive security announcements, you should subscribe to that group.
+
+
 ### Previous security announcements
 
 * [[Fixing-security-vulnerabilities-(27th-Dec-2013)]]
