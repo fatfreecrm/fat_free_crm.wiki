@@ -19,6 +19,7 @@ Commit the change and push out to heroku:
 
 bc. git add Gemfile
 git commit
+heroku create
 git push heroku master
 heroku run rake db:migrate
 heroku run rake ffcrm:demo:load (if you want demo data)
