@@ -13,7 +13,7 @@ bc. git clone https://github.com/fatfreecrm/fat_free_crm.git /path/to/ffcrm
 cd /path/to/ffcrm
 heroku login
 
-Optional: when you deploy to Heroku, it injects some plugins to help with asset generation and logging. You will receive lots of @DEPRECATION WARNING: You have Rails 2.3-style plugins in vendor/plugins@ messages. To fix this, add @'rails_12factor', group: :production@ to your Gemfile and run @bundle install@. Don't forget to commit the change before pushing to heroku.
+Optional: when you deploy to Heroku, it injects some plugins to help with asset generation and logging. You will receive lots of @DEPRECATION WARNING: You have Rails 2.3-style plugins in vendor/plugins@ messages. To fix this, add @'rails_12factor', group: :production@ to your Gemfile and run @bundle install@. Don't forget to commit the change before pushing to heroku. (See https://devcenter.heroku.com/articles/rails4#logging-and-assets for more details)
 
 Push code to heroku:
 
