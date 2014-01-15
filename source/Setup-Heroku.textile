@@ -13,13 +13,11 @@ bc. git clone https://github.com/fatfreecrm/fat_free_crm.git /path/to/ffcrm
 cd /path/to/ffcrm
 heroku login
 
-Heroku uses ruby 2 by default, which Fat Free CRM supports/recommends. However, if you wish to use ruby 1.9, you must add @ruby "1.9.3"@ to your Gemfile (requires bundler > 1.2) and then run @bundle install@. Be sure to use ruby 1.9 on your local machine aswell.
+Optional: when you deploy to Heroku, it injects some plugins to help with asset generation and logging. You will receive lots of @DEPRECATION WARNING: You have Rails 2.3-style plugins in vendor/plugins@ messages. To fix this, add @'rails_12factor', group: :production@ to your Gemfile and run @bundle install@. Don't forget to commit the change before pushing to heroku.
 
-Commit the change and push out to heroku:
+Push code to heroku:
 
-bc. git add Gemfile
-git commit
-heroku create
+bc. heroku create
 git push heroku master
 heroku run rake db:migrate
 heroku run rake ffcrm:demo:load (if you want demo data)
