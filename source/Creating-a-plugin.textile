@@ -111,6 +111,13 @@ bc. >> Account.first.awesome
 Note: if you make changes to your plugin code you will need to restart your @rails console@. Simply typing @reload@ will not reload the plugin code.
 
 
+h3. Loading assets
+
+To include javascript/stylesheets/images in your own engine, just recreate the app/assets/ folder structure (just as you would in a normal Rails application).
+* ffcrm_awesome/app/assets/javascripts/ffcrm_awesome.css
+* ffcrm_awesome/app/assets/stylesheets/ffcrm_awesome.css
+* ffcrm_awesome/app/assets/images/...
+
 h3. Plugin tests
 
 The best way to test your plugin is to create a dummy rails project, load your plugin into it and run the tests. Thankfully, there's a simple way to do this and the best explanation I've found so far is "here":http://viget.com/extend/rails-engine-testing-with-rspec-capybara-and-factorygirl . I use this link everytime I create a new FFCRM plugin.
