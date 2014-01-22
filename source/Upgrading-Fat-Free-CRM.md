@@ -12,7 +12,8 @@ If you are upgrading your version of Fat Free CRM it is helpful to use the follo
 ### Master (unreleased changes)
 These changes are on the master branch and not yet released as a gem.
 * Lots of code cleanup and changes
-
+* prototypejs is no longer supported. jQuery only. (BREAKING CHANGE)
+* prototype_rails gem removed.
 
 ### 0.13.0 December 27, 2013
 
