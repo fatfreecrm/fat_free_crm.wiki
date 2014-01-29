@@ -64,6 +64,7 @@ h3. Developers
 * *[[Callback Hooks]]*
 * *[[Localization Guidelines]]*
 * *[[The Countries Problem and How to Fix It]]*
+* *[[Translating Fat Free CRM]]*
 
 
 h3. Community
