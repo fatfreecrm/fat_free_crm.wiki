@@ -9,13 +9,13 @@ The flaws reported in the previous security advisory (27th Dec, 2013) prompted u
 ### Impact
 
 The following **serious** issues have been discovered:
-* unprotected user create method - it is possible to craft a POST request to create a user signup even if signup is explicitly turned off in settings
-* unprotected user edit/update method - it is possible for one user to update the details of another user
-* the list of users' names and usernames is exposed via a javascript tag in the html of 'anonymous views' - e.g. login page / password reset page
+* unprotected user create method - it is possible to craft a POST request to create a user signup even if signup is explicitly turned off in settings **CVE-2014-1862**
+* unprotected user edit/update method - it is possible for one user to update the details of another user **CVE-2014-1863**
+* the list of users' names and usernames is exposed via a javascript tag in the html of 'anonymous views' - e.g. login page / password reset page **CVE-2014-1864**
 
 Other fixed issues:
-* various sensitive fields are now excluded from logs ```password_hash```, ```password_salt```, ```password_confirmation```)
-* ```consider_all_requests_local``` had been set to ```true``` in production mode (default is now ```false```)
+* various sensitive fields are now excluded from logs ```password_hash```, ```password_salt```, ```password_confirmation```) **CVE-2014-1865**
+* ```consider_all_requests_local``` had been set to ```true``` in production mode (default is now ```false```) **CVE-2014-1866**
 * secret token no longer requires ```rake ffcrm:secret``` to be run
 * website updated to include info on how to responsibly report security vulnerabilities
 
