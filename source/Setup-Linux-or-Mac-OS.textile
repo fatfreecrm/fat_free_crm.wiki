@@ -34,9 +34,9 @@ You may need to install some platform specific libraries to satisfy all the gem 
 
 bc. yum install ImageMagick-devel libxml2 libxml2-devel libxslt libxslt-devel
 
-* or, if you are on a Debian based system:
+* or, if you are on a Debian based system (such as Ubuntu):
 
-bc. sudo apt-get install libmagick++-dev libxml2 libxml2-dev libxslt1.1 libxslt1-dev
+bc. sudo apt-get install libmagick++-dev libxml2 libxml2-dev libxslt1.1 libxslt1-dev libyaml-dev
 
 Run the following command from the application's root directory:
 
