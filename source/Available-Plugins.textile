@@ -11,6 +11,8 @@ Fat Free CRM's plugin architecture has been rewritten to follow Rails 3 style ra
 | "ffcrm_mingle":https://github.com/fatfreecrm/ffcrm_mingle | Integrates Mingle into Fat Free CRM |
 | "ffcrm_merge":https://github.com/fatfreecrm/ffcrm_merge | Adds the ability to merge one entity into another of the same type |
 | "ffcrm_app":https://github.com/fatfreecrm/ffcrm_app | An example for how to write an app that includes Fat Free CRM as an engine |
+| "ffcrm_project_management":https://github.com/intelcommerce/ffcrm_project_management | A project management solution for Fat Free.  Requires Time Tracking Plugin |
+| "ffcrm_time_tracking":https://github.com/intelcommerce/ffcrm_time_tracking | A time tracking plugin for Fat Free. Requires project management plugin |
 
 See [[Creating-a-plugin]] for details about how to create a plugin from scratch.
 
