@@ -1,5 +1,7 @@
 ## Upgrade path to Rails 4
 
+Supersceded by [[Rails-4.2-upgrade-plan]]
+
 The path to get FatFreeCRM Rails 4 ready is a long one. Here are some of the tasks that need to be accomplished to get there.
 
 * Jump to ruby 1.9.3 only (deprecate ruby 1.8 support)
