@@ -8,7 +8,7 @@
 * Test FFCRM as an engine (@steveyken)
 * Test FFCRM plugin compatibility (@steveyken)
 * Release updated RansackUI (@steveyken)
-* Consider upgrading rails-jquery gem (jQuery version from to 1.11 (from 1.8)) Issue #387
+* Consider upgrading rails-jquery gem (jQuery version from to 1.11 (from 1.8)) Issue#387
 
 ## Completed tasks
 
