@@ -30,15 +30,27 @@ h3. Install Gem Dependencies
 
 You may need to install some platform specific libraries to satisfy all the gem dependencies.
 
-* On Centos (RedHat), the following command will install them:
+* RedHat (e.g. CentOS)
 
-bc. yum install ImageMagick-devel libxml2 libxml2-devel libxslt libxslt-devel
+bc. sudo yum install ImageMagick-devel libxml2 libxml2-devel libxslt libxslt-devel
 
-* or, if you are on a Debian based system (such as Ubuntu):
+Then one of the following lines:
+
+bc. sudo yum install mysql mysql-devel mysql-server
+sudo yum install postgresql postgresql-devel postgresql-libs postgresql-server
+
+* Debian (e.g Ubuntu)
 
 bc. sudo apt-get install libmagick++-dev libxml2 libxml2-dev libxslt1.1 libxslt1-dev libyaml-dev
 
-Run the following command from the application's root directory:
+Then one of the following lines:
+
+bc. sudo apt-get install mysql-client libmysqlclient-dev
+sudo apt-get install postgresql-9.3 postgresql-client-9.3 libpq-dev
+
+If you have trouble installing the DB dependencies, you will need to refer to either the MySQL or Postgres documentation for installation on your platform, before continuing.
+
+Once the above is complete, run the following command from the application's root directory:
 
 bc. bundle install
 
