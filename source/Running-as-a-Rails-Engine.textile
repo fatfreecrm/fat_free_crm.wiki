@@ -50,7 +50,7 @@ bc. rails new my_crm  # (where my_crm is the application name)
 
 bc. cd my_crm
 
-3. Remove a few files that <tt>fat_free_crm</tt> already provides:
+3. Remove the default files within the app directory:
  
 bc. (cd app && rm -f controllers/application_controller.rb \
 views/layouts/application.html.erb helpers/application_helper.rb \
@@ -66,7 +66,7 @@ bc. gem 'fat_free_crm', :git => 'git://github.com/fatfreecrm/fat_free_crm.git'
 
 bc. bundle install
 
-7. Add the following to <tt>config/application.rb</tt> after <tt>class Application < Rails::Application</tt>
+7. (Rails 3 engine only, ignore this in Rails 4) Add the following to <tt>config/application.rb</tt> after <tt>class Application < Rails::Application</tt>
 
 bc. Railties.engines.each do |engine|
   config.paths['db/migrate'] += engine.paths['db/migrate'].existent
