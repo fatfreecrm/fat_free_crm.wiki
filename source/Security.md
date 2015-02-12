@@ -19,3 +19,4 @@ When security advisories are released by the Fat Free CRM team, they will be ann
 * [[Fixing-security-vulnerabilities-(7th-Jan-2014)]]
 * [[XSS-vulnerability-(26th-August-2014)]]
 * [[XSS-vulnerabilities-(4th-Sept-2014)]]
+* [[CSRF-Vulnerability-(CVE-2015-1585)]]
