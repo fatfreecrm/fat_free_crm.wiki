@@ -13,6 +13,7 @@ Fat Free CRM's plugin architecture has been rewritten to follow Rails 3 style ra
 | "ffcrm_app":https://github.com/fatfreecrm/ffcrm_app | An example for how to write an app that includes Fat Free CRM as an engine |
 | "ffcrm_project_management":https://github.com/intelcommerce/ffcrm_project_management | A project management solution for Fat Free.  Requires Time Tracking Plugin |
 | "ffcrm_time_tracking":https://github.com/intelcommerce/ffcrm_time_tracking | A time tracking plugin for Fat Free. Requires project management plugin |
+| "ffcrm_google_oauth2":https://github.com/DmitriySalko/ffcrm_google_oauth2 | Google OAuth2 Support for Fat Free CRM |
 
 See [[Creating-a-plugin]] for details about how to create a plugin from scratch.
 
