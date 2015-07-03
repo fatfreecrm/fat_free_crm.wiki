@@ -1,5 +1,8 @@
 h2. Installation on Linux or Mac OS
 
+**Note If you want to try out a one-click installer (gives you everything you need to get started), take a look at** https://bitnami.com/stack/fat-free-crm/installer
+
+
 Grab a copy of FatFreeCRM from GitHub
 
 <pre><code>git clone git@github.com:fatfreecrm/fat_free_crm.git fat_free_crm
