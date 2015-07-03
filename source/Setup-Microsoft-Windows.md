@@ -1,5 +1,7 @@
 ## Installation on Microsoft Windows
 
+**Note If you want to try out a one-click installer (gives you everything you need to get started), take a look at** https://bitnami.com/stack/fat-free-crm/installer
+
 `(Important note: this is a very old installation procedure and unlikely to work on recent versions of FFCRM)`
 
 This procedure describes installation of Fat Free CRM 0.10.1-rc2 with MySQL storage on Microsoft Windows VMs and computers. I used stack installers to avoid many problems "new users" have setting up a Rails server. It works with Windows XP SP3, Vista SP2 and Windows 7. 
