@@ -1,3 +1,6 @@
+# Is this relevant?
+FFC is already on rails 5 AFAIK
+
 # Plan for FFCRM rails 4 upgrade
 
 ## Tasks in progress
