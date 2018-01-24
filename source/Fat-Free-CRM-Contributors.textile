@@ -1,5 +1,6 @@
 h2. Contributors
-See the full list at https://github.com/fatfreecrm/fat_free_crm/graphs/contributors
+
+See the full list at "Github contributors":https://github.com/fatfreecrm/fat_free_crm/graphs/contributors
 
 The following people have contributed bug fixes and patches to Fat Free CRM:
 
