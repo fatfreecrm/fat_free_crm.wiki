@@ -10,7 +10,7 @@ If you are upgrading your version of Fat Free CRM it is helpful to use the follo
 
 
 ### 0.18.0 (Unreleased)
-Migration from Authlogic to Devise (https://github.com/fatfreecrm/fat_free_crm/pull/745)
+Migration from Authlogic to Devise (https://github.com/fatfreecrm/fat_free_crm/pull/742)
 
 #### Changes to user mailer
 We now rely on the Devise generated email templates. To customise, see https://github.com/plataformatec/devise/wiki/How-To:-Use-custom-mailer
