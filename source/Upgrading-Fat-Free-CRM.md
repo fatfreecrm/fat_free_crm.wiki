@@ -9,7 +9,27 @@ If you are upgrading your version of Fat Free CRM it is helpful to use the follo
   change any settings in <code>config/settings.yml</code> if necessary.
 
 
-### Master (unreleased changes)
+### 0.18.0 (Unreleased)
+Migration from Authlogic to Devise (https://github.com/fatfreecrm/fat_free_crm/pull/745)
+
+#### Changes to user mailer
+We now rely on the Devise generated email templates. To customise, see https://github.com/plataformatec/devise/wiki/How-To:-Use-custom-mailer
+
+#### Data migration: Users - Database backup required
+We have removed the authlogic specific token columns.
+```
+    remove_column :users, :persistence_token
+    remove_column :users, :single_access_token
+    remove_column :users, :perishable_token
+```
+If you decide to roll back to a previous release, you will have to restore these values from back.
+
+#### RSS and Atom links
+If you make use of any RSS/Atom links with built in tokens, you will need to regenerate these.
+
+
+
+### 0.14.0
 These changes are on the master branch and not yet released as a gem.
 * Lots of code cleanup and changes
 * prototypejs is no longer supported. jQuery only. (BREAKING CHANGE)
