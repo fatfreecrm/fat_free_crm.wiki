@@ -12,6 +12,9 @@ If you are upgrading your version of Fat Free CRM it is helpful to use the follo
 ### 0.18.0 (Unreleased)
 Migration from Authlogic to Devise (https://github.com/fatfreecrm/fat_free_crm/pull/742)
 
+#### Troubleshooting
+While we've migrated FFCRM, if you use it as an engine in an existing application, you may with
+
 #### Changes to user mailer
 We now rely on the Devise generated email templates. To customise, see https://github.com/plataformatec/devise/wiki/How-To:-Use-custom-mailer
 
@@ -22,7 +25,7 @@ We have removed the authlogic specific token columns.
     remove_column :users, :single_access_token
     remove_column :users, :perishable_token
 ```
-If you decide to roll back to a previous release, you will have to restore these values from back.
+If you decide to roll back to a previous release, you will have to restore these values from backup.
 
 #### RSS and Atom links
 If you make use of any RSS/Atom links with built in tokens, you will need to regenerate these.
