@@ -9,7 +9,7 @@ If you are upgrading your version of Fat Free CRM it is helpful to use the follo
   change any settings in <code>config/settings.yml</code> if necessary.
 
 
-### 0.18.0 (Unreleased)
+### 0.19.0 (Unreleased)
 Migration from Authlogic to Devise (https://github.com/fatfreecrm/fat_free_crm/pull/742)
 
 #### Troubleshooting
