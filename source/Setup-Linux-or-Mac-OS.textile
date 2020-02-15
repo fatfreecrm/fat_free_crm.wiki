@@ -19,14 +19,23 @@ sample database configuration files. You will need to copy the config for your c
 
 Edit @config/database.yml@ and specify database names and authentication details.
 
-* Then, edit the @Gemfile@ and uncomment only your chosen database, near the following lines. Only one of the following three options should be uncommented.
+* Then, create an environment variable with your chosen database, near the following lines or change default @pg@ within @else@ clause.
 
 <pre><code>
 # Uncomment the database that you have configured in config/database.yml
 # ----------------------------------------------------------------------
-# gem 'mysql2'
-# gem 'sqlite3'
-gem 'pg'
+
+case ENV['CI'] && ENV['DB']
+when 'sqlite'
+  gem 'sqlite3', '~> 1.3.13'
+when 'mysql'
+  gem 'mysql2'
+when 'postgres'
+  gem 'pg'
+else
+  gem 'pg'
+end
+
 </code></pre>
 
 h3. Install Gem Dependencies
