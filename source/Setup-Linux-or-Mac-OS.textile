@@ -19,7 +19,7 @@ sample database configuration files. You will need to copy the config for your c
 
 Edit @config/database.yml@ and specify database names and authentication details.
 
-* Then, create an environment variable with your chosen database, near the following lines or change default @pg@ within @else@ clause.
+* Then, create an environment variable with your chosen database or change default @pg@ within @else@ clause.
 
 <pre><code>
 # Uncomment the database that you have configured in config/database.yml
