@@ -1,12 +1,19 @@
 h2. Installation on Linux or Mac OS
 
-**Note If you want to try out a one-click installer (gives you everything you need to get started), take a look at** https://bitnami.com/stack/fat-free-crm/installer
+**Important Notes**:
 
+# If you want to try out a one-click installer (gives you everything you need to get started), take a look at https://bitnami.com/stack/fat-free-crm/installer.
+# To install @rvm@, @ruby@ and @rails@ (gives you every prerequisite you need to continue with this one), take a look at "rvm.io":https://rvm.io/rvm/offline.
+
+h3. Clone
 
 Grab a copy of FatFreeCRM from GitHub
 
-<pre><code>git clone git@github.com:fatfreecrm/fat_free_crm.git fat_free_crm
-cd fat_free_crm</code></pre>
+<pre><code>$ git clone git@github.com:fatfreecrm/fat_free_crm.git fat_free_crm</code></pre>
+
+Change current working directory to previously created one
+
+<pre><code>$ cd fat_free_crm</code></pre>
 
 h3. Set Up Configuration (Database & Settings)
 
