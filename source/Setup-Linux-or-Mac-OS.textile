@@ -125,6 +125,12 @@ If you want to run the setup procedures without any user input, you can use the 
 
 bc. rake db:migrate && rake ffcrm:setup:admin USERNAME=admin PASSWORD=password EMAIL=admin@example.com
 
+If you got an error like
+
+bc. TZInfo::DataSourceNotFound: tzinfo-data is not present. Please add gem 'tzinfo-data' to your Gemfile and run bundle install
+
+See "Troubleshooting section":#troubleshooting
+
 h3. Load Demo Data (Optional)
 
 You can test drive Fat Free CRM by loading sample records that are generated
@@ -156,3 +162,15 @@ Now you should be able to launch the Rails server and point your web browser
 to http://localhost:3000
 
 bc. rails server
+
+h2. Troubleshooting
+
+Something isn't working for you? Maybe the following will help:
+
+h3. TZInfo::DataSourceNotFound: tzinfo-data is not present. 
+
+Please add gem 'tzinfo-data' to your Gemfile and run bundle install
+
+If you already have gem 'tzinfo-data' my the following be your solution
+
+bc. $ sudo apt-get install tzdata
