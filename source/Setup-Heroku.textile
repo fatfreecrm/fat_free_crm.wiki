@@ -21,7 +21,7 @@ bc. heroku create
 heroku config:add HEROKU=true
 git push heroku master
 heroku run rake db:migrate
-heroku run rake ffcrm:demo:load (if you want demo data)
+heroku run rake ffcrm:demo:load # (if you want demo data)
 heroku run rake ffcrm:setup:admin USERNAME=admin PASSWORD=admin EMAIL=admin@example.com
 heroku ps:scale web=1
 heroku open
