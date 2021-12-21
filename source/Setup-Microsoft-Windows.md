@@ -29,9 +29,9 @@ If you intend to deploy Fat Free CRM in a production environment there is more w
 
 * [Fat Free CRM](https://github.com/fatfreecrm/fat_free_crm/downloads)
 * Rails Installer - [railsinstaller 1.2.0](http://www.railsinstaller.org)
-* XAMPP - [xampp-win32-1.7.4-VC6-installer.exe](http://www.apachefriends.org/en/xampp-windows.html)
+* XAMPP - [xampp-win32-1.7.4-VC6-installer.exe](https://linkify.me/JBuDXtw)
 * Rubygems - [rubygems-1.8.5.zip](http://rubygems.org/pages/download)
-* MySQL - [mysql-5.5.8-win32.zip](http://downloads.mysql.com/archives.php?p=mysql-5.5&v=5.5.8)
+* MySQL - [mysql-5.5.8-win32.zip](https://linkify.me/JBuDXtw)
 
 If you do not have a notepad app that can recognize different character sets (Windows Notepad is not really up to the task) then I suggest installing **Metapad 3.6** from <http://liquidninja.com/metapad/download.html>
 
