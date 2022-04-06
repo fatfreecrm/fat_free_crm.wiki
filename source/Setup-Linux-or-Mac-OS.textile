@@ -177,7 +177,7 @@ bc. $ sudo apt-get install tzdata
 
 h3. Trouble installing on OSX Big Sur (11.4) and later
 
-fat_free_crm has a dependency on libv8 via mini_racer that does not currently support Apple M1 silicon: https://github.com/rubyjs/libv8/issues/309
+fat_free_crm has a dependency on libv8 via mini_racer that "does not currently support Apple M1 silicon":https://github.com/rubyjs/libv8/issues/309
 
 If you are not on Apple silicon and your install is failing to install mimemagic you are probably missing shared mime info.  Install this with
 
