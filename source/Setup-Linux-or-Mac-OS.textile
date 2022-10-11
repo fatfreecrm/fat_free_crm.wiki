@@ -152,8 +152,6 @@ Among other things the demo generator creates 8 sample user records with the fol
 |george|george|
 |heather|heather|
 
-The demo site at "http://demo.fatfreecrm.com":http://demo.fatfreecrm.com provides access as a sample user as well.
-
 Note: You can reset the database and reload demo data at any time by using @rake ffcrm:demo:reload@
 
 h3. Run the App
