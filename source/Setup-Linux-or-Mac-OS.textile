@@ -1,23 +1,22 @@
 h2. Installation on Linux or Mac OS
 
-**Important Notes**:
+h3. Prerequisites
 
-# If you want to try out a one-click installer (gives you everything you need to get started), take a look at https://bitnami.com/stack/fat-free-crm/installer.
-# To install @rvm@, @ruby@ and @rails@ (gives you every prerequisite you need to continue with this one), take a look at "rvm.io":https://rvm.io/rvm/offline.
+* Ruby 3
+* MySQL / PostgreSQL / sqlite
+* PostgreSQL development libraries (to build pg gem)
+** postgresql-devel (RedHat)
+** libpq-dev (Debian)
 
-h3. Clone
+h3. Installation
 
-Grab a copy of FatFreeCRM from GitHub
+<pre><code>git clone git@github.com:fatfreecrm/fat_free_crm.git fat_free_crm
+cd fat_free_crm
+</code></pre>
 
-<pre><code>$ git clone git@github.com:fatfreecrm/fat_free_crm.git fat_free_crm</code></pre>
+h3. Configure Database & Settings
 
-Change current working directory to previously created one
-
-<pre><code>$ cd fat_free_crm</code></pre>
-
-h3. Set Up Configuration (Database & Settings)
-
-Fat Free CRM supports PostGreSQL, MySQL and SQLite databases. The source code comes with
+Fat Free CRM supports PostgreSQL, MySQL and SQLite databases. The source code comes with
 sample database configuration files. You will need to copy the config for your chosen db: 
 
 * MySQL: @cp config/database.mysql.yml config/database.yml@
@@ -26,13 +25,9 @@ sample database configuration files. You will need to copy the config for your c
 
 Edit @config/database.yml@ and specify database names and authentication details.
 
-* Then, create an environment variable with your chosen database or change default @pg@ within @else@ clause.
+* Then, create an environment variable (e.g. DB=mysql) with your chosen database or change the default within the @else@ clause in the top of your @Gemfile@
 
-<pre><code>
-# Uncomment the database that you have configured in config/database.yml
-# ----------------------------------------------------------------------
-
-case ENV['CI'] && ENV['DB']
+<pre><code>case ENV['CI'] && ENV['DB']
 when 'sqlite'
   gem 'sqlite3', '~> 1.3.13'
 when 'mysql'
@@ -42,51 +37,17 @@ when 'postgres'
 else
   gem 'pg'
 end
-
 </code></pre>
 
-h3. Install Gem Dependencies
+h3. Create and Seed the Database
 
-You may need to install some platform specific libraries to satisfy all the gem dependencies.
+<pre><code>bundle install
+rails db:create
+rails db:schema:load
+rails ffcrm:setup
+</code></pre>
 
-* RedHat (e.g. CentOS)
-
-bc. sudo yum install ImageMagick-devel libxml2 libxml2-devel libxslt libxslt-devel
-
-Then one of the following lines:
-
-bc. sudo yum install mysql mysql-devel mysql-server
-sudo yum install postgresql postgresql-devel postgresql-libs postgresql-server
-
-* Debian (e.g Ubuntu)
-
-bc. sudo apt-get install libmagick++-dev libxml2 libxml2-dev libxslt1.1 libxslt1-dev libyaml-dev
-
-Then one of the following lines:
-
-bc. sudo apt-get install mysql-client libmysqlclient-dev
-sudo apt-get install postgresql-9.3 postgresql-client-9.3 libpq-dev
-
-* Mac OS
-
-Using Homebrew
-
-bc. brew update && brew install postgresql
-
-
-If you have trouble installing the DB dependencies, you will need to refer to either the MySQL or Postgres documentation for installation on your platform, before continuing.
-
-Once the above is complete, run the following command from the application's root directory:
-
-bc. bundle install
-
-h3. Create Database
-
-Now you are ready to create the database:
-
-bc. rake db:create
-
-h3. Configure Application (Optional)
+h3. Settings Configuration (Optional)
 
 You can configure Fat Free CRM settings, such as your host, base URL, language (locale),
 menu structures, default colors, and email authentication.
@@ -104,41 +65,14 @@ To override any settings:
 * Create a blank file at @config/settings.yml@
 * Copy the settings that you want to override from @config/settings.default.yml@,
 and configure the values.
-* Commit @config/settings.yml@ to the git repo with the following commands:
-
-bc. git add -f config/settings.yml
-git commit -m "Added config/settings.yml"
-
-
-*Example:* If all you want to do is change the language to French, your @config/settings.yml@ file only needs to contain the following line:
-
-bc. :locale: "fr"
-
-h3. Run database migrations and set up an admin user
-
-Run the following rake task:
-
-bc. rake ffcrm:setup
-
-The previous command will migrate the database and prompt you for an admin user name, password and email.
-If you want to run the setup procedures without any user input, you can use the following (useful for automated server deployments):
-
-bc. rake db:migrate && rake ffcrm:setup:admin USERNAME=admin PASSWORD=password EMAIL=admin@example.com
-
-If you got an error like
-
-bc. TZInfo::DataSourceNotFound: tzinfo-data is not present. Please add gem 'tzinfo-data' to your Gemfile and run bundle install
-
-See "Troubleshooting section":#troubleshooting
 
 h3. Load Demo Data (Optional)
 
-You can test drive Fat Free CRM by loading sample records that are generated
-on the fly mimic the actual use.
+You can test drive Fat Free CRM by loading sample records.
 
 **IMPORTANT**: Loading demo will delete all existing data from your database.
 
-bc. rake ffcrm:demo:load
+bc. rails ffcrm:demo:load
 
 Among other things the demo generator creates 8 sample user records with the following usernames:
 
@@ -152,7 +86,7 @@ Among other things the demo generator creates 8 sample user records with the fol
 |george|george|
 |heather|heather|
 
-Note: You can reset the database and reload demo data at any time by using @rake ffcrm:demo:reload@
+Note: You can reset the database and reload demo data at any time by using @rails ffcrm:demo:reload@
 
 h3. Run the App
 
@@ -160,23 +94,3 @@ Now you should be able to launch the Rails server and point your web browser
 to http://localhost:3000
 
 bc. rails server
-
-h2. Troubleshooting
-
-Something isn't working for you? Maybe the following will help:
-
-h3. TZInfo::DataSourceNotFound: tzinfo-data is not present. 
-
-Please add gem 'tzinfo-data' to your Gemfile and run bundle install
-
-If you already have gem 'tzinfo-data' my the following be your solution
-
-bc. $ sudo apt-get install tzdata
-
-h3. Trouble installing on OSX Big Sur (11.4) and later
-
-fat_free_crm has a dependency on libv8 via mini_racer that "does not currently support Apple M1 silicon":https://github.com/rubyjs/libv8/issues/309
-
-If you are not on Apple silicon and your install is failing to install mimemagic you are probably missing shared mime info.  Install this with
-
-bc. brew install shared-mime-info
