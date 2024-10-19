@@ -16,6 +16,8 @@ h3. Installation
 
 * *[[Setup Linux or Mac OS]]*
 ** Installing Fat Free CRM on Linux or Mac OS X
+* *[[2024 Full setup on Linux WSL using MySQL]]*
+** Updated Linux Installation Guide using MySQL
 * *[[Setup Heroku]]*
 ** Setting up a Heroku instance for Fat Free CRM
 * *[[Setup Microsoft Windows]]*
