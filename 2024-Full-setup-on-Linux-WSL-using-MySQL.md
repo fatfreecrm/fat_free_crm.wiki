@@ -83,7 +83,7 @@ If you are not using MySQL then replace `cp config/database.mysql.yml config/dat
 ## Update the Gemfile
 
 - Change the SQLite version in the `Gemfile` to at least `2.0.4` (in two places).
-- Add `gem 'mysql'` to the bottom of the `Gemfile`, or replace 'pg' in the else clause with 'mysql'
+- Add `gem 'mysql2'` to the bottom of the `Gemfile`, or replace 'pg' in the else clause with 'mysql2'
 
 ``` 
 case ENV['CI'] && ENV['DB']
