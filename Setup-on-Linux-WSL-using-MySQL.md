@@ -33,8 +33,8 @@ git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
 Install Ruby:
 
 ```bash
-rbenv install 3.3.2
-rbenv global 3.3.2
+rbenv install 3.4.5
+rbenv global 3.4.5
 ```
 
 ## Installing MySQL (Optional)
