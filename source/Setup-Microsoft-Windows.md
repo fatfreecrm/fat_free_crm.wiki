@@ -1,6 +1,5 @@
 ## Installation on Microsoft Windows
 
-**Note If you want to try out a one-click installer (gives you everything you need to get started), take a look at** https://bitnami.com/stack/fat-free-crm/installer
 
 `(Important note: this is a very old installation procedure and unlikely to work on recent versions of FFCRM)`
 
