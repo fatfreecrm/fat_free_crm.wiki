@@ -4,8 +4,8 @@ Using Heroku, you can deploy a Fat Free CRM instance within minutes.
 
 h2. Pre-requisites
 
-* A heroku account - sign up at "https://www.heroku.com/":https://www.heroku.com/
-* The "heroku cli":https://devcenter.heroku.com/articles/heroku-cli
+* A Heroku account - sign up at "https://www.heroku.com/":https://www.heroku.com/
+* The "Heroku CLI":https://devcenter.heroku.com/articles/heroku-cli
 
 h2. Set up a Fat Free CRM Instance on Heroku
 
