@@ -5,14 +5,12 @@ h2. Running Fat Free CRM as a Rails Engine
 Fat Free CRM can be run as either a standalone Rails Application (the standard way),
 or as a Rails Engine.
 
-If you install Fat Free CRM in the standard way, you may run into problems if you make customizations,
-or install plugins. When your repository gets out of sync with the main codebase, you might find yourself
+If you install Fat Free CRM in the standard way, you may run into problems if you make customizations, or install plugins. When your repository gets out of sync with the main codebase, you might find yourself
 frustrated by merge conflicts, or forgetting the things that you changed.
 
-The advantage of running Fat Free CRM as an Engine is that your customizations can be kept separate from the 
-main codebase. You can create a bare Rails application that packages your version of Fat Free CRM, as well as plugins, configuration and deployment scripts. You can update Fat Free CRM by simply changing the version number in your Gemfile.
+The advantage of running Fat Free CRM as an Engine is that your customizations can be kept separate from the main codebase. You can create a bare Rails application that packages your version of Fat Free CRM, as well as plugins, configuration and deployment scripts. You can update Fat Free CRM by simply changing the version number in your Gemfile.
 
-To install and use Fat Free CRM as a Rails Engine, you just need to add the <tt>fat_free_crm</tt> gem to the Gemfile of your Rails 3.x application.
+To install and use Fat Free CRM as a Rails Engine, you just need to add the <tt>fat_free_crm</tt> gem to the Gemfile of your Rails application.
 
 bq. Important note: the engine features of Fat Free CRM are not fully completed yet. Whilst it works well installed as an engine on it's own, there is still plenty of work required to namespace tables, models and controllers in order to enable Fat Free CRM to exist alongside other engines in the same application. Shared application authentication is also not implemented yet.
 
