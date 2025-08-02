@@ -32,7 +32,3 @@ bc. heroku restart  # restart the webservers
 heroku ps  # is the webserver running?
 heroku logs --ps web.1 --tail  # tail the log of a specific webserver process (web.1)
 git push heroku your-branch-name:master  # to push a different branch to the webserver
-
-h3. Further reading
-
-See "https://devcenter.heroku.com/articles/getting-started-with-rails3":https://devcenter.heroku.com/articles/getting-started-with-rails3
