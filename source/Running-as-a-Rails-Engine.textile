@@ -77,6 +77,11 @@ bc. rails server
 
 2. Go to http://localhost:3000 and you'll see your new site.
 
+h3. Common considerations
+
+* Make sure you have defined an authenticate_user! hook.
+* Make sure you are loading the assets of the engine.
+
 h3. Troubleshooting
 
 These are some of the errors that you may have encountered when deploying your fat_free_crm instance as a Rails Engine:
