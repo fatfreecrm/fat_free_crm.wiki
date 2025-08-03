@@ -54,6 +54,12 @@ bc. (cd app && rm -f controllers/application_controller.rb \
 views/layouts/application.html.erb helpers/application_helper.rb \
 assets/javascripts/application.js assets/stylesheets/application.css)
 
+Add to `app/assets/config/manifest.js`
+
+```
+//= link fat_free_crm
+```
+
 4. Configure <tt>database.yml</tt>, specifying database authentication if necessary
 
 5. Add the <tt>fat_free_crm</tt> gem to your <tt>Gemfile</tt>, with the following line:
