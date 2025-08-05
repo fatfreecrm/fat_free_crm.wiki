@@ -28,4 +28,4 @@ h3. Geocoding
 
 If your accounts data is enriched with lat/lng coordinates, this is enabled on the show routes - allowing you to easily one click plan a visit.
 
-<img width="1918" height="1043" alt="image" src="https://github.com/user-attachments/assets/55a5fe9b-eb3c-4910-afa6-98377d4ea026" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/55a5fe9b-eb3c-4910-afa6-98377d4ea026" />
