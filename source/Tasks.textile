@@ -1,6 +1,6 @@
 h2. Tasks
 
-Tasks is a model used for managing assignments. They allow the user to set deadlines, and assign them to other users. These can be defined during the setup of the CRM.
+Tasks are a model used for managing assignments. They allow the user to set deadlines, and assign them to other users. These can be defined during the setup of the CRM.
 
 Tasks can be either used entirely stand alone:
 <img width="100%" alt="tasks" src="https://github.com/user-attachments/assets/29d23959-b556-4b7a-9026-f4e52c718d4b" />
