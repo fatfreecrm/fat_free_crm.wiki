@@ -13,7 +13,7 @@ An account can have many contacts, tasks, and opportunities.
 
 h3. Viewing Accounts
 
-<img width="1917" height="1047" alt="image" src="https://github.com/user-attachments/assets/e749eb9f-776e-47cf-8589-e6a4fcfb333c" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e749eb9f-776e-47cf-8589-e6a4fcfb333c" />
 
 <br>
 
