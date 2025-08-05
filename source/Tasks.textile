@@ -2,19 +2,14 @@ h2. Tasks
 
 Tasks is a model used for managing assignments. They allow the user to set deadlines, and assign them to other users. These can be defined during the setup of the CRM.
 
-
-
-<hr>
-
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-create-task.png(Create Task)!
-
-<hr>
+Tasks can be either used entirely stand alone:
+<img width="100%" alt="tasks" src="https://github.com/user-attachments/assets/29d23959-b556-4b7a-9026-f4e52c718d4b" />
 
 Once created, the user can associate a task with a contact, an account, a lead, an opportunity, and a campaign.  By documenting tasks, users can keep track of where they are in the sales process, and let other team members collaborate.
 
-<hr>
+Or, tasks can be created within the context of an Account, Lead, Contact, Opportunity.
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-tasks.png(Documenting Task)!
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e5257b42-7041-469a-9344-a789aecc8459" />
 
 <hr>
 
@@ -28,4 +23,3 @@ Created tasks can be viewed in the task model of the CRM, and are listed by prio
 
 After creating tasks, they can be viewed in the task model of the CRM, the same window the user sees prior to creating them. On the left side of the screen, there is a filter window. This window has three tabs: "Pending", "Assigned", and "Completed". These filters determine which tasks are displayed in the model to the right. Pending displays several options pertaining to the tasks that have yet to be completed, but are assigned to the user. These options have check boxes next to them, and the user can filter the pending tasks by selecting one or more of these boxes. Assigned works much the same way, but only displays tasks that have been assigned to others. Completed shows tasks that have been marked as completed, and they can be filtered based on when they were finished.
 
-<img width="100%" alt="tasks" src="https://github.com/user-attachments/assets/29d23959-b556-4b7a-9026-f4e52c718d4b" />
