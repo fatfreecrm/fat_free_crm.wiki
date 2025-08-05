@@ -24,6 +24,9 @@ Contact Information is used to expand upon the basic contact information used at
 
 Web Presence is used to document the leads presence on the internet. Here is where one would put information such as the leads Facebook, website/blog, Twitter, and LinkedIn information.
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9a880da4-ece0-497d-bb00-19e64d6b364d" />
+
+
 On the left side of the leads model is a search box and a few check boxes, used for filtering list of leads.
 
 
