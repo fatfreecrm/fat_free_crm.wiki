@@ -1,20 +1,24 @@
 h2. Accounts
 
-Accounts are the client accounts that the business currently has,
-and as a lead is converted to a client, they become an account.
+Accounts are the client accounts that the business currently has, and as a lead is converted to a client, they become an account.
 This makes it very easy to assign accounts to sales associates.
 Each sales associate can manage these accounts, and present them with new opportunities.
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8f5b796b-ccab-4287-9b45-bc608fe5ec16" />
+
 h3. Creating Accounts
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-create-account.png(Create Account)!
+The core of an account are the key attributes, such as contact; address and account ownership within your organisation.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d0de2ff9-ca0b-4f41-875c-cabd41a20f0f" />
 
 An account can have many contacts, tasks, and opportunities.
+
+
 
 h3. Viewing Accounts
 
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8f5b796b-ccab-4287-9b45-bc608fe5ec16" />
 
 Accounts can have contact information, and users can also attach notes to the account. A user should be able to view each account profile and get a sense of the accounts status with their company.
 
