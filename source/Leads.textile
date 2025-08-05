@@ -27,7 +27,6 @@ Web Presence is used to document the leads presence on the internet. Here is whe
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/9a880da4-ece0-497d-bb00-19e64d6b364d" />
 
 
-On the left side of the leads model is a search box and a few check boxes, used for filtering list of leads.
-
+h3. Viewing Leads
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/afaa4beb-4e6e-43c2-8a34-26f4fcc484e7" />
