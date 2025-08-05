@@ -19,7 +19,10 @@ Status contains fields for specifying whom the lead is assigned to, the leads cu
 
 Contact Information is used to expand upon the basic contact information used at the top of the page, with additional information such as the leads title, mobile number, company, alternative email, address, and who they were referred by.
 
-Web Presence is used to document the leads presence on the internet. Here is where one would put information such as the leads Facebook, website/blog, Twitter, and linkedIn information.
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/828bf3a3-eded-4a3d-9cfd-e5e518fa4daa" />
+
+
+Web Presence is used to document the leads presence on the internet. Here is where one would put information such as the leads Facebook, website/blog, Twitter, and LinkedIn information.
 
 On the left side of the leads model is a search box and a few check boxes, used for filtering list of leads.
 
