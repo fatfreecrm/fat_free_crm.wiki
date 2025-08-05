@@ -1,10 +1,7 @@
 h2. Campaigns
 
 
-
-<hr>
-
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-campaign.png(Create Campaigns)!
+<img width="100%" alt="campaigns" src="https://github.com/user-attachments/assets/32c6e3d6-8fe5-40fd-8c53-9153416768d1" />
 
 <hr>
 
