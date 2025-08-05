@@ -13,7 +13,7 @@ An account can have many contacts, tasks, and opportunities.
 
 h3. Viewing Accounts
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-view-account.png(View Account)!
+<img width="1917" height="1047" alt="image" src="https://github.com/user-attachments/assets/e749eb9f-776e-47cf-8589-e6a4fcfb333c" />
 
 <br>
 
