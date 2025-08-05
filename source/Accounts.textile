@@ -13,10 +13,9 @@ An account can have many contacts, tasks, and opportunities.
 
 h3. Viewing Accounts
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e749eb9f-776e-47cf-8589-e6a4fcfb333c" />
 
-<br>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8f5b796b-ccab-4287-9b45-bc608fe5ec16" />
 
 Accounts can have contact information, and users can also attach notes to the account. A user should be able to view each account profile and get a sense of the accounts status with their company.
 
-On the left side of the Account model is a search bar. This can be used to search for specific accounts.
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e749eb9f-776e-47cf-8589-e6a4fcfb333c" />
