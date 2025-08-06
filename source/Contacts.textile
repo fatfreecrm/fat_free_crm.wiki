@@ -10,14 +10,9 @@ The contacts model contains all the contact information for a person that the bu
 
 
 
-
 <hr>
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-edit-contact.png(Edit Contact)!
-
-<hr>
-
-Contact can also store web presence information, such as Facebook, Twitter, and linkedIn.
+Contact can also store web presence information, such as Facebook, Twitter, and LinkedIn.
 
 <hr>
 
