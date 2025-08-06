@@ -25,7 +25,8 @@ Users can also provide user access permissions to the contact, to determine who 
 
 <hr>
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-view-contact.png(View Contact)!
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/46eabdf6-1f32-4782-a9ef-1aebdd8e11cb" />
+
 
 <hr>
 
