@@ -6,7 +6,7 @@ The contacts model contains all the contact information for a person that the bu
 
 <hr>
 
-<img width="1917" height="1046" alt="image" src="https://github.com/user-attachments/assets/b0a02df9-eb35-4e3e-b69a-6da40e4f187f" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b0a02df9-eb35-4e3e-b69a-6da40e4f187f" />
 
 
 
