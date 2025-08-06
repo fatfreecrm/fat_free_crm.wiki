@@ -7,7 +7,8 @@ Opportunities are used to document new opportunities with existing accounts or n
 
 <hr>
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-create-opportunity.png(Create Opportunity)!
+<img width="1918" height="841" alt="image" src="https://github.com/user-attachments/assets/331d0f0a-a552-463c-b3f6-a8a50f8a4e7a" />
+
 
 <hr>
 
