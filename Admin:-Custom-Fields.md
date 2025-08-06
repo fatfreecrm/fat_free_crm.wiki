@@ -31,4 +31,6 @@ A large number of field types are supported, often mapped to their HTML equivale
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5c6baf79-8335-4638-b74d-7d93f3742632" />
 
+List based controls allow you to specify your options
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/df711fef-08a1-4405-bade-89c8c5574690" />
