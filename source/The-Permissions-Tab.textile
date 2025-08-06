@@ -8,5 +8,6 @@ All this tab does is allow the user to specify who can access the information be
 
 
 <hr>
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-permissions.png(Permissions)!
+<img width="325" height="96" alt="image" src="https://github.com/user-attachments/assets/f9e0f8e2-41c8-4af9-9875-68d30c6959fd" />
+
 <hr>
