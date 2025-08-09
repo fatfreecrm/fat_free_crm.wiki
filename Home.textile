@@ -37,6 +37,7 @@ h4. Administration
 * [[Admin: Custom Fields]]
 * [[Admin: Tags]]
 * [[Admin: Users]]
+* [[Admin: Groups]]
 
 h3. Navigating the User Interface
 
