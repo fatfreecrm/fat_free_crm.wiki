@@ -34,7 +34,7 @@ h3. Configuration
 
 h4. Administration
 
-* [[]]
+* [[Admin: Custom Fields]]
 
 h3. Navigating the User Interface
 
