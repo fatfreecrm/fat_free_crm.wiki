@@ -13,9 +13,10 @@ This settings arrangement offers a lot of flexibility:
 
 # No manual configuration is required to start the application after installation
 # IT administrators can set up the default configuration via settings.yml, with capistrano
-# Admin users can simply change settings via the admin interface
+# Admin users can simply change settings via the admin interface. See [[Admin: Settings]]
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/512fa498-9371-48c4-95cf-b4999daa0993" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/683c2462-d21e-4687-9f49-cdc9c0aae85d" />
+
 
 
 The basic work flow to change a settings is first to open the @config/settings.yml@ file, then to change the file to update to new settings, then to restart the application to make the settings go into effect.
