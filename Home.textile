@@ -32,6 +32,9 @@ h3. Configuration
 * *[[Site-wide Settings]]*
 ** Configure your Fat Free CRM installation
 
+h4. Administration
+
+* [[]]
 
 h3. Navigating the User Interface
 
