@@ -5,13 +5,14 @@ h2. Navigation Bar
 
 <hr>
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-navbar.png(Navigation Bar)!
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9c53621c-ddce-4a08-85b4-d5d0bfa4e971" />
+
 
 The navigation bar at the top of the web page holds a "Welcome, USER" greeting, "Quick Find" link, a "Profile" link, and a log out button.
 
 <hr>
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-quickfind.png(Quick Find)!
+<img width="422" height="135" alt="image" src="https://github.com/user-attachments/assets/e0285a06-d7f7-47e3-b8fe-ed1c5ac4d514" />
 
 <hr>
 
@@ -19,7 +20,7 @@ The navigation bar at the top of the web page holds a "Welcome, USER" greeting, 
 
 <hr>
 
-!http://jackhq.s3.amazonaws.com/jackfile/ffcrm-profile.png(Profiles)!
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1b17522f-9792-4488-a954-b6987d3b2cfd" />
 
 <hr>
 
