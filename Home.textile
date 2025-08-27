@@ -3,7 +3,6 @@ Welcome to the Fat Free CRM wiki!
 Fat Free CRM is open source Ruby on Rails-based customer relationship management
 (CRM) platform designed for small teams.
 
-This wiki is used to generate the documentation at "guides.fatfreecrm.com":http://guides.fatfreecrm.com.
 Please feel free to contribute!
 
 h3. Getting Started
