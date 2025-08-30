@@ -45,6 +45,7 @@ The locale determines what language Fat Free CRM is displayed in.  The default l
 | "es" | Spanish |
 | "fr" | French |
 | "ja" | Japanese |
+| "it" | Italian |
 | "pl" | Polish |
 | "pt-BR" | Portuguese |
 | "ru" | Russian |
