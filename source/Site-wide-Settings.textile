@@ -37,7 +37,7 @@ Fat Free CRM uses this setting to determine where it is being served out of.  Le
 
 h3. Locale
 
-The locale determines what language Fat Free CRM is displayed in.  The default locale is American English.  To view available locales look in the config/locales direction, right now the following locales are available:
+The locale determines what language Fat Free CRM is displayed in.  The default locale is American English.  To view available locales look in the "config/locales":https://github.com/fatfreecrm/fat_free_crm/tree/master/config/locales directory, right now the following locales are available:
 
 |_. :locale: |_. Language |
 | "de" | German |
