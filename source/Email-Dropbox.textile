@@ -28,7 +28,7 @@ What happens if the entity (Campaign/Opportunity) is not found in ffc?
 h4. Considerations
 
  * Only plain text emails will be processed, html or multipart will be discarded
- * Only valid users emails will be considered to parse emails (email addresses of valid ffc users)
+ * Only valid users emails will be considered to parse emails (email addresses of valid ffcrm users)
  * Only will be permitted to attach emails to items that the user has permissions
 
 h4. Notifications
