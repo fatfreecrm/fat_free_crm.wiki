@@ -15,8 +15,7 @@ Contact can also store web presence information, such as Facebook, Twitter, and 
 
 <hr>
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/35a06467-bd00-4a5e-962d-02ba637e313b" />
-
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8281779b-3a7a-47e0-bf43-5db02d269bc2" />
 
 <hr>
 
