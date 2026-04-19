@@ -10,7 +10,7 @@ h3. Creating Accounts
 
 The core of an account are the key attributes, such as contact; address and account ownership within your organisation.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d0de2ff9-ca0b-4f41-875c-cabd41a20f0f" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4ae3fa2f-99bc-4a85-8f02-fe28ca4da7d0" />
 
 An account can have many contacts, tasks, and opportunities.
 
