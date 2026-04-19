@@ -1,14 +1,14 @@
 h2. Campaigns
 
 
-<img width="100%" alt="campaigns" src="https://github.com/user-attachments/assets/32c6e3d6-8fe5-40fd-8c53-9153416768d1" />
+<img  width="100%" alt="campaigns" src="https://github.com/user-attachments/assets/009a1ea1-12d0-42e5-bf17-0549519eac6f" />
 
 
 Campaigns help you document sales initiatives. One can specify a name for the campaign, a date range, and a current status in the top part of the window. The bottom of the window contains details pertaining to the expectations of the campaign, such as target number of leads, conversion from leads to customers, revenue, and budget. There is also a text window for more detailed objectives.
 
 
 As leads are generated, they can be associated with your campaign to help measure real time performance.
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e96aff2c-9048-435b-8847-b87d9b6ba660" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1739cbd1-a7f5-4f33-8333-8329a9362e05" />
 
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/288d618d-f1ba-4316-9d75-98282bb5446d" />
